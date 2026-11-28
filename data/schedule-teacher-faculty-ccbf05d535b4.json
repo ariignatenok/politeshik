@@ -4,7 +4,7 @@
   "teacher": "Шацкая Т.Е.",
   "full_name": "Шацкая Татьяна Евгеньевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -980,9 +980,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "599а",
+          "campus": "Э",
+          "classroom": "каб. 599а (Энгельса)",
           "note": null,
           "group_list": [
             "24290907/1094"
@@ -1000,9 +1000,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "599а",
+          "campus": "Э",
+          "classroom": "каб. 599а (Энгельса)",
           "note": null,
           "group_list": [
             "25290901/2091"
@@ -1020,9 +1020,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "599а",
+          "campus": "Э",
+          "classroom": "каб. 599а (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/3092"
@@ -1053,9 +1053,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "599а",
+          "campus": "Э",
+          "classroom": "каб. 599а (Энгельса)",
           "note": null,
           "group_list": [
             "25292706/2091"
@@ -1073,9 +1073,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "599а",
+          "campus": "Э",
+          "classroom": "каб. 599а (Энгельса)",
           "note": null,
           "group_list": [
             "25292706/1091"

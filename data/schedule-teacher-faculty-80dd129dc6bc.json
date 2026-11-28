@@ -4,7 +4,7 @@
   "teacher": "Шиляев И.К.",
   "full_name": "Шиляев Иван Константинович",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -1065,9 +1065,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "417",
+          "campus": "Э",
+          "classroom": "каб. 417 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "24292706/1091"
@@ -1085,9 +1086,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "417",
+          "campus": "Э",
+          "classroom": "каб. 417 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "24292706/1091"
@@ -1105,9 +1107,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "417",
+          "campus": "Э",
+          "classroom": "каб. 417 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "24292706/1091"
@@ -1125,9 +1128,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "417",
+          "campus": "Э",
+          "classroom": "каб. 417 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "24292706/1091"
@@ -1152,9 +1156,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "515",
+          "campus": "Э",
+          "classroom": "каб. 515 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/1092"
@@ -1172,9 +1176,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "515",
+          "campus": "Э",
+          "classroom": "каб. 515 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/1092"
@@ -1202,9 +1206,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "515",
+          "campus": "Э",
+          "classroom": "каб. 515 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/1092"
@@ -1222,9 +1226,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "515",
+          "campus": "Э",
+          "classroom": "каб. 515 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/1092"
@@ -1242,9 +1246,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "515",
+          "campus": "Э",
+          "classroom": "каб. 515 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/1092"

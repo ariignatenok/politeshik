@@ -4,7 +4,7 @@
   "teacher": "Яценко А.И.",
   "full_name": "Яценко Анна Ивановна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "from": "2026-11-02",
   "to": "2026-12-05",
   "days": {
@@ -1662,9 +1662,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "318",
+          "campus": "Э",
+          "classroom": "каб. 318 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "23290907/1091"
@@ -1682,9 +1683,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "318",
+          "campus": "Э",
+          "classroom": "каб. 318 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "23290907/1091"
@@ -1695,13 +1697,13 @@
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "subject": "ОТМЕНА",
           "teacher": "Яценко А.И.",
           "group": "23290907/2092",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -1709,19 +1711,19 @@
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
+          "original_subject": "МДК.01.03 Разработка мобильных приложений",
+          "original_teacher": "Яценко А.И.",
           "original_classroom": null
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "subject": "ОТМЕНА",
           "teacher": "Яценко А.И.",
           "group": "23290907/2092",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -1729,8 +1731,8 @@
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
+          "original_subject": "МДК.01.03 Разработка мобильных приложений",
+          "original_teacher": "Яценко А.И.",
           "original_classroom": null
         }
       ],
@@ -1752,9 +1754,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "417",
+          "campus": "Э",
+          "classroom": "каб. 417 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "23290907/2091"
@@ -1772,9 +1775,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "417",
+          "campus": "Э",
+          "classroom": "каб. 417 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "23290907/1095"
@@ -1792,9 +1796,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "417",
+          "campus": "Э",
+          "classroom": "каб. 417 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "23290907/1095"
@@ -1805,13 +1810,13 @@
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "subject": "ОТМЕНА",
           "teacher": "Яценко А.И.",
           "group": "23290907/2092",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -1819,8 +1824,8 @@
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
+          "original_subject": "МДК.01.03 Разработка мобильных приложений",
+          "original_teacher": "Яценко А.И.",
           "original_classroom": null
         }
       ],
