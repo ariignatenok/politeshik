@@ -4,7 +4,7 @@
   "teacher": "Смолина И.М.",
   "full_name": "Смолина Ирина Михайловна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-28",
   "from": "2026-11-02",
   "to": "2026-11-28",
   "days": {
@@ -1439,9 +1439,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": "\"",
+          "auditorium": null,
           "campus": "П",
-          "classroom": "каб. \" (Приморский)",
+          "classroom": null,
           "note": null,
           "group_list": [
             "25294315/1091"
@@ -1459,9 +1459,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": "\"\"\"",
+          "auditorium": null,
           "campus": "П",
-          "classroom": "каб. \"\"\" (Приморский)",
+          "classroom": null,
           "note": null,
           "group_list": [
             "25294315/1091"
@@ -1506,9 +1506,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": "\"",
+          "auditorium": null,
           "campus": "П",
-          "classroom": "каб. \" (Приморский)",
+          "classroom": null,
           "note": null,
           "group_list": [
             "25294315/1091"
@@ -1526,9 +1526,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": "\"",
+          "auditorium": null,
           "campus": "П",
-          "classroom": "каб. \" (Приморский)",
+          "classroom": null,
           "note": null,
           "group_list": [
             "25294315/1091"
@@ -1546,9 +1546,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": "\"",
+          "auditorium": null,
           "campus": "П",
-          "classroom": "каб. \" (Приморский)",
+          "classroom": null,
           "note": null,
           "group_list": [
             "25294315/1091"
