@@ -4,7 +4,7 @@
   "teacher": "Варфоломеева Н.М.",
   "full_name": "Варфоломеева Наталья Михайловна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "from": "2026-11-02",
   "to": "2026-12-05",
   "days": {
@@ -1594,9 +1594,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "541",
+          "campus": "Э",
+          "classroom": "каб. 541 (Энгельса)",
           "note": null,
           "group_list": [
             "26291312/1092"
@@ -1614,9 +1614,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "541",
+          "campus": "Э",
+          "classroom": "каб. 541 (Энгельса)",
           "note": null,
           "group_list": [
             "26292706/1092"
@@ -1634,9 +1634,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "541",
+          "campus": "Э",
+          "classroom": "каб. 541 (Энгельса)",
           "note": null,
           "group_list": [
             "26292706/1092"
@@ -1664,9 +1664,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "541",
+          "campus": "Э",
+          "classroom": "каб. 541 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/1092"
@@ -1684,9 +1684,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "541",
+          "campus": "Э",
+          "classroom": "каб. 541 (Энгельса)",
           "note": null,
           "group_list": [
             "26291312/1092"
@@ -1704,9 +1704,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "541",
+          "campus": "Э",
+          "classroom": "каб. 541 (Энгельса)",
           "note": null,
           "group_list": [
             "26291312/1091"

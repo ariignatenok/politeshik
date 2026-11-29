@@ -4,7 +4,7 @@
   "teacher": "Бурмистрова Р.Д.",
   "full_name": "Бурмистрова Руслана Дмитриевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-26",
+  "checked_at": "2026-11-29",
   "from": "2026-11-03",
   "to": "2026-12-04",
   "days": {
@@ -1226,9 +1226,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "408",
+          "campus": "Э",
+          "classroom": "каб. 408 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/2091"
@@ -1246,9 +1246,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "408",
+          "campus": "Э",
+          "classroom": "каб. 408 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/1091"
