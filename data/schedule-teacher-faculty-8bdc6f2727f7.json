@@ -4,7 +4,7 @@
   "teacher": "Волков Д.И.",
   "full_name": "Волков Дмитрий Иванович",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "from": "2026-11-02",
   "to": "2026-12-05",
   "days": {
@@ -1432,7 +1432,7 @@
           "status": "replacement",
           "zam": "1",
           "auditorium": null,
-          "campus": null,
+          "campus": "П",
           "classroom": null,
           "note": null,
           "group_list": [
@@ -1440,7 +1440,7 @@
           ],
           "original_subject": "Физ. культура",
           "original_teacher": "Смирнова Н.И.",
-          "original_classroom": "каб. СЗАЛ (Приморский)"
+          "original_classroom": null
         },
         {
           "lesson_number": 1,

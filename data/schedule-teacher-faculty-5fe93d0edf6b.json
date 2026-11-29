@@ -4,7 +4,7 @@
   "teacher": "Григорьева Н.Г.",
   "full_name": "Григорьева Надежда Геннадьевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "from": "2026-11-03",
   "to": "2026-12-04",
   "days": {
@@ -1252,9 +1252,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
+          "auditorium": "307",
           "campus": "Э",
-          "classroom": null,
+          "classroom": "каб. 307 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/2091"

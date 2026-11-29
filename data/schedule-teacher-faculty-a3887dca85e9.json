@@ -4,7 +4,7 @@
   "teacher": "Девятко Н.С.",
   "full_name": "Девятко Наталья Сергеевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "from": "2026-11-03",
   "to": "2026-12-05",
   "days": {
@@ -604,9 +604,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "203",
+          "campus": "Э",
+          "classroom": "каб. 203 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "24290907/1092"
@@ -624,9 +625,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "401",
+          "campus": "Э",
+          "classroom": "каб. 401 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "24290907/1093"

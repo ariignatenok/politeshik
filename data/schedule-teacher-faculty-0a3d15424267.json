@@ -4,7 +4,7 @@
   "teacher": "Данилова О.С.",
   "full_name": "Данилова Ольга Сергеевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -1507,9 +1507,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "349",
+          "campus": "Э",
+          "classroom": "каб. 349 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "25290907/3092"
@@ -1527,9 +1528,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "349",
+          "campus": "Э",
+          "classroom": "каб. 349 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "25290907/1092"
@@ -1547,9 +1549,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "428",
+          "campus": "Э",
+          "classroom": "каб. 428 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/2094"
@@ -1567,9 +1569,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "347",
+          "campus": "Э",
+          "classroom": "каб. 347 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "25290907/3093"
