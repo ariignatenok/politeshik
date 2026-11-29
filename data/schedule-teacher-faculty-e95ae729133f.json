@@ -4,7 +4,7 @@
   "teacher": "Дементьев В.С.",
   "full_name": "Дементьев Виталий Сергеевич",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -1511,9 +1511,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
+          "auditorium": "204",
           "campus": "Э",
-          "classroom": null,
+          "classroom": "каб. 204 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/1094"
@@ -1531,9 +1531,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
+          "auditorium": "204",
           "campus": "Э",
-          "classroom": null,
+          "classroom": "каб. 204 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/1093"

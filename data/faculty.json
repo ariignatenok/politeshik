@@ -557,8 +557,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-ac37100601c1.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:15:53.561620+00:00",
-      "fetched_at": "2026-11-27T08:15:55.067720+00:00"
+      "attempted_at": "2026-11-29T20:58:46.946186+00:00",
+      "fetched_at": "2026-11-29T20:58:48.864706+00:00"
     },
     {
       "id": "faculty-e95ae729133f",
@@ -567,8 +567,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-e95ae729133f.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:15:55.067775+00:00",
-      "fetched_at": "2026-11-27T08:15:56.759038+00:00"
+      "attempted_at": "2026-11-29T20:58:48.864736+00:00",
+      "fetched_at": "2026-11-29T20:58:50.982528+00:00"
     },
     {
       "id": "faculty-697d78220946",
@@ -577,8 +577,8 @@
       "status": "awaiting_source",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-11-27T08:15:56.759108+00:00",
-      "fetched_at": "2026-11-27T08:15:58.272469+00:00"
+      "attempted_at": "2026-11-29T20:58:50.982632+00:00",
+      "fetched_at": "2026-11-29T20:58:52.541609+00:00"
     },
     {
       "id": "faculty-04a1aadf5375",
@@ -587,8 +587,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-04a1aadf5375.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:15:58.272490+00:00",
-      "fetched_at": "2026-11-27T08:15:59.941762+00:00"
+      "attempted_at": "2026-11-29T20:58:52.541636+00:00",
+      "fetched_at": "2026-11-29T20:58:54.272385+00:00"
     },
     {
       "id": "faculty-892409579740",
@@ -597,8 +597,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-892409579740.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:15:59.941833+00:00",
-      "fetched_at": "2026-11-27T08:16:01.636002+00:00"
+      "attempted_at": "2026-11-29T20:58:54.272425+00:00",
+      "fetched_at": "2026-11-29T20:58:56.340762+00:00"
     },
     {
       "id": "faculty-0059b4806d40",
@@ -607,8 +607,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-0059b4806d40.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:16:01.636074+00:00",
-      "fetched_at": "2026-11-27T08:16:03.155260+00:00"
+      "attempted_at": "2026-11-29T20:58:56.340848+00:00",
+      "fetched_at": "2026-11-29T20:58:57.900497+00:00"
     },
     {
       "id": "faculty-9d82521c1ce8",
@@ -624,8 +624,8 @@
           "ТВиМС"
         ]
       },
-      "attempted_at": "2026-11-27T08:16:03.155349+00:00",
-      "fetched_at": "2026-11-27T08:16:04.676521+00:00"
+      "attempted_at": "2026-11-29T20:58:57.900570+00:00",
+      "fetched_at": "2026-11-29T20:58:59.460728+00:00"
     },
     {
       "id": "faculty-3694ec38c045",
@@ -634,8 +634,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-3694ec38c045.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:16:04.676588+00:00",
-      "fetched_at": "2026-11-27T08:16:06.364054+00:00"
+      "attempted_at": "2026-11-29T20:58:59.460801+00:00",
+      "fetched_at": "2026-11-29T20:59:01.541082+00:00"
     },
     {
       "id": "faculty-505e6c6a1bcf",
@@ -644,8 +644,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-505e6c6a1bcf.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:16:06.364138+00:00",
-      "fetched_at": "2026-11-27T08:16:08.046617+00:00"
+      "attempted_at": "2026-11-29T20:59:01.541169+00:00",
+      "fetched_at": "2026-11-29T20:59:03.612079+00:00"
     },
     {
       "id": "faculty-5c51f385d1e0",
@@ -654,8 +654,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-5c51f385d1e0.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:16:08.046731+00:00",
-      "fetched_at": "2026-11-27T08:16:09.566037+00:00"
+      "attempted_at": "2026-11-29T20:59:03.612199+00:00",
+      "fetched_at": "2026-11-29T20:59:05.170249+00:00"
     },
     {
       "id": "faculty-da4b3753143f",
@@ -671,8 +671,8 @@
           "ОАП"
         ]
       },
-      "attempted_at": "2026-11-27T08:16:09.566073+00:00",
-      "fetched_at": "2026-11-27T08:16:11.242012+00:00"
+      "attempted_at": "2026-11-29T20:59:05.170283+00:00",
+      "fetched_at": "2026-11-29T20:59:07.172532+00:00"
     },
     {
       "id": "faculty-8a73e464686d",
@@ -681,8 +681,8 @@
       "status": "awaiting_source",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-11-27T08:16:11.242104+00:00",
-      "fetched_at": "2026-11-27T08:16:12.761243+00:00"
+      "attempted_at": "2026-11-29T20:59:07.172605+00:00",
+      "fetched_at": "2026-11-29T20:59:08.717799+00:00"
     },
     {
       "id": "faculty-db07bc37eb0d",
@@ -695,8 +695,8 @@
           "МДК.02.03 Мат. моделирование"
         ]
       },
-      "attempted_at": "2026-11-27T08:16:12.761267+00:00",
-      "fetched_at": "2026-11-27T08:16:14.435777+00:00"
+      "attempted_at": "2026-11-29T20:59:08.717825+00:00",
+      "fetched_at": "2026-11-29T20:59:10.456777+00:00"
     },
     {
       "id": "faculty-8bff3af2c46c",
@@ -709,8 +709,8 @@
           "История России"
         ]
       },
-      "attempted_at": "2026-11-27T08:16:14.435896+00:00",
-      "fetched_at": "2026-11-27T08:16:16.127864+00:00"
+      "attempted_at": "2026-11-29T20:59:10.456874+00:00",
+      "fetched_at": "2026-11-29T20:59:12.201064+00:00"
     },
     {
       "id": "faculty-c0415f4c6d7f",
@@ -719,8 +719,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-c0415f4c6d7f.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:16:16.127949+00:00",
-      "fetched_at": "2026-11-27T08:16:17.800402+00:00"
+      "attempted_at": "2026-11-29T20:59:12.201158+00:00",
+      "fetched_at": "2026-11-29T20:59:13.943970+00:00"
     },
     {
       "id": "faculty-cc24a3d5ec0e",
@@ -729,8 +729,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-cc24a3d5ec0e.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:16:17.800496+00:00",
-      "fetched_at": "2026-11-27T08:16:19.490195+00:00"
+      "attempted_at": "2026-11-29T20:59:13.944056+00:00",
+      "fetched_at": "2026-11-29T20:59:15.678366+00:00"
     },
     {
       "id": "faculty-95fe46e97169",
@@ -739,8 +739,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-95fe46e97169.json",
       "groups": {},
-      "attempted_at": "2026-11-27T08:16:19.490272+00:00",
-      "fetched_at": "2026-11-27T08:16:21.182749+00:00"
+      "attempted_at": "2026-11-29T20:59:15.678461+00:00",
+      "fetched_at": "2026-11-29T20:59:17.452959+00:00"
     },
     {
       "id": "faculty-564e44d489d2",
@@ -756,8 +756,8 @@
           "Архитектура аппаратных средств"
         ]
       },
-      "attempted_at": "2026-11-27T08:16:21.182846+00:00",
-      "fetched_at": "2026-11-27T08:16:22.855158+00:00"
+      "attempted_at": "2026-11-29T20:59:17.453046+00:00",
+      "fetched_at": "2026-11-29T20:59:19.194812+00:00"
     },
     {
       "id": "faculty-d5393280cf21",
@@ -770,8 +770,8 @@
           "МДК.01.01 Разработка программных модулей"
         ]
       },
-      "attempted_at": "2026-11-27T08:16:22.855244+00:00",
-      "fetched_at": "2026-11-27T08:16:24.378341+00:00"
+      "attempted_at": "2026-11-29T20:59:19.194887+00:00",
+      "fetched_at": "2026-11-29T20:59:20.748960+00:00"
     },
     {
       "id": "faculty-1d2021b0b92c",
@@ -780,8 +780,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-1d2021b0b92c.json",
       "groups": {},
-      "attempted_at": "2026-11-27T18:16:59.769060+00:00",
-      "fetched_at": "2026-11-27T18:17:01.588141+00:00"
+      "attempted_at": "2026-11-29T20:59:20.749013+00:00",
+      "fetched_at": "2026-11-29T20:59:22.488752+00:00"
     },
     {
       "id": "faculty-d50e575fd99c",
@@ -790,8 +790,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-d50e575fd99c.json",
       "groups": {},
-      "attempted_at": "2026-11-27T18:17:01.588213+00:00",
-      "fetched_at": "2026-11-27T18:17:03.392794+00:00"
+      "attempted_at": "2026-11-29T20:59:22.488854+00:00",
+      "fetched_at": "2026-11-29T20:59:24.220877+00:00"
     },
     {
       "id": "faculty-0e14e15cf3d5",
@@ -804,8 +804,8 @@
           "История России"
         ]
       },
-      "attempted_at": "2026-11-27T18:17:03.392857+00:00",
-      "fetched_at": "2026-11-27T18:17:05.174184+00:00"
+      "attempted_at": "2026-11-29T20:59:24.220989+00:00",
+      "fetched_at": "2026-11-29T20:59:25.959810+00:00"
     },
     {
       "id": "faculty-376b688a1992",
@@ -814,8 +814,8 @@
       "status": "awaiting_source",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-11-27T18:17:05.174254+00:00",
-      "fetched_at": "2026-11-27T18:17:06.929552+00:00"
+      "attempted_at": "2026-11-29T20:59:25.959934+00:00",
+      "fetched_at": "2026-11-29T20:59:27.703979+00:00"
     },
     {
       "id": "faculty-9ca49d11c704",
@@ -824,8 +824,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-9ca49d11c704.json",
       "groups": {},
-      "attempted_at": "2026-11-27T18:17:06.929576+00:00",
-      "fetched_at": "2026-11-27T18:17:08.332551+00:00"
+      "attempted_at": "2026-11-29T20:59:27.704004+00:00",
+      "fetched_at": "2026-11-29T20:59:29.256811+00:00"
     },
     {
       "id": "faculty-3157d1358a43",

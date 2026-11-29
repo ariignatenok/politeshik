@@ -4,7 +4,7 @@
   "teacher": "Дубейко П.С.",
   "full_name": "Дубейко Полина Сергеевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-27",
+  "checked_at": "2026-11-29",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -1072,7 +1072,7 @@
           "status": "replacement",
           "zam": "1",
           "auditorium": null,
-          "campus": null,
+          "campus": "П",
           "classroom": null,
           "note": null,
           "group_list": [
@@ -1080,7 +1080,7 @@
           ],
           "original_subject": "История",
           "original_teacher": "Фурсова А.В.",
-          "original_classroom": "каб. 310 (Приморский)"
+          "original_classroom": null
         }
       ],
       "week_number": 13,
