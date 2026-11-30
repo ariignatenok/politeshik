@@ -196,34 +196,44 @@ const AttReport = {
    * @param {string} group Номер группы для заголовка.
    * @returns {Object} spec (для Xlsx.build), days — число дней, columns — число колонок пар, students — число студентов.
    */
-  matrix(ym, group) {
+  matrix(ym, group, {planned = false, splitNames = false} = {}) {
     const today = U.iso(U.today()),
       from = ym + '-01' < ATT_START ? ATT_START : ym + '-01',
       end = monthEnd(ym),
       to = end > today ? today : end,
+      calendarEnd = planned ? end : to,
       WD = ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'],
       people = AttReport.people(),
       days = [];
-    for (let d = U.fromISO(from), e = U.fromISO(to); d <= e; d = U.addDays(d, 1)) {
-      const di = U.iso(d),
-        cols = [],
+    for (let d = U.fromISO(from), e = U.fromISO(calendarEnd); d <= e; d = U.addDays(d, 1)) {
+      const di = U.iso(d);
+      if (di > today && !ScheduleSync.day(di)) continue;
+      const cols = [],
         seen = {};
       ['1', '2'].forEach(sg =>
         Att.pairs(di, sg).forEach(pr => {
           const l = pr.lessons[0],
             eng = l.subjectId === 's_eng',
-            key = pr.pair + '|' + l.subjectId + '|' + (eng ? l.who || '' : '');
+            who = (eng || splitNames) ? l.who || '' : '',
+            key = pr.pair + '|' + l.subjectId + '|' + who;
           if (seen[key]) return;
           seen[key] = true;
           const sb = subj(l.subjectId);
           cols.push({
             pair: pr.pair,
             subjectId: l.subjectId,
-            who: eng ? l.who || '' : '',
+            who,
             header: eng ? 'Англ. ' + String(l.who || '').split(' ')[0] : sb ? sb.short || sb.name : ''
           });
         })
       );
+      if (splitNames) {
+        const headings = cols.map(col => col.pair + '|' + col.header);
+        cols.forEach((col, i) => {
+          if (headings.indexOf(headings[i]) !== headings.lastIndexOf(headings[i]) && col.who)
+            col.header += ' · ' + col.who;
+        });
+      }
       cols.sort((x, y) => x.pair - y.pair || x.header.localeCompare(y.header, 'ru'));
       if (cols.length)
         days.push({
@@ -232,7 +242,7 @@ const AttReport = {
           cols
         });
     }
-    const first = 2,
+    const first = splitNames ? 3 : 2,
       nDay = days.reduce((s, x) => s + x.cols.length, 0),
       sumStart = first + nDay,
       sumHeads = ['П', 'О', 'Н', 'Уваж.', '%', 'Пропуски без ув., ч'],
@@ -240,6 +250,11 @@ const AttReport = {
       r2 = [{v: '№ ФИО', s: 'head'}],
       merges = [],
       widths = [32];
+    if (splitNames) {
+      r1.unshift({v: '', s: 'head'});
+      r2.splice(0, 1, {v: '№', s: 'head'}, {v: 'ФИО', s: 'head'});
+      widths.unshift(5);
+    }
     let c = first;
     days.forEach(day => {
       day.cols.forEach((col, i) => {
@@ -260,13 +275,13 @@ const AttReport = {
       rows = [r1, r2];
     people.forEach(person => {
       const r = person.r,
-        row = [{v: r.n + '. ' + r.name, s: 'name'}];
+        row = splitNames ? [{v: r.n, s: 'name'}, {v: r.name, s: 'name'}] : [{v: r.n + '. ' + r.name, s: 'name'}];
       days.forEach(day =>
         day.cols.forEach(col => {
           const it = AttReport.entry(person, day.date, col.pair),
             same = it && it.subjectId === col.subjectId && (col.who === '' || it.teacher === col.who);
           if (!same) return row.push({v: '', s: 'blank'});
-          const letter = ['уп','у'].includes(it.st) ? 'УП' : it.st;
+          const letter = day.date > today ? '' : ['уп','у'].includes(it.st) ? 'УП' : it.st;
           row.push({v: letter || '', s: letter ? letterStyle[letter] : 'num'});
         })
       );
@@ -290,7 +305,7 @@ const AttReport = {
         merges,
         widths,
         heights: {1: 44},
-        freeze: {cols: 1, rows: 2}
+        freeze: {cols: first - 1, rows: 2}
       },
       days: days.length,
       columns: nDay,
