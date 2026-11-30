@@ -1,0 +1,41 @@
+name: Notify Telegram about timetable changes
+
+on:
+  workflow_run:
+    workflows: [Sync Polytech schedule]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-schedule-notifications
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        with:
+          path: .notification-state
+          key: telegram-timetable-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: telegram-timetable-v1-
+      - name: Send timetable changes
+        run: python3 scripts/notify_schedule_telegram.py
+        env:
+          POLITESHIK_TELEGRAM_TOKEN: ${{ secrets.POLITESHIK_TELEGRAM_TOKEN }}
+          POLITESHIK_TELEGRAM_CHATS: ${{ secrets.POLITESHIK_TELEGRAM_CHATS }}
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.notification-state/schedule.json') != ''
+        with:
+          path: .notification-state
+          key: telegram-timetable-v1-${{ github.run_id }}-${{ github.run_attempt }}
