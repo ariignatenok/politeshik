@@ -1,24 +1,19 @@
 'use strict';
 
-/**
- * Буквы статусов, которые уходят в Google Таблицу.
- * @type {Object<string,string>}
- */
-const GS_LETTER = {п: 'П', о: 'О', н: 'Н', у: 'У', уп: 'УП'};
-
 const GoogleSync = {
   KEY: 'politeshik:gsync',
-  timer: null,
-  queue: [],
+  pending: new Map(),
+
+  key() { return GoogleSync.KEY + ":" + GROUP_NAME; },
 
   /**
    * Возвращает сохранённые настройки синхронизации (хранятся только на этом устройстве).
    * @returns {Object} url, token, auto, last.
    */
   config() {
-    const base = {url: '', token: '', auto: false, last: null, ym: '', group: GROUP_NAME, groups: [GROUP_NAME]};
+    const base = {url: '', token: '', auto: false, last: null, ym: ''};
     try {
-      return Object.assign(base, JSON.parse(window.localStorage.getItem(GoogleSync.KEY) || '{}'));
+      return Object.assign(base, JSON.parse(window.localStorage.getItem(GoogleSync.key()) || '{}'));
     } catch (error) {
       return base;
     }
@@ -32,7 +27,7 @@ const GoogleSync = {
   save(patch) {
     const cfg = Object.assign(GoogleSync.config(), patch);
     try {
-      window.localStorage.setItem(GoogleSync.KEY, JSON.stringify(cfg));
+      window.localStorage.setItem(GoogleSync.key(), JSON.stringify(cfg));
     } catch (error) { }
     return cfg;
   },
@@ -46,53 +41,16 @@ const GoogleSync = {
     return /^https:\/\/script\.google\.com\/(a\/[^/]+\/)?macros\/s\/[\w-]+\/exec$/.test(String(url || '').trim());
   },
 
-  /**
-   * Превращает запись об отметке в данные для таблицы.
-   * @param {Object} it Запись из AttReport.entry или items.
-   * @returns {Object} Данные: дата, пара, предмет, студент, статус и подсказки для поиска колонки.
-   */
-  record(it) {
-    const same = Att.pairs(it.date, it.r.sub)
-      .filter(x => x.lessons[0].subjectId === it.subjectId)
-      .map(x => x.pair)
-      .sort((a, b) => a - b);
-    return {
-      date: it.date,
-      pair: it.pair,
-      slot: QuickAtt.pairsOfDay(it.date).indexOf(it.pair) + 1,
-      nth: same.indexOf(it.pair) + 1,
-      same: same.length,
-      subject: it.subject,
-      subjectFull: it.subjectFull,
-      teacher: it.teacher,
-      student: AttReport.pretty(it.r),
-      n: it.r.n,
-      rid: it.r.id,
-      sub: it.r.sub,
-      status: GS_LETTER[it.st] || '',
-      kind: it.kind || ''
-    };
-  },
-
-  /**
-   * Отправляет одно сообщение на адрес скрипта.
-   * @param {Object} cfg Настройки.
-   * @param {Object} payload Данные.
-   * @returns {Promise<Object>} {ok, data, opaque} или {ok:false, error}.
-   */
   async post(cfg, payload) {
-    const body = JSON.stringify(Object.assign({source: 'politeshik', token: cfg.token}, payload));
+    if (!GoogleSync.isUrl(cfg.url) || !cfg.token) return {ok: false, error: 'Укажите адрес и ключ скрипта этой группы'};
+    const body = JSON.stringify({...payload, source: 'politeshik', token: cfg.token});
     try {
-      const res = await fetch(cfg.url, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body, redirect: 'follow'});
-      const data = await res.json();
-      return data && data.ok ? {ok: true, data} : {ok: false, error: (data && data.error) || 'Скрипт не принял данные'};
+      const response = await fetch(cfg.url, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body});
+      const result = await response.json();
+      if (result.version !== 'v5' && result.ok) return {ok: false, error: 'Обновите Apps Script до версии v5'};
+      return result;
     } catch (error) {
-      try {
-        await fetch(cfg.url, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body});
-        return {ok: true, opaque: true, data: {}};
-      } catch (error2) {
-        return {ok: false, error: 'Нет связи со скриптом. Проверьте ссылку и интернет.'};
-      }
+      return {ok: false, error: 'Google не подтвердил запрос. Проверьте ссылку и повторите отправку.'};
     }
   },
 
@@ -128,138 +86,46 @@ const GoogleSync = {
     return U.iso(new Date(p[0], p[1], 1)).slice(0, 7);
   },
 
-  /**
-   * Делает параметры месяца и группы для скрипта: {month: «Ноябрь», ym: «2026-11», group}.
-   * @param {string} ym Месяц ГГГГ-ММ.
-   * @param {string} group Номер группы.
-   * @returns {Object} Параметры.
-   */
-  meta(ym, group) {
-    const w = monthWord(ym);
-    return {month: w.charAt(0).toUpperCase() + w.slice(1), ym, group: group || GROUP_NAME};
-  },
-
-  /**
-   * Проверяет номер группы (например 25290909/3091, у заочных с буквой «з» впереди).
-   * @param {string} g Номер.
-   * @returns {boolean} true, если верный.
-   */
-  isGroup(g) {
-    return /^з?\d{8}\/\d{4}$/.test(String(g || '').trim());
-  },
-
-  /**
-   * Возвращает выбранные в окне месяц и группу (или сохранённые раньше).
-   * @returns {Object} {ym, group}.
-   */
   picked() {
-    const cfg = GoogleSync.config(),
-      val = id => (document.getElementById(id) || {}).value;
-    return {
-      ym: val('gs-month') || cfg.ym || U.iso(U.today()).slice(0, 7),
-      group: (val('gs-group') || cfg.group || GROUP_NAME).trim()
-    };
+    const select = document.getElementById('gs-month');
+    return {ym: select?.value || GoogleSync.config().ym || U.iso(U.today()).slice(0, 7), group: GROUP_NAME};
   },
 
-  /**
-   * Проверяет связь со скриптом.
-   * @returns {Promise<Object>} Результат.
-   */
-  async ping() {
+  ping() {
+    return GoogleSync.post(GoogleSync.config(), {action: 'ping', group: GROUP_NAME});
+  },
+
+  async publish(ym, dry = false) {
+    const group = GROUP_NAME;
     const cfg = GoogleSync.config();
-    if (!GoogleSync.isUrl(cfg.url)) return {ok: false, error: 'Вставьте ссылку Web App (оканчивается на /exec)'};
-    return GoogleSync.post(cfg, {action: 'ping'});
+    if (!Cloud.isAdmin) return {ok: false, error: 'Выгрузка доступна старосте или администратору'};
+    if (!Cloud.admReady) return {ok: false, error: 'Дождитесь загрузки журнала группы'};
+    const loaded = await AttReport.load(true);
+    if (GROUP_NAME !== group || !Cloud.isAdmin || !Cloud.admReady) return {ok: false, error: 'Группа изменилась. Повторите отправку из её журнала.'};
+    if (!loaded) return {ok: false, error: 'Не удалось загрузить журнал. Повторите отправку позже.'};
+    const matrix = AttReport.matrix(ym, group, {planned: true, splitNames: true});
+    const result = await GoogleSync.post(cfg, {action: 'journal', group, ym, dry, spec: matrix.spec});
+    if (result.ok && !dry && GROUP_NAME === group)
+      GoogleSync.save({last: {at: new Date().toISOString(), ym}});
+    return result;
   },
 
-  /**
-   * Отправляет записи пачками.
-   * @param {Array<Object>} records Записи для таблицы.
-   * @param {Function} progress Функция, получающая (отправлено, всего).
-   * @param {Object} opts dry: true, чтобы только проверить, ничего не записывая.
-   * @returns {Promise<Object>} ok, written, skipped, reasons, sample, version, opaque.
-   */
-  async send(records, progress, opts) {
-    const cfg = GoogleSync.config(),
-      dry = !!(opts && opts.dry),
-      meta = (opts && opts.meta) || {};
-    if (!GoogleSync.isUrl(cfg.url)) return {ok: false, error: 'Ссылка на скрипт не указана'};
-    const out = {ok: true, dry, written: 0, skipped: [], skippedCount: 0, reasons: {}, sample: [], warnings: [], warningCount: 0, addedColumns: 0, diag: null, sheet: '', created: false, willCreate: false, version: '', opaque: false, total: records.length};
-    for (let i = 0; i < records.length; i += 120) {
-      const part = records.slice(i, i + 120),
-        res = await GoogleSync.post(cfg, Object.assign({records: part, dry}, meta));
-      if (!res.ok) return Object.assign(out, {ok: false, error: res.error});
-      if (res.opaque) out.opaque = true;
-      const d = res.data || {};
-      out.version = d.version || out.version;
-      out.sheet = d.sheet || out.sheet;
-      out.created = out.created || !!d.created;
-      out.willCreate = out.willCreate || !!d.willCreate;
-      out.written += d.written || 0;
-      out.addedColumns += d.addedColumns || 0;
-      out.skipped = out.skipped.concat(d.skipped || []);
-      out.skippedCount += d.skippedCount || (d.skipped || []).length;
-      out.warningCount += d.warningCount || (d.warnings || []).length;
-      if (!out.warnings.length) out.warnings = d.warnings || [];
-      Object.keys(d.reasons || {}).forEach(k => {
-        out.reasons[k] = (out.reasons[k] || 0) + d.reasons[k];
-      });
-      if (!out.sample.length) out.sample = d.sample || [];
-      if (!out.diag && d.diag) out.diag = d.diag;
-      if (progress) progress(Math.min(records.length, i + 120), records.length);
-    }
-    if (!dry) GoogleSync.save({last: {at: new Date().toISOString(), total: out.total, written: out.written, skipped: out.skippedCount, opaque: out.opaque}});
-    return out;
+  summary(result) {
+    if (!result.ok) return U.esc(result.error || 'Ошибка Google');
+    return (result.dry ? 'Проверка пройдена: ' : 'Обновлён лист: ') +
+      U.esc(result.sheet) + ' · студентов: ' + U.esc(result.students) +
+      (result.url && /^https:\/\/docs\.google\.com\/spreadsheets\/d\/[\w-]+\/edit(?:#gid=\d+)?$/.test(result.url)
+        ? ' · <a href="' + U.esc(result.url) + '" target="_blank" rel="noopener">Открыть таблицу</a>' : '');
   },
 
-  /**
-   * Собирает понятный отчёт о том, что скрипт сделал (или сделал бы).
-   * @param {Object} res Результат send().
-   * @returns {string} HTML.
-   */
-  summary(res) {
-    if (res.opaque)
-      return 'Отправлено: ' + res.total + '. Браузер не показывает ответ Google, откройте таблицу и проверьте ячейки.';
-    const lines = [(res.dry ? 'Проверка, в таблицу ничего не записано: подойдёт ' : 'Записано в таблицу: ') + res.written + ' из ' + res.total];
-    if (res.sheet)
-      lines.push('Лист: «' + U.esc(res.sheet) + '»' + (res.created ? ' (создан автоматически)' : res.willCreate ? ' (будет создан при отправке)' : '') + (res.addedColumns ? ', добавлено колонок: ' + res.addedColumns : ''));
-    if (res.version !== 'v4') lines.push('<b>Скрипт старой версии:</b> вставьте новый код в Apps Script и сделайте «Развернуть» → «Управление развертываниями» → карандаш → «Новая версия».');
-    const why = Object.keys(res.reasons || {}).map(k => k + ' (' + res.reasons[k] + ')');
-    if (res.diag && res.skippedCount && Object.keys(res.reasons || {}).some(k => /нет студента|нет даты/.test(k)))
-      lines.push(
-        'Скрипт видит в листе «' + U.esc(res.diag.sheet) + '»: студентов ' + res.diag.students + (res.diag.firstStudents.length ? ' (например: ' + U.esc(res.diag.firstStudents.slice(0, 3).join('; ')) + ')' : '') + '; даты в строке ' + res.diag.dateRow + ', предметы в строке ' + res.diag.subjectRow + ', ФИО в колонке ' + res.diag.nameColumn + '.'
-      );
-    if (res.skippedCount) lines.push('Не нашлось места: ' + res.skippedCount + '. Причины: ' + U.esc(why.slice(0, 4).join('; ')));
-    if (res.warningCount) {
-      lines.push('Предупреждений: ' + res.warningCount + ' (записано, но проверьте):');
-      (res.warnings || []).slice(0, 3).forEach(x => lines.push(U.esc(x.student + ', ' + x.date.split('-').reverse().join('.') + ': ' + x.text)));
-    }
-    (res.sample || []).slice(0, 4).forEach(s => {
-      lines.push(
-        U.esc(s.student + ', ' + s.date.split('-').reverse().join('.') + ', пара ' + s.pair + ' «' + s.subject + '» → «' + s.value + '» в ячейку ' + s.cell + ' (колонка «' + s.column + '», день «' + s.day + '», строка «' + s.row + '»)')
-      );
-    });
-    return lines.join('<br>');
-  },
-
-  /**
-   * Собирает отметки за выбранный период и отправляет их (или только проверяет).
-   * @param {HTMLElement} el Нажатая кнопка.
-   * @param {boolean} dry true — проверка без записи.
-   */
   async run(el, dry) {
     GoogleSync.readForm();
-    const pk = GoogleSync.picked();
-    if (!GoogleSync.isGroup(pk.group)) return GoogleSync.say('Номер группы должен быть вида 25290909/3091', true);
-    const rg = [pk.ym < ATT_START.slice(0, 7) ? ATT_START : pk.ym + '-01', monthEnd(pk.ym)];
+    const {ym} = GoogleSync.picked();
     el.disabled = true;
+    GoogleSync.say('Собираю журнал за ' + U.esc(GoogleSync.monthTitle(ym)) + '…');
     try {
-      GoogleSync.say('Собираю отметки за ' + U.esc(GoogleSync.monthTitle(pk.ym)) + '…');
-      const records = await GoogleSync.collect(rg[0], rg[1]);
-      if (!records.length) return GoogleSync.say('Нет отметок за ' + U.esc(GoogleSync.monthTitle(pk.ym)), true);
-      const res = await GoogleSync.send(records, (done, all) => GoogleSync.say((dry ? 'Проверено ' : 'Отправлено ') + done + ' из ' + all + '…'), {dry, meta: GoogleSync.meta(pk.ym, pk.group)});
-      if (!res.ok) return GoogleSync.say(U.esc(res.error), true);
-      GoogleSync.say(GoogleSync.summary(res), res.written === 0 && !res.opaque);
-      if (!dry) App.renderSoft();
+      const result = await GoogleSync.publish(ym, dry);
+      GoogleSync.say(GoogleSync.summary(result), !result.ok);
     } finally {
       el.disabled = false;
     }
@@ -289,76 +155,27 @@ const GoogleSync = {
     }
   },
 
-  /**
-   * Собирает записи всей группы за период.
-   * @param {string} from Начало.
-   * @param {string} to Конец.
-   * @returns {Promise<Array<Object>>} Записи.
-   */
-  async collect(from, to) {
-    await AttReport.load(true);
-    return AttReport.items(from, to).map(GoogleSync.record);
+  queueMonths(keys) {
+    if (!Cloud.isAdmin || !GoogleSync.config().auto) return;
+    const group = GROUP_NAME;
+    for (const ym of new Set(keys.map(key => key.slice(0, 7)))) {
+      const id = group + '|' + ym;
+      clearTimeout(GoogleSync.pending.get(id));
+      GoogleSync.pending.set(id, setTimeout(async () => {
+        GoogleSync.pending.delete(id);
+        if (GROUP_NAME !== group || !GoogleSync.config().auto) return;
+        const res = await GoogleSync.publish(ym);
+        if (!res.ok) toast('Google: ' + res.error);
+      }, 1500));
+    }
   },
 
-  /**
-   * Ставит записи в очередь для автоматической отправки.
-   * @param {Array<Object>} records Записи.
-   */
-  enqueue(records) {
-    const cfg = GoogleSync.config();
-    if (!cfg.auto || !GoogleSync.isUrl(cfg.url) || !records.length) return;
-    GoogleSync.queue = GoogleSync.queue.concat(records);
-    clearTimeout(GoogleSync.timer);
-    GoogleSync.timer = setTimeout(async () => {
-      const batch = GoogleSync.queue.splice(0),
-        byMonth = {};
-      batch.forEach(r => {
-        (byMonth[r.date.slice(0, 7)] = byMonth[r.date.slice(0, 7)] || []).push(r);
-      });
-      for (const ym of Object.keys(byMonth).sort()) {
-        const res = await GoogleSync.send(byMonth[ym], null, {meta: GoogleSync.meta(ym, GoogleSync.config().group)});
-        if (!res.ok) return toast('Google: не удалось отправить отметки. Нажмите «Отправить в Google» позже');
-      }
-    }, 1500);
-  },
-
-  /**
-   * Отправляет в Google отметки, которые староста только что изменил у одного студента.
-   * @param {string} uid Аккаунт студента.
-   * @param {Object<string,string>} changes Изменённые отметки вида {"дата|пара": статус}.
-   */
   autoMarks(uid, changes) {
-    if (!GoogleSync.config().auto) return;
-    const prof = (Cloud.adm.profiles || {})[uid] || {},
-      r = ROSTER_BY_ID[prof.rid];
-    if (!r || r.flag) return;
-    const person = {r, marks: Object.assign({}, ((Cloud.adm.att || {})[uid] || {}).marks), certs: ((Cloud.adm.certs || {})[uid] || {}).items || []};
-    const records = Object.keys(changes)
-      .map(key => AttReport.entry(person, key.split('|')[0], Number(key.split('|')[1])))
-      .filter(Boolean)
-      .map(GoogleSync.record);
-    GoogleSync.enqueue(records);
+    GoogleSync.queueMonths(Object.keys(changes));
   },
 
-  /**
-   * Отправляет в Google пары, которые только что внесены из журнала.
-   * @param {Array<string>} keys Пары вида «дата|номер».
-   */
-  async autoKeys(keys) {
-    if (!GoogleSync.config().auto) return;
-    await AttReport.load(true);
-    const set = {};
-    keys.forEach(k => {
-      set[k] = true;
-    });
-    const records = [];
-    AttReport.people().forEach(person => {
-      keys.forEach(key => {
-        const it = AttReport.entry(person, key.split('|')[0], Number(key.split('|')[1]));
-        if (it && it.st) records.push(GoogleSync.record(it));
-      });
-    });
-    GoogleSync.enqueue(records);
+  autoKeys(keys) {
+    GoogleSync.queueMonths(keys);
   },
 
   /**
@@ -394,8 +211,7 @@ const GoogleSync = {
         '> Отправлять автоматически, когда староста ставит отметку или вносит пары из журнала</label>' +
         '<div class="head-actions" style="margin:8px 0 14px"><button class="btn primary" data-action="gs-save">Сохранить</button><button class="btn" data-action="gs-test">Проверить связь</button></div>' +
         f('Выберите месяц', '<select class="input" id="gs-month">' + GoogleSync.monthList().map(m => '<option value="' + m.ym + '"' + (m.ym === pickedYm ? ' selected' : '') + '>' + U.esc(m.label) + '</option>').join('') + '</select>') +
-        f('Выберите группу', '<input class="input" id="gs-group" list="gs-groups" value="' + U.esc(cfg.group || GROUP_NAME) + '" placeholder="25290909/3091" autocomplete="off"><datalist id="gs-groups">' + (cfg.groups || [GROUP_NAME]).map(x => '<option value="' + U.esc(x) + '"></option>').join('') + '</datalist>') +
-        '<p class="md-help">В таблицу уйдут отметки только за выбранный месяц, в лист с его названием (если листа нет, он создастся сам). Номер группы передаётся в скрипт; данные берутся из вашей группы.</p>' +
+        '<p class="md-help">Группа ' + U.esc(GROUP_NAME) + '. Каждый месяц сохраняется на отдельном листе, например «Ноябрь 2026». Настройки подключения хранятся отдельно для каждой группы.</p>' +
         '<div class="head-actions" style="margin-bottom:6px"><button class="btn" data-action="gs-dry">Проверить без записи</button><button class="btn" data-action="gs-xls">' + ICONS.arrowDown + ' Скачать в Excel (таблица)</button></div>' +
         '<button class="btn primary big" data-action="gs-send">Отправить в Google</button>' +
         '<div id="gs-status" class="md-help" style="margin-top:10px"></div></div>',
@@ -414,17 +230,6 @@ const GoogleSync = {
   },
 
   /**
-   * Возвращает список сохранённых групп с добавленной новой (если номер верный).
-   * @param {string} g Номер группы.
-   * @returns {Array<string>} Список.
-   */
-  groupsWith(g) {
-    const list = (GoogleSync.config().groups || [GROUP_NAME]).slice();
-    if (GoogleSync.isGroup(g) && list.indexOf(g) < 0) list.push(g);
-    return list.slice(-20);
-  },
-
-  /**
    * Читает поля окна и сохраняет настройки.
    * @returns {Object} Сохранённые настройки.
    */
@@ -434,9 +239,7 @@ const GoogleSync = {
       url: val('gs-url').trim(),
       token: val('gs-token').trim(),
       auto: !!(document.getElementById('gs-auto') || {}).checked,
-      ym: val('gs-month') || GoogleSync.config().ym,
-      group: val('gs-group').trim() || GoogleSync.config().group,
-      groups: GoogleSync.groupsWith(val('gs-group').trim())
+      ym: val('gs-month') || GoogleSync.config().ym
     });
   }
 };
