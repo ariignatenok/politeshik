@@ -4,7 +4,7 @@
   "teacher": "Смирнов А.Н.",
   "full_name": "Смирнов Александр Николаевич",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -1392,9 +1392,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "ск5",
+          "campus": "Э",
+          "classroom": "каб. ск5 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/1095"
@@ -1407,17 +1407,18 @@
           "lesson_number": 2,
           "subject": "Физ. культура",
           "teacher": "Смирнов А.Н.",
-          "group": "24290907/3111",
+          "group": "24290907/3111, 25290907/1092",
           "subgroup": 0,
-          "is_stream": false,
+          "is_stream": true,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "ск5",
+          "campus": "Э",
+          "classroom": "каб. ск5 (Энгельса)",
           "note": null,
           "group_list": [
-            "24290907/3111"
+            "24290907/3111",
+            "25290907/1092"
           ],
           "original_subject": null,
           "original_teacher": null,
@@ -1432,9 +1433,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "ск5",
+          "campus": "Э",
+          "classroom": "каб. ск5 (Энгельса)",
           "note": null,
           "group_list": [
             "23290907/1093"
@@ -1452,9 +1453,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "ск5",
+          "campus": "Э",
+          "classroom": "каб. ск5 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/1093"
@@ -1479,9 +1480,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": "\"",
+          "auditorium": "ск5",
           "campus": "П",
-          "classroom": "каб. \" (Приморский)",
+          "classroom": "каб. ск5 (Приморский)",
           "note": null,
           "group_list": [
             "25294316/3091"

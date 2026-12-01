@@ -4,7 +4,7 @@
   "teacher": "Тлеумбетов Т.Д.",
   "full_name": "Тлеумбетов Тимур Денисович",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-02",
   "to": "2026-12-05",
   "days": {
@@ -1608,9 +1608,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "417",
+          "campus": "Э",
+          "classroom": "каб. 417 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "25290907/2093"
@@ -1628,9 +1629,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "325",
+          "campus": "Э",
+          "classroom": "каб. 325 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "25290909/3091"
@@ -1648,9 +1650,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "203",
+          "campus": "Э",
+          "classroom": "каб. 203 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "26290909/3091"
@@ -1668,9 +1671,10 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "341",
+          "campus": "Э",
+          "classroom": "каб. 341 (Энгельса)",
+          "computers": true,
           "note": null,
           "group_list": [
             "26290911/3112"
@@ -1688,13 +1692,13 @@
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП_лр",
+          "subject": "ОТМЕНА",
           "teacher": "Тлеумбетов Т.Д.",
           "group": "25290907/2094",
           "subgroup": 2,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -1702,29 +1706,9 @@
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "ОАП_лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/1095",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/1095"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_subject": "ОАП_лр",
+          "original_teacher": "Тлеумбетов Т.Д.",
+          "original_classroom": "каб. 325 (Энгельса)"
         }
       ],
       "week_number": 14,

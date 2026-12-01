@@ -4,7 +4,7 @@
   "teacher": "Субботин А.А.",
   "full_name": "Субботин Андрей Александрович",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-07",
   "to": "2026-12-02",
   "days": {
@@ -446,13 +446,13 @@
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Матем. аппарат в отр. ИТ",
+          "subject": "ОТМЕНА",
           "teacher": "Субботин А.А.",
           "group": "26290911/3111",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -460,28 +460,8 @@
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "Матем. аппарат в отр. ИТ",
-          "teacher": "Субботин А.А.",
-          "group": "26290911/3112",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3112"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
+          "original_subject": "Матем. аппарат в отр. ИТ",
+          "original_teacher": "Субботин А.А.",
           "original_classroom": null
         }
       ],
@@ -500,9 +480,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "243",
+          "campus": "Э",
+          "classroom": "каб. 243 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/3111"
@@ -520,9 +500,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "243",
+          "campus": "Э",
+          "classroom": "каб. 243 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/3112"
@@ -540,9 +520,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "243",
+          "campus": "Э",
+          "classroom": "каб. 243 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/3111"

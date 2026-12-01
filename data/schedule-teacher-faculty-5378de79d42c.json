@@ -4,7 +4,7 @@
   "teacher": "Симоненко С.И.",
   "full_name": "Симоненко Святослав Иванович",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -1293,13 +1293,13 @@
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "БЖД",
+          "subject": "ОТМЕНА",
           "teacher": "Симоненко С.И.",
           "group": "25290907/3091",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -1307,59 +1307,19 @@
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "БЖД",
-          "teacher": "Симоненко С.И.",
-          "group": "25290907/3093",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/3093"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "БЖД",
-          "teacher": "Симоненко С.И.",
-          "group": "25290907/2093",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/2093"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
+          "original_subject": "БЖД",
+          "original_teacher": "Симоненко С.И.",
           "original_classroom": null
         },
         {
           "lesson_number": 4,
-          "subject": "ОБиЗР",
+          "subject": "ОТМЕНА",
           "teacher": "Симоненко С.И.",
           "group": "26292706/1092",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -1367,8 +1327,8 @@
           "group_list": [
             "26292706/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
+          "original_subject": "ОБиЗР",
+          "original_teacher": "Симоненко С.И.",
           "original_classroom": null
         }
       ],
@@ -1387,9 +1347,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "222",
+          "campus": "Э",
+          "classroom": "каб. 222 (Энгельса)",
           "note": null,
           "group_list": [
             "25290909/3091"
@@ -1407,9 +1367,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "222",
+          "campus": "Э",
+          "classroom": "каб. 222 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/3092"
@@ -1427,9 +1387,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "222",
+          "campus": "Э",
+          "classroom": "каб. 222 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/2094"
@@ -1447,9 +1407,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "222",
+          "campus": "Э",
+          "classroom": "каб. 222 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/2092"

@@ -4,7 +4,7 @@
   "teacher": "Селифонтова А.С.",
   "full_name": "Селифонтова Анна Сергеевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-02",
   "to": "2026-12-05",
   "days": {
@@ -2370,9 +2370,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
+          "auditorium": "113",
           "campus": "П",
-          "classroom": null,
+          "classroom": "каб. 113 (Приморский)",
           "note": null,
           "group_list": [
             "24294315/3111"
@@ -2390,9 +2390,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
+          "auditorium": "113",
           "campus": "П",
-          "classroom": null,
+          "classroom": "каб. 113 (Приморский)",
           "note": null,
           "group_list": [
             "24294315/3111"

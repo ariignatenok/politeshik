@@ -1687,8 +1687,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-a9beb40dc7fd.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:25.256635+00:00",
-      "fetched_at": "2026-11-28T17:46:26.770074+00:00"
+      "attempted_at": "2026-12-01T20:53:32.135999+00:00",
+      "fetched_at": "2026-12-01T20:53:34.068121+00:00"
     },
     {
       "id": "faculty-353f5e54045e",
@@ -1697,8 +1697,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-353f5e54045e.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:26.770112+00:00",
-      "fetched_at": "2026-11-28T17:46:28.294843+00:00"
+      "attempted_at": "2026-12-01T20:53:34.068160+00:00",
+      "fetched_at": "2026-12-01T20:53:36.147261+00:00"
     },
     {
       "id": "faculty-5378de79d42c",
@@ -1711,8 +1711,8 @@
           "БЖД"
         ]
       },
-      "attempted_at": "2026-11-28T17:46:28.294933+00:00",
-      "fetched_at": "2026-11-28T17:46:30.078131+00:00"
+      "attempted_at": "2026-12-01T20:53:36.147350+00:00",
+      "fetched_at": "2026-12-01T20:53:38.053186+00:00"
     },
     {
       "id": "faculty-2b3058ed4821",
@@ -1721,8 +1721,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-2b3058ed4821.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:30.078256+00:00",
-      "fetched_at": "2026-11-28T17:46:31.589058+00:00"
+      "attempted_at": "2026-12-01T20:53:38.053266+00:00",
+      "fetched_at": "2026-12-01T20:53:39.901126+00:00"
     },
     {
       "id": "faculty-a495f649adf4",
@@ -1738,8 +1738,8 @@
           "Правовое обеспечение ПД"
         ]
       },
-      "attempted_at": "2026-11-28T17:46:31.589132+00:00",
-      "fetched_at": "2026-11-28T17:46:33.101175+00:00"
+      "attempted_at": "2026-12-01T20:53:39.901200+00:00",
+      "fetched_at": "2026-12-01T20:53:41.768880+00:00"
     },
     {
       "id": "faculty-f6ea627f1c4a",
@@ -1748,8 +1748,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-f6ea627f1c4a.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:33.101280+00:00",
-      "fetched_at": "2026-11-28T17:46:34.615620+00:00"
+      "attempted_at": "2026-12-01T20:53:41.768963+00:00",
+      "fetched_at": "2026-12-01T20:53:43.506760+00:00"
     },
     {
       "id": "faculty-be432be381f9",
@@ -1762,8 +1762,8 @@
           "Физ. культура"
         ]
       },
-      "attempted_at": "2026-11-28T17:46:34.615674+00:00",
-      "fetched_at": "2026-11-28T17:46:36.279316+00:00"
+      "attempted_at": "2026-12-01T20:53:43.506804+00:00",
+      "fetched_at": "2026-12-01T20:53:45.248407+00:00"
     },
     {
       "id": "faculty-cebe0fe805df",
@@ -1772,8 +1772,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-cebe0fe805df.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:36.279415+00:00",
-      "fetched_at": "2026-11-28T17:46:37.665393+00:00"
+      "attempted_at": "2026-12-01T20:53:45.248498+00:00",
+      "fetched_at": "2026-12-01T20:53:46.806953+00:00"
     },
     {
       "id": "faculty-61b6d224a0a2",
@@ -1782,8 +1782,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-61b6d224a0a2.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:37.665422+00:00",
-      "fetched_at": "2026-11-28T17:46:39.446087+00:00"
+      "attempted_at": "2026-12-01T20:53:46.806978+00:00",
+      "fetched_at": "2026-12-01T20:53:48.956132+00:00"
     },
     {
       "id": "faculty-2e145418011e",
@@ -1792,8 +1792,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-2e145418011e.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:39.446138+00:00",
-      "fetched_at": "2026-11-28T17:46:41.170487+00:00"
+      "attempted_at": "2026-12-01T20:53:48.956177+00:00",
+      "fetched_at": "2026-12-01T20:53:50.530687+00:00"
     },
     {
       "id": "faculty-10469696c214",
@@ -1802,8 +1802,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-10469696c214.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:41.170578+00:00",
-      "fetched_at": "2026-11-28T17:46:42.683276+00:00"
+      "attempted_at": "2026-12-01T20:53:50.530770+00:00",
+      "fetched_at": "2026-12-01T20:53:52.115362+00:00"
     },
     {
       "id": "faculty-3e3e72a1b0a2",
@@ -1816,8 +1816,8 @@
           "Матем. аппарат в отр. ИТ"
         ]
       },
-      "attempted_at": "2026-11-28T17:46:42.683371+00:00",
-      "fetched_at": "2026-11-28T17:46:44.065729+00:00"
+      "attempted_at": "2026-12-01T20:53:52.115445+00:00",
+      "fetched_at": "2026-12-01T20:53:53.677149+00:00"
     },
     {
       "id": "faculty-c03ea348a29e",
@@ -1826,8 +1826,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-c03ea348a29e.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:44.065760+00:00",
-      "fetched_at": "2026-11-28T17:46:45.715582+00:00"
+      "attempted_at": "2026-12-01T20:53:53.677179+00:00",
+      "fetched_at": "2026-12-01T20:53:55.245375+00:00"
     },
     {
       "id": "faculty-ec314451fd1e",
@@ -1843,8 +1843,8 @@
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-11-28T17:46:45.715615+00:00",
-      "fetched_at": "2026-11-28T17:46:47.112832+00:00"
+      "attempted_at": "2026-12-01T20:53:55.245404+00:00",
+      "fetched_at": "2026-12-01T20:53:57.159278+00:00"
     },
     {
       "id": "faculty-b64fa733add1",
@@ -1853,8 +1853,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-b64fa733add1.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:47.112920+00:00",
-      "fetched_at": "2026-11-28T17:46:48.766237+00:00"
+      "attempted_at": "2026-12-01T20:53:57.159368+00:00",
+      "fetched_at": "2026-12-01T20:53:58.739501+00:00"
     },
     {
       "id": "faculty-3235afbd6230",
@@ -1863,8 +1863,8 @@
       "status": "awaiting_source",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:48.766277+00:00",
-      "fetched_at": "2026-11-28T17:46:50.151601+00:00"
+      "attempted_at": "2026-12-01T20:53:58.739532+00:00",
+      "fetched_at": "2026-12-01T20:54:00.300363+00:00"
     },
     {
       "id": "faculty-982829b192b3",
@@ -1880,8 +1880,8 @@
           "ИТ в ПД лр"
         ]
       },
-      "attempted_at": "2026-11-28T17:46:50.151623+00:00",
-      "fetched_at": "2026-11-28T17:46:51.874123+00:00"
+      "attempted_at": "2026-12-01T20:54:00.300385+00:00",
+      "fetched_at": "2026-12-01T20:54:02.079238+00:00"
     },
     {
       "id": "faculty-01999c98f27b",
@@ -1890,8 +1890,8 @@
       "status": "awaiting_source",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:51.874242+00:00",
-      "fetched_at": "2026-11-28T17:46:53.502947+00:00"
+      "attempted_at": "2026-12-01T20:54:02.079318+00:00",
+      "fetched_at": "2026-12-01T20:54:03.921457+00:00"
     },
     {
       "id": "faculty-fa360b11545a",
@@ -1900,8 +1900,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-fa360b11545a.json",
       "groups": {},
-      "attempted_at": "2026-11-28T17:46:53.502969+00:00",
-      "fetched_at": "2026-11-28T17:46:55.267759+00:00"
+      "attempted_at": "2026-12-01T20:54:03.921480+00:00",
+      "fetched_at": "2026-12-01T20:54:05.696299+00:00"
     },
     {
       "id": "faculty-189b53945859",
@@ -1910,8 +1910,8 @@
       "status": "awaiting_source",
       "schedule_file": "schedule-teacher-faculty-189b53945859.json",
       "groups": {},
-      "attempted_at": "2026-11-28T22:58:30.192394+00:00",
-      "fetched_at": "2026-11-28T22:58:31.732295+00:00"
+      "attempted_at": "2026-12-01T20:54:05.696348+00:00",
+      "fetched_at": "2026-12-01T20:54:07.261218+00:00"
     },
     {
       "id": "faculty-433728c880fc",
@@ -1924,8 +1924,8 @@
           "МДК.02.02 ИСРПО"
         ]
       },
-      "attempted_at": "2026-11-28T22:58:31.732362+00:00",
-      "fetched_at": "2026-11-28T22:58:33.447030+00:00"
+      "attempted_at": "2026-12-01T20:54:07.261243+00:00",
+      "fetched_at": "2026-12-01T20:54:09.040383+00:00"
     },
     {
       "id": "faculty-7f0089cd8cbb",
@@ -1934,8 +1934,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-7f0089cd8cbb.json",
       "groups": {},
-      "attempted_at": "2026-11-28T22:58:33.447153+00:00",
-      "fetched_at": "2026-11-28T22:58:34.986450+00:00"
+      "attempted_at": "2026-12-01T20:54:09.040439+00:00",
+      "fetched_at": "2026-12-01T20:54:10.610132+00:00"
     },
     {
       "id": "faculty-c63a2b32787e",
@@ -1944,8 +1944,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-c63a2b32787e.json",
       "groups": {},
-      "attempted_at": "2026-11-28T22:58:34.986506+00:00",
-      "fetched_at": "2026-11-28T22:58:36.520931+00:00"
+      "attempted_at": "2026-12-01T20:54:10.610165+00:00",
+      "fetched_at": "2026-12-01T20:54:12.190352+00:00"
     },
     {
       "id": "faculty-7a1e08221a25",
@@ -1954,8 +1954,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-7a1e08221a25.json",
       "groups": {},
-      "attempted_at": "2026-11-28T22:58:36.520982+00:00",
-      "fetched_at": "2026-11-28T22:58:38.258387+00:00"
+      "attempted_at": "2026-12-01T20:54:12.190381+00:00",
+      "fetched_at": "2026-12-01T20:54:14.130782+00:00"
     },
     {
       "id": "faculty-c5bb74ed5fbc",
