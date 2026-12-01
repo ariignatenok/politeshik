@@ -4,7 +4,7 @@
   "teacher": "Рындина К.О.",
   "full_name": "Рындина Карина Олеговна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-03",
   "to": "2026-12-03",
   "days": {
@@ -256,9 +256,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "515",
+          "campus": "Э",
+          "classroom": "каб. 515 (Энгельса)",
           "note": null,
           "group_list": [
             "25292706/2091"
@@ -276,9 +276,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "515",
+          "campus": "Э",
+          "classroom": "каб. 515 (Энгельса)",
           "note": null,
           "group_list": [
             "25290901/2091"

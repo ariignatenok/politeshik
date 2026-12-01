@@ -4,7 +4,7 @@
   "teacher": "Никольский В.В.",
   "full_name": "Никольский Валентин Валентинович",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-03",
   "to": "2026-12-02",
   "days": {
@@ -422,9 +422,6 @@
     "2026-11-22": {
       "lessons": []
     },
-    "2026-11-23": {
-      "lessons": []
-    },
     "2026-11-24": {
       "day_name": "Вторник",
       "lessons": [
@@ -599,13 +596,13 @@
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Биология",
+          "subject": "ОТМЕНА",
           "teacher": "Никольский В.В.",
           "group": "26290911/3092",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -613,48 +610,8 @@
           "group_list": [
             "26290911/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/1093",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/1093"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/1094",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/1094"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
+          "original_subject": "Биология",
+          "original_teacher": "Никольский В.В.",
           "original_classroom": null
         }
       ],

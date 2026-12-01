@@ -4,7 +4,7 @@
   "teacher": "Осипова А.С.",
   "full_name": "Осипова Алена Сергеевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -832,43 +832,23 @@
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Менеджмент в туризме и гостеприимстве",
+          "subject": "ОТМЕНА",
           "teacher": "Осипова А.С.",
           "group": "25294316/1092",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "229",
-          "campus": "П",
-          "classroom": "каб. 229 (Приморский)",
+          "status": "cancellation",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
           "note": null,
           "group_list": [
             "25294316/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
-          "teacher": "Осипова А.С.",
-          "group": "25294316/1092",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "229",
-          "campus": "П",
-          "classroom": "каб. 229 (Приморский)",
-          "note": null,
-          "group_list": [
-            "25294316/1092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_subject": "Менеджмент в туризме и гостеприимстве",
+          "original_teacher": "Осипова А.С.",
+          "original_classroom": "каб. 229 (Приморский)"
         }
       ],
       "week_number": 14,

@@ -4,7 +4,7 @@
   "teacher": "Петрова С.Н.",
   "full_name": "Петрова Светлана Николаевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-01",
   "from": "2026-11-03",
   "to": "2026-12-04",
   "days": {
@@ -907,9 +907,6 @@
     "2026-11-22": {
       "lessons": []
     },
-    "2026-11-23": {
-      "lessons": []
-    },
     "2026-11-24": {
       "day_name": "Вторник",
       "lessons": [
@@ -1212,13 +1209,13 @@
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Физ. культура",
+          "subject": "ОТМЕНА",
           "teacher": "Петрова С.Н.",
           "group": "26290911/3112",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -1226,29 +1223,30 @@
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_subject": "Физ. культура",
+          "original_teacher": "Петрова С.Н.",
+          "original_classroom": "каб. ск6 (Энгельса)"
         },
         {
           "lesson_number": 2,
           "subject": "Физ. культура",
           "teacher": "Петрова С.Н.",
-          "group": "23291303/1092",
+          "group": "23291303/1092, 26290911/3112",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "is_stream": true,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": "ск6",
+          "campus": "Э",
+          "classroom": "каб. ск6 (Энгельса)",
           "note": null,
           "group_list": [
-            "23291303/1092"
+            "23291303/1092",
+            "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_subject": "Матем. аппарат в отр. ИТ",
+          "original_teacher": "Субботин А.А.",
+          "original_classroom": "каб. ск6 (Энгельса)"
         },
         {
           "lesson_number": 3,
@@ -1259,9 +1257,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "ск6",
+          "campus": "Э",
+          "classroom": "каб. ск6 (Энгельса)",
           "note": null,
           "group_list": [
             "23290907/3091"
@@ -1279,9 +1277,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "ск6",
+          "campus": "Э",
+          "classroom": "каб. ск6 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/1094"
