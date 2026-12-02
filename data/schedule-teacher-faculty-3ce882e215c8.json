@@ -4,7 +4,7 @@
   "teacher": "Андреев В.А.",
   "full_name": "Андреев Владимир Александрович",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-02",
   "from": "2026-11-02",
   "to": "2026-12-05",
   "days": {
@@ -1158,6 +1158,46 @@
       "day_name": "Вторник",
       "lessons": [
         {
+          "lesson_number": 2,
+          "subject": "МДК.11.01 ТРиЗБД",
+          "teacher": "Андреев В.А.",
+          "group": "25290907/3111",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": "П",
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/3111"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "ОПД",
+          "teacher": "Андреев В.А.",
+          "group": "26290911/1093",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/1093"
+          ],
+          "original_subject": "Биология",
+          "original_teacher": "Никольский В.В.",
+          "original_classroom": "каб. 401 (Энгельса)"
+        },
+        {
           "lesson_number": 3,
           "subject": "МДК.11.01 ТРиЗБД",
           "teacher": "Андреев В.А.",
@@ -1167,7 +1207,7 @@
           "status": "ok",
           "zam": "0",
           "auditorium": null,
-          "campus": null,
+          "campus": "П",
           "classroom": null,
           "note": null,
           "group_list": [
@@ -1187,7 +1227,7 @@
           "status": "ok",
           "zam": "0",
           "auditorium": null,
-          "campus": null,
+          "campus": "П",
           "classroom": null,
           "note": null,
           "group_list": [
@@ -1216,12 +1256,33 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "315",
+          "campus": "Э",
+          "classroom": "каб. 315 (Энгельса)",
           "note": null,
           "group_list": [
             "25290909/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОПБД",
+          "teacher": "Андреев В.А.",
+          "group": "26290911/3111",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": "349",
+          "campus": "Э",
+          "classroom": "каб. 349 (Энгельса)",
+          "computers": true,
+          "note": null,
+          "group_list": [
+            "26290911/3111"
           ],
           "original_subject": null,
           "original_teacher": null,

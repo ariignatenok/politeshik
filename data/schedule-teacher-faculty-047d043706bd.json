@@ -4,7 +4,7 @@
   "teacher": "Яшкова Н.В.",
   "full_name": "Яшкова Надежда Владимировна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-02",
   "from": "2026-11-03",
   "to": "2026-12-03",
   "days": {
@@ -554,9 +554,6 @@
     "2026-11-22": {
       "lessons": []
     },
-    "2026-11-23": {
-      "lessons": []
-    },
     "2026-11-24": {
       "day_name": "Вторник",
       "lessons": [
@@ -967,6 +964,26 @@
     "2026-12-03": {
       "day_name": "Четверг",
       "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Математика",
+          "teacher": "Яшкова Н.В.",
+          "group": "26294315/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "original_subject": "Физ. культура",
+          "original_teacher": "Слепов В.М.",
+          "original_classroom": "каб. СПОРТЗАЛ (Приморский)"
+        },
         {
           "lesson_number": 3,
           "subject": "Математика",
