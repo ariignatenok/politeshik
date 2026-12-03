@@ -4,9 +4,9 @@
   "teacher": "Волков Д.И.",
   "full_name": "Волков Дмитрий Иванович",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-03",
   "from": "2026-11-02",
-  "to": "2026-12-05",
+  "to": "2026-12-24",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1571,9 +1571,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "257",
+          "campus": "Э",
+          "classroom": "каб. 257 (Энгельса)",
           "note": null,
           "group_list": [
             "26291312/1092"
@@ -1591,9 +1591,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "257",
+          "campus": "Э",
+          "classroom": "каб. 257 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/1095"
@@ -1606,31 +1606,32 @@
           "lesson_number": 3,
           "subject": "БЖД",
           "teacher": "Волков Д.И.",
-          "group": "25290907/1093",
+          "group": "25290907/1093, 25290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "is_stream": true,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": "257",
+          "campus": "Э",
+          "classroom": "каб. 257 (Энгельса)",
           "note": null,
           "group_list": [
-            "25290907/1093"
+            "25290907/1093",
+            "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_subject": "МДК.04.01 Внедрение и поддержка КС",
+          "original_teacher": "Иванова Д.В.",
+          "original_classroom": "каб. 257 (Энгельса)"
         },
         {
           "lesson_number": 4,
-          "subject": "БЖД",
+          "subject": "ОТМЕНА",
           "teacher": "Волков Д.И.",
           "group": "25290907/1094",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
+          "status": "cancellation",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -1638,8 +1639,8 @@
           "group_list": [
             "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
+          "original_subject": "БЖД",
+          "original_teacher": "Волков Д.И.",
           "original_classroom": null
         }
       ],
@@ -1708,6 +1709,26 @@
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25294315/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "original_subject": "Химия",
+          "original_teacher": "Корнеева Т.А.",
+          "original_classroom": "каб. 116 (Приморский)"
         }
       ],
       "week_number": 14,
@@ -1725,9 +1746,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "222",
+          "campus": "Э",
+          "classroom": "каб. 222 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/1095"
@@ -1745,9 +1766,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "222",
+          "campus": "Э",
+          "classroom": "каб. 222 (Энгельса)",
           "note": null,
           "group_list": [
             "26291312/1091"
@@ -1765,9 +1786,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "222",
+          "campus": "Э",
+          "classroom": "каб. 222 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/2091"
@@ -1913,6 +1934,447 @@
       ],
       "week_number": 14,
       "week_type": "Знаменатель"
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": []
+    },
+    "2026-12-08": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1093",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1093"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1094",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-09": {
+      "lessons": []
+    },
+    "2026-12-10": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "ОБиЗР",
+          "teacher": "Волков Д.И.",
+          "group": "26291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1095",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1095",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-11": {
+      "lessons": []
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": []
+    },
+    "2026-12-15": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1093",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1093"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-16": {
+      "lessons": []
+    },
+    "2026-12-17": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1094",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "ОБиЗР",
+          "teacher": "Волков Д.И.",
+          "group": "26291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОБиЗР",
+          "teacher": "Волков Д.И.",
+          "group": "26291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-18": {
+      "lessons": []
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": []
+    },
+    "2026-12-22": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1095",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1093",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1093"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОБиЗР",
+          "teacher": "Волков Д.И.",
+          "group": "26291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
+    },
+    "2026-12-23": {
+      "lessons": []
+    },
+    "2026-12-24": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "БЖД",
+          "teacher": "Волков Д.И.",
+          "group": "25290907/1094",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "ОБиЗР",
+          "teacher": "Волков Д.И.",
+          "group": "26291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОБиЗР",
+          "teacher": "Волков Д.И.",
+          "group": "26291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
     }
   }
 }

@@ -4,7 +4,7 @@
   "teacher": "Веснин Е.Ю.",
   "full_name": "Веснин Евгений Юрьевич",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-03",
   "from": "2026-11-03",
   "to": "2026-12-04",
   "days": {
@@ -1022,23 +1022,23 @@
         },
         {
           "lesson_number": 2,
-          "subject": "Правовое и документ. обесп. в тур. и гостепр.",
+          "subject": "Психология делового общения и конфликтология",
           "teacher": "Веснин Е.Ю.",
           "group": "25294316/3091",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "314",
-          "campus": "П",
-          "classroom": "каб. 314 (Приморский)",
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
           "note": null,
           "group_list": [
             "25294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_subject": "Правовое и документ. обесп. в тур. и гостепр.",
+          "original_teacher": "Веснин Е.Ю.",
+          "original_classroom": "каб. 314 (Приморский)"
         },
         {
           "lesson_number": 3,
@@ -1153,6 +1153,28 @@
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Правовое и документ. обесп. в тур. и гостепр.",
+          "teacher": "Веснин Е.Ю.",
+          "group": "25294316/1091, 25294316/1092, 25294316/3091",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25294316/1091",
+            "25294316/1092",
+            "25294316/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
         }
       ],
       "week_number": 14,
@@ -1183,23 +1205,23 @@
         },
         {
           "lesson_number": 4,
-          "subject": "Психология делового общения и конфликтология",
+          "subject": "ОТМЕНА",
           "teacher": "Веснин Е.Ю.",
           "group": "25294316/1091",
           "subgroup": 0,
           "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "226",
-          "campus": "П",
-          "classroom": "каб. 226 (Приморский)",
+          "status": "cancellation",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
           "note": null,
           "group_list": [
             "25294316/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_subject": "Психология делового общения и конфликтология",
+          "original_teacher": "Веснин Е.Ю.",
+          "original_classroom": "каб. 226 (Приморский)"
         }
       ],
       "week_number": 14,

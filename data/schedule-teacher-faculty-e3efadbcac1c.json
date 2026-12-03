@@ -4,7 +4,7 @@
   "teacher": "Большакова А.В.",
   "full_name": "Большакова Анна Владимировна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-03",
   "from": "2026-11-05",
   "to": "2026-12-03",
   "days": {
@@ -356,15 +356,6 @@
     "2026-11-22": {
       "lessons": []
     },
-    "2026-11-23": {
-      "lessons": []
-    },
-    "2026-11-24": {
-      "lessons": []
-    },
-    "2026-11-25": {
-      "lessons": []
-    },
     "2026-11-26": {
       "day_name": "Четверг",
       "lessons": [
@@ -538,6 +529,26 @@
           "subject": "Ин. яз.",
           "teacher": "Большакова А.В.",
           "group": "26294315/1092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "original_subject": "Ин. яз.",
+          "original_teacher": "Саитова В.С.",
+          "original_classroom": "каб. 230 (Приморский)"
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Ин. яз.",
+          "teacher": "Большакова А.В.",
+          "group": "26294315/1092",
           "subgroup": 2,
           "is_stream": false,
           "status": "ok",
@@ -552,6 +563,26 @@
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Ин. яз.",
+          "teacher": "Большакова А.В.",
+          "group": "26294315/2092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26294315/2092"
+          ],
+          "original_subject": "Ин. яз.",
+          "original_teacher": "Саитова В.С.",
+          "original_classroom": "каб. 230 (Приморский)"
         },
         {
           "lesson_number": 4,

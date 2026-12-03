@@ -4,7 +4,7 @@
   "teacher": "Баженова Т.С.",
   "full_name": "Баженова Татьяна Сергеевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-03",
   "from": "2026-11-02",
   "to": "2026-12-04",
   "days": {
@@ -1622,6 +1622,26 @@
           "lesson_number": 2,
           "subject": "МДК.04.02 Туроператорская деятельность",
           "teacher": "Баженова Т.С.",
+          "group": "25294316/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "original_subject": "МДК.01.01 Управл. деят. функцион. подразд.",
+          "original_teacher": "Осипова А.С.",
+          "original_classroom": "каб. 229 (Приморский)"
+        },
+        {
+          "lesson_number": 2,
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "teacher": "Баженова Т.С.",
           "group": "25294316/1091",
           "subgroup": 0,
           "is_stream": false,
@@ -1807,6 +1827,26 @@
           "note": null,
           "group_list": [
             "25294316/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
+          "teacher": "Баженова Т.С.",
+          "group": "24294316/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24294316/3091"
           ],
           "original_subject": null,
           "original_teacher": null,
