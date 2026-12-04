@@ -4,9 +4,9 @@
   "teacher": "Жукова А.М.",
   "full_name": "Жукова Александра Михайловна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-04",
   "from": "2026-11-02",
-  "to": "2026-12-04",
+  "to": "2026-12-21",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -555,9 +555,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "222",
+          "campus": "Э",
+          "classroom": "каб. 222 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/1091"
@@ -582,9 +582,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "308",
+          "campus": "Э",
+          "classroom": "каб. 308 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/1092"
@@ -602,9 +602,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "249",
+          "campus": "Э",
+          "classroom": "каб. 249 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/3091"
@@ -632,6 +632,178 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
+          "auditorium": "257",
+          "campus": "Э",
+          "classroom": "каб. 257 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "26290911/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "day_name": "Понедельник",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Химия",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "257",
+          "campus": "Э",
+          "classroom": "каб. 257 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "26290911/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Химия",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "257",
+          "campus": "Э",
+          "classroom": "каб. 257 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "26290911/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-08": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subject": "Химия",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-09": {
+      "lessons": []
+    },
+    "2026-12-10": {
+      "lessons": []
+    },
+    "2026-12-11": {
+      "lessons": []
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": []
+    },
+    "2026-12-15": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Химия",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Химия",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/1093",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/1093"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-16": {
+      "day_name": "Среда",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Химия",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
           "auditorium": null,
           "campus": null,
           "classroom": null,
@@ -644,8 +816,87 @@
           "original_classroom": null
         }
       ],
-      "week_number": 14,
+      "week_number": 16,
       "week_type": "Знаменатель"
+    },
+    "2026-12-17": {
+      "lessons": []
+    },
+    "2026-12-18": {
+      "lessons": []
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "day_name": "Понедельник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Химия",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/1093",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/1093"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Химия",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Биология",
+          "teacher": "Жукова А.М.",
+          "group": "26290911/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
     }
   }
 }

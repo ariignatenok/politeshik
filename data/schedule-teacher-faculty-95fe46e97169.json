@@ -4,9 +4,9 @@
   "teacher": "Ивашкова Н.А.",
   "full_name": "Ивашкова Надежда Александровна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-04",
   "from": "2026-11-02",
-  "to": "2026-12-05",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1958,9 +1958,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "24291303/2091"
@@ -1978,9 +1978,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "24291303/2091"
@@ -1998,9 +1998,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "24291303/1091"
@@ -2018,9 +2018,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "24291303/1091"
@@ -2038,9 +2038,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "25291312/1092"
@@ -2065,9 +2065,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "23291303/1092"
@@ -2085,9 +2085,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "23291303/1092"
@@ -2105,9 +2105,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "25291312/1091"
@@ -2125,9 +2125,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
           "note": null,
           "group_list": [
             "25291312/1091"
@@ -2152,12 +2152,385 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "23291303/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "24291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "24291303/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-04": {
+      "day_name": "Пятница",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291506/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
           "auditorium": null,
           "campus": null,
           "classroom": null,
           "note": null,
           "group_list": [
-            "23291303/1092"
+            "25291506/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291506/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "117",
+          "campus": "П",
+          "classroom": "каб. 117 (Приморский)",
+          "note": null,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291506/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "117",
+          "campus": "П",
+          "classroom": "каб. 117 (Приморский)",
+          "note": null,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "ОТМЕНА",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291506/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "cancellation",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "original_subject": "Техническая механика",
+          "original_teacher": "Ивашкова Н.А.",
+          "original_classroom": "каб. 117 (Приморский)"
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-05": {
+      "day_name": "Суббота",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "24291303/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "24291303/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Основы электротехники и электронной техники",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25290901/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290901/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Основы электротехники и электронной техники",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25290901/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290901/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "day_name": "Понедельник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "550",
+          "campus": "Э",
+          "classroom": "каб. 550 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "550",
+          "campus": "Э",
+          "classroom": "каб. 550 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "545",
+          "campus": "Э",
+          "classroom": "каб. 545 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-08": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1092"
           ],
           "original_subject": null,
           "original_teacher": null,
@@ -2205,100 +2578,6 @@
         },
         {
           "lesson_number": 4,
-          "subject": "Электротехника и электроника",
-          "teacher": "Ивашкова Н.А.",
-          "group": "25291312/1092",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25291312/1092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
-    },
-    "2026-12-04": {
-      "day_name": "Пятница",
-      "lessons": [
-        {
-          "lesson_number": 3,
-          "subject": "Техническая механика",
-          "teacher": "Ивашкова Н.А.",
-          "group": "25291506/1091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "117",
-          "campus": "П",
-          "classroom": "каб. 117 (Приморский)",
-          "note": null,
-          "group_list": [
-            "25291506/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
-          "subject": "Техническая механика",
-          "teacher": "Ивашкова Н.А.",
-          "group": "25291506/1091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "117",
-          "campus": "П",
-          "classroom": "каб. 117 (Приморский)",
-          "note": null,
-          "group_list": [
-            "25291506/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 5,
-          "subject": "Техническая механика",
-          "teacher": "Ивашкова Н.А.",
-          "group": "25291506/1091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "117",
-          "campus": "П",
-          "classroom": "каб. 117 (Приморский)",
-          "note": null,
-          "group_list": [
-            "25291506/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
-    },
-    "2026-12-05": {
-      "day_name": "Суббота",
-      "lessons": [
-        {
-          "lesson_number": 1,
           "subject": "Электр. сети электроэнерг. систем",
           "teacher": "Ивашкова Н.А.",
           "group": "24291303/2091",
@@ -2312,6 +2591,388 @@
           "note": null,
           "group_list": [
             "24291303/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-09": {
+      "day_name": "Среда",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "МДК.04.01 Техническая диагностика ЭО",
+          "teacher": "Ивашкова Н.А.",
+          "group": "23291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "23291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Основы электротехники и электронной техники",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25290901/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Основы электротехники и электронной техники",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25290901/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-10": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-11": {
+      "day_name": "Пятница",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Основы электротехники и электронной техники",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25290901/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.04.01 Техническая диагностика ЭО",
+          "teacher": "Ивашкова Н.А.",
+          "group": "23291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "23291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-12": {
+      "day_name": "Суббота",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "day_name": "Понедельник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/1091"
           ],
           "original_subject": null,
           "original_teacher": null,
@@ -2339,9 +3000,9 @@
         },
         {
           "lesson_number": 3,
-          "subject": "Основы электротехники и электронной техники",
+          "subject": "Электр. сети электроэнерг. систем",
           "teacher": "Ивашкова Н.А.",
-          "group": "25290901/2092",
+          "group": "24291303/1091",
           "subgroup": 0,
           "is_stream": false,
           "status": "ok",
@@ -2351,7 +3012,183 @@
           "classroom": null,
           "note": null,
           "group_list": [
-            "25290901/2092"
+            "24291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-15": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-16": {
+      "day_name": "Среда",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/2091"
           ],
           "original_subject": null,
           "original_teacher": null,
@@ -2376,10 +3213,575 @@
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
         }
       ],
-      "week_number": 14,
+      "week_number": 16,
       "week_type": "Знаменатель"
+    },
+    "2026-12-17": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "МДК.02.01 ОУП производственного подразделения",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Электр. сети электроэнерг. систем",
+          "teacher": "Ивашкова Н.А.",
+          "group": "24291303/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "24291303/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-18": {
+      "day_name": "Пятница",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291506/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "113",
+          "campus": "П",
+          "classroom": "каб. 113 (Приморский)",
+          "note": null,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291506/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "113",
+          "campus": "П",
+          "classroom": "каб. 113 (Приморский)",
+          "note": null,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291506/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "113",
+          "campus": "П",
+          "classroom": "каб. 113 (Приморский)",
+          "note": null,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-19": {
+      "day_name": "Суббота",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "МДК.04.01 Техническая диагностика ЭО",
+          "teacher": "Ивашкова Н.А.",
+          "group": "23291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "23291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "МДК.04.01 Техническая диагностика ЭО",
+          "teacher": "Ивашкова Н.А.",
+          "group": "23291303/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "23291303/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "day_name": "Понедельник",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Основы электротехники и электронной техники",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25290901/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
+    },
+    "2026-12-22": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
+    },
+    "2026-12-23": {
+      "day_name": "Среда",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Электротехника и электроника",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091, 25291312/1092",
+          "subgroup": 0,
+          "is_stream": true,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091",
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
+    },
+    "2026-12-24": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 5,
+          "subject": "Техническая механика",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291506/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "ЭНГ",
+          "campus": "П",
+          "classroom": "каб. ЭНГ (Приморский)",
+          "note": null,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
+    },
+    "2026-12-25": {
+      "day_name": "Пятница",
+      "lessons": [
+        {
+          "lesson_number": 4,
+          "subject": "МДК.02.01 ОУП производственного подразделения",
+          "teacher": "Ивашкова Н.А.",
+          "group": "25291312/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
     }
   }
 }

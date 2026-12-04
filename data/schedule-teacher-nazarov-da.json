@@ -632,9 +632,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
+          "auditorium": "305",
           "campus": "Э",
-          "classroom": null,
+          "classroom": "каб. 305 (Энгельса)",
           "note": null,
           "group_list": [
             "24290907/1094"
@@ -652,9 +652,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
+          "auditorium": "305",
           "campus": "Э",
-          "classroom": null,
+          "classroom": "каб. 305 (Энгельса)",
           "note": null,
           "group_list": [
             "24290907/1091"
