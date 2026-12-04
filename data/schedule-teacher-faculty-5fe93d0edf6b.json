@@ -4,9 +4,9 @@
   "teacher": "Григорьева Н.Г.",
   "full_name": "Григорьева Надежда Геннадьевна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-04",
   "from": "2026-11-03",
-  "to": "2026-12-04",
+  "to": "2026-12-23",
   "days": {
     "2026-11-03": {
       "day_name": "Вторник",
@@ -911,9 +911,6 @@
     "2026-11-22": {
       "lessons": []
     },
-    "2026-11-23": {
-      "lessons": []
-    },
     "2026-11-24": {
       "day_name": "Вторник",
       "lessons": [
@@ -1288,9 +1285,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "310",
+          "campus": "Э",
+          "classroom": "каб. 310 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/2091"
@@ -1308,9 +1305,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "310",
+          "campus": "Э",
+          "classroom": "каб. 310 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/1091"
@@ -1328,9 +1325,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "310",
+          "campus": "Э",
+          "classroom": "каб. 310 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/2092"
@@ -1348,9 +1345,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "310",
+          "campus": "Э",
+          "classroom": "каб. 310 (Энгельса)",
           "note": null,
           "group_list": [
             "26290911/1091"
@@ -1368,9 +1365,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "310",
+          "campus": "Э",
+          "classroom": "каб. 310 (Энгельса)",
           "note": null,
           "group_list": [
             "26290901/1092"
@@ -1395,12 +1392,462 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
+          "auditorium": "308",
+          "campus": "Э",
+          "classroom": "каб. 308 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "26290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "341",
+          "campus": "Э",
+          "classroom": "каб. 341 (Энгельса)",
+          "computers": true,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "341",
+          "campus": "Э",
+          "classroom": "каб. 341 (Энгельса)",
+          "computers": true,
+          "note": null,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "341",
+          "campus": "Э",
+          "classroom": "каб. 341 (Энгельса)",
+          "computers": true,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-03": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "401",
+          "campus": "Э",
+          "classroom": "каб. 401 (Энгельса)",
+          "computers": true,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/1092",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "304",
+          "campus": "Э",
+          "classroom": "каб. 304 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "26290911/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/2091",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "304",
+          "campus": "Э",
+          "classroom": "каб. 304 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "26290911/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/2092",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "304",
+          "campus": "Э",
+          "classroom": "каб. 304 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "26290911/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "304",
+          "campus": "Э",
+          "classroom": "каб. 304 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "26290901/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-04": {
+      "day_name": "Пятница",
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "339",
+          "campus": "Э",
+          "classroom": "каб. 339 (Энгельса)",
+          "computers": true,
+          "note": null,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "339",
+          "campus": "Э",
+          "classroom": "каб. 339 (Энгельса)",
+          "computers": true,
+          "note": null,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": []
+    },
+    "2026-12-08": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
           "auditorium": null,
           "campus": null,
           "classroom": null,
           "note": null,
           "group_list": [
-            "26290901/2091"
+            "25290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-09": {
+      "day_name": "Среда",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1091",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/2092",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-10": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/1091",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/1091"
           ],
           "original_subject": null,
           "original_teacher": null,
@@ -1448,10 +1895,10 @@
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП",
+          "subject": "Информатика",
           "teacher": "Григорьева Н.Г.",
-          "group": "25290901/1091",
-          "subgroup": 0,
+          "group": "26290901/2091",
+          "subgroup": 2,
           "is_stream": false,
           "status": "ok",
           "zam": "0",
@@ -1460,21 +1907,41 @@
           "classroom": null,
           "note": null,
           "group_list": [
-            "25290901/1091"
+            "26290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/2091",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/2091"
           ],
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
         }
       ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      "week_number": 15,
+      "week_type": "Числитель"
     },
-    "2026-12-03": {
-      "day_name": "Четверг",
+    "2026-12-11": {
+      "day_name": "Пятница",
       "lessons": [
         {
-          "lesson_number": 1,
+          "lesson_number": 3,
           "subject": "ОАП",
           "teacher": "Григорьева Н.Г.",
           "group": "25290901/1091",
@@ -1494,7 +1961,297 @@
           "original_classroom": null
         },
         {
+          "lesson_number": 4,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": []
+    },
+    "2026-12-15": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1091",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
           "lesson_number": 2,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/2091",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/2092",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-16": {
+      "day_name": "Среда",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/2091",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-17": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/1091",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
           "subject": "Информатика",
           "teacher": "Григорьева Н.Г.",
           "group": "26290911/1092",
@@ -1514,27 +2271,7 @@
           "original_classroom": null
         },
         {
-          "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Григорьева Н.Г.",
-          "group": "26290911/2091",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/2091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
+          "lesson_number": 5,
           "subject": "Информатика",
           "teacher": "Григорьева Н.Г.",
           "group": "26290911/2092",
@@ -1552,32 +2289,12 @@
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
-        },
-        {
-          "lesson_number": 5,
-          "subject": "Информатика",
-          "teacher": "Григорьева Н.Г.",
-          "group": "26290901/1092",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290901/1092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
         }
       ],
-      "week_number": 14,
+      "week_number": 16,
       "week_type": "Знаменатель"
     },
-    "2026-12-04": {
+    "2026-12-18": {
       "day_name": "Пятница",
       "lessons": [
         {
@@ -1604,7 +2321,7 @@
           "lesson_number": 4,
           "subject": "ОАП",
           "teacher": "Григорьева Н.Г.",
-          "group": "25290901/2091",
+          "group": "25290901/1091",
           "subgroup": 0,
           "is_stream": false,
           "status": "ok",
@@ -1614,15 +2331,198 @@
           "classroom": null,
           "note": null,
           "group_list": [
-            "25290901/2091"
+            "25290901/1091"
           ],
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
         }
       ],
-      "week_number": 14,
+      "week_number": 16,
       "week_type": "Знаменатель"
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": []
+    },
+    "2026-12-22": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/2091",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/1092",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290901/2091",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290901/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/2092",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
+    },
+    "2026-12-23": {
+      "day_name": "Среда",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/2091",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Информатика",
+          "teacher": "Григорьева Н.Г.",
+          "group": "26290911/1092",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "26290911/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОАП",
+          "teacher": "Григорьева Н.Г.",
+          "group": "25290901/1091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 17,
+      "week_type": "Числитель"
     }
   }
 }
