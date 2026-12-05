@@ -4,9 +4,9 @@
   "teacher": "Рябова В.В.",
   "full_name": "Рябова Валерия Викторовна",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-05",
   "from": "2026-11-02",
-  "to": "2026-12-05",
+  "to": "2026-12-18",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1250,9 +1250,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/2094"
@@ -1270,9 +1270,9 @@
           "is_stream": false,
           "status": "ok",
           "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
           "note": null,
           "group_list": [
             "25290907/1095"
@@ -1282,7 +1282,371 @@
           "original_classroom": null
         },
         {
+          "lesson_number": 2,
+          "subject": "ОАП_лр",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1095",
+          "subgroup": 2,
+          "is_stream": false,
+          "status": "replacement",
+          "zam": "1",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": "ОАП_лр",
+          "original_teacher": "Тлеумбетов Т.Д.",
+          "original_classroom": "каб. 325 (Энгельса)"
+        },
+        {
           "lesson_number": 3,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1094",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-03": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "25290909/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "25290909/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-04": {
+      "day_name": "Пятница",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "з26290909/3111",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "з26290909/3111"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "з26290909/3111",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "з26290909/3111"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "з26290909/3111",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "з26290909/3111"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОАП_лр",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/2092",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-05": {
+      "day_name": "Суббота",
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 14,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "day_name": "Понедельник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "ОАП_лр",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1095",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "25290909/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1095",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1094",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "301",
+          "campus": "Э",
+          "classroom": "каб. 301 (Энгельса)",
+          "note": null,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-08": {
+      "lessons": []
+    },
+    "2026-12-09": {
+      "lessons": []
+    },
+    "2026-12-10": {
+      "day_name": "Четверг",
+      "lessons": [
+        {
+          "lesson_number": 1,
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "teacher": "Рябова В.В.",
           "group": "25290907/1092",
@@ -1296,6 +1660,380 @@
           "note": null,
           "group_list": [
             "25290907/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "25290909/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "з26290909/3111",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "з26290909/3111"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "з26290909/3112",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "з26290909/3112"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-11": {
+      "day_name": "Пятница",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "25290909/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "з26290909/3112",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "з26290909/3112"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "з26290909/3111",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "з26290909/3111"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "з26290909/3112",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "з26290909/3112"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "day_name": "Понедельник",
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1095",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "ОАП_лр",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1095",
+          "subgroup": 1,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-15": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 2,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/2091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/2091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/2092",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/2092"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 16,
+      "week_type": "Знаменатель"
+    },
+    "2026-12-16": {
+      "day_name": "Среда",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "teacher": "Рябова В.В.",
+          "group": "25290907/1095",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "25290909/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290909/3091"
           ],
           "original_subject": null,
           "original_teacher": null,
@@ -1322,52 +2060,12 @@
           "original_classroom": null
         }
       ],
-      "week_number": 14,
+      "week_number": 16,
       "week_type": "Знаменатель"
     },
-    "2026-12-03": {
+    "2026-12-17": {
       "day_name": "Четверг",
       "lessons": [
-        {
-          "lesson_number": 1,
-          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
-          "teacher": "Рябова В.В.",
-          "group": "25290909/3091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290909/3091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
-          "teacher": "Рябова В.В.",
-          "group": "25290907/2092",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/2092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
         {
           "lesson_number": 3,
           "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
@@ -1387,19 +2085,39 @@
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "teacher": "Рябова В.В.",
+          "group": "25290909/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": null,
+          "campus": null,
+          "classroom": null,
+          "note": null,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
         }
       ],
-      "week_number": 14,
+      "week_number": 16,
       "week_type": "Знаменатель"
     },
-    "2026-12-04": {
+    "2026-12-18": {
       "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "subject": "ОАП",
           "teacher": "Рябова В.В.",
-          "group": "з26290909/3111",
+          "group": "25290907/1095",
           "subgroup": 0,
           "is_stream": false,
           "status": "ok",
@@ -1409,7 +2127,7 @@
           "classroom": null,
           "note": null,
           "group_list": [
-            "з26290909/3111"
+            "25290907/1095"
           ],
           "original_subject": null,
           "original_teacher": null,
@@ -1417,9 +2135,9 @@
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "teacher": "Рябова В.В.",
-          "group": "з26290909/3111",
+          "group": "25290907/1095",
           "subgroup": 0,
           "is_stream": false,
           "status": "ok",
@@ -1429,101 +2147,14 @@
           "classroom": null,
           "note": null,
           "group_list": [
-            "з26290909/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
-          "teacher": "Рябова В.В.",
-          "group": "з26290909/3111",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "з26290909/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
-          "subject": "ОАП_лр",
-          "teacher": "Рябова В.В.",
-          "group": "25290907/2092",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/2092"
+            "25290907/1095"
           ],
           "original_subject": null,
           "original_teacher": null,
           "original_classroom": null
         }
       ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
-    },
-    "2026-12-05": {
-      "day_name": "Суббота",
-      "lessons": [
-        {
-          "lesson_number": 3,
-          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
-          "teacher": "Рябова В.В.",
-          "group": "25290907/2091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/2091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
-          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
-          "teacher": "Рябова В.В.",
-          "group": "25290907/2091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/2091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 14,
+      "week_number": 16,
       "week_type": "Знаменатель"
     }
   }

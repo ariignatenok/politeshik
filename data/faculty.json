@@ -1458,11 +1458,11 @@
       "id": "faculty-0a744e3c555e",
       "name": "Павлова Елена Геннадьевна",
       "teacher": "Павлова Е.Г.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-0a744e3c555e.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:05:56.461437+00:00",
-      "fetched_at": "2026-11-28T09:24:02.818859+00:00"
+      "attempted_at": "2026-12-05T18:10:22.359699+00:00",
+      "fetched_at": "2026-12-05T18:10:24.005770+00:00"
     },
     {
       "id": "faculty-ae2fa48b91f9",
@@ -1478,8 +1478,8 @@
           "Програм. в 1С:Предпр. 8"
         ]
       },
-      "attempted_at": "2026-12-01T03:06:09.780292+00:00",
-      "fetched_at": "2026-12-01T03:06:11.393811+00:00"
+      "attempted_at": "2026-12-05T18:10:24.005800+00:00",
+      "fetched_at": "2026-12-05T18:10:25.527045+00:00"
     },
     {
       "id": "faculty-7fcb23eb3eee",
@@ -1492,8 +1492,8 @@
           "УП.04.01 Учебная практика"
         ]
       },
-      "attempted_at": "2026-12-01T03:06:11.393890+00:00",
-      "fetched_at": "2026-12-01T03:06:12.998676+00:00"
+      "attempted_at": "2026-12-05T18:10:25.527089+00:00",
+      "fetched_at": "2026-12-05T18:10:27.062647+00:00"
     },
     {
       "id": "faculty-7aa81fc8312f",
@@ -1509,18 +1509,18 @@
           "Физ. культура"
         ]
       },
-      "attempted_at": "2026-12-01T03:06:12.998719+00:00",
-      "fetched_at": "2026-12-01T03:06:14.756230+00:00"
+      "attempted_at": "2026-12-05T18:10:27.062747+00:00",
+      "fetched_at": "2026-12-05T18:10:28.603321+00:00"
     },
     {
       "id": "faculty-46c9c9858378",
       "name": "Печковский Александр Владимирович",
       "teacher": "Печковский А.В.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-46c9c9858378.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:06:14.756320+00:00",
-      "fetched_at": "2026-11-28T09:24:10.430659+00:00"
+      "attempted_at": "2026-12-05T18:10:28.603366+00:00",
+      "fetched_at": "2026-12-05T18:10:30.120359+00:00"
     },
     {
       "id": "faculty-3889dbe5a6dd",
@@ -1529,8 +1529,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-3889dbe5a6dd.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:06:27.774823+00:00",
-      "fetched_at": "2026-12-01T03:06:29.233231+00:00"
+      "attempted_at": "2026-12-05T18:10:30.120441+00:00",
+      "fetched_at": "2026-12-05T18:10:31.512359+00:00"
     },
     {
       "id": "faculty-1be7d40e580c",
@@ -1539,8 +1539,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-1be7d40e580c.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:06:29.233260+00:00",
-      "fetched_at": "2026-12-01T03:06:31.069538+00:00"
+      "attempted_at": "2026-12-05T18:10:31.512424+00:00",
+      "fetched_at": "2026-12-05T18:10:33.243801+00:00"
     },
     {
       "id": "faculty-8f64619aab36",
@@ -1553,18 +1553,18 @@
           "МДК.01.01 Разработка программных модулей"
         ]
       },
-      "attempted_at": "2026-12-01T03:06:31.069632+00:00",
-      "fetched_at": "2026-12-01T03:06:32.532224+00:00"
+      "attempted_at": "2026-12-05T18:10:33.243849+00:00",
+      "fetched_at": "2026-12-05T18:10:35.032206+00:00"
     },
     {
       "id": "faculty-206a646b3548",
       "name": "Пшеницына Мария Александровна",
       "teacher": "Пшеницына М.А.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-206a646b3548.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:06:32.532304+00:00",
-      "fetched_at": "2026-11-28T09:24:17.789309+00:00"
+      "attempted_at": "2026-12-05T18:10:35.032297+00:00",
+      "fetched_at": "2026-12-05T18:10:36.799521+00:00"
     },
     {
       "id": "faculty-c58749eac54b",
@@ -1577,8 +1577,8 @@
           "МДК.07.01 Оператор беспилотных авиационных систем"
         ]
       },
-      "attempted_at": "2026-12-01T03:06:45.547820+00:00",
-      "fetched_at": "2026-12-01T03:06:47.007751+00:00"
+      "attempted_at": "2026-12-05T18:10:36.799641+00:00",
+      "fetched_at": "2026-12-05T18:10:38.317642+00:00"
     },
     {
       "id": "faculty-1a390c43b0a7",
@@ -1587,8 +1587,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-1a390c43b0a7.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:06:47.007783+00:00",
-      "fetched_at": "2026-12-01T03:06:48.619052+00:00"
+      "attempted_at": "2026-12-05T18:10:38.317715+00:00",
+      "fetched_at": "2026-12-05T18:10:39.975622+00:00"
     },
     {
       "id": "faculty-f9a5db0ce0b5",
@@ -1597,18 +1597,18 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-f9a5db0ce0b5.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:06:48.619130+00:00",
-      "fetched_at": "2026-12-01T03:06:50.079380+00:00"
+      "attempted_at": "2026-12-05T18:10:39.975727+00:00",
+      "fetched_at": "2026-12-05T18:10:41.513208+00:00"
     },
     {
       "id": "faculty-8d7ca2243af7",
       "name": "Родионова Ирина Вячеславовна",
       "teacher": "Родионова И.В.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-8d7ca2243af7.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:06:50.079414+00:00",
-      "fetched_at": "2026-11-28T09:24:24.576810+00:00"
+      "attempted_at": "2026-12-05T18:10:41.513282+00:00",
+      "fetched_at": "2026-12-05T18:10:43.024056+00:00"
     },
     {
       "id": "faculty-b0ae9510ad70",
@@ -1617,8 +1617,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-b0ae9510ad70.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:07:03.107588+00:00",
-      "fetched_at": "2026-12-01T03:07:04.566194+00:00"
+      "attempted_at": "2026-12-05T18:10:43.024132+00:00",
+      "fetched_at": "2026-12-05T18:10:44.543888+00:00"
     },
     {
       "id": "faculty-c79e3765fe15",
@@ -1627,8 +1627,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-c79e3765fe15.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:07:04.566235+00:00",
-      "fetched_at": "2026-12-01T03:07:06.025857+00:00"
+      "attempted_at": "2026-12-05T18:10:44.543958+00:00",
+      "fetched_at": "2026-12-05T18:10:46.277577+00:00"
     },
     {
       "id": "faculty-c439f84349b4",
@@ -1641,18 +1641,18 @@
           "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов"
         ]
       },
-      "attempted_at": "2026-12-01T03:07:06.025888+00:00",
-      "fetched_at": "2026-12-01T03:07:07.633031+00:00"
+      "attempted_at": "2026-12-05T18:10:46.277640+00:00",
+      "fetched_at": "2026-12-05T18:10:47.826542+00:00"
     },
     {
       "id": "faculty-c900e3daf4ad",
       "name": "Рябова Марина Николаевна",
       "teacher": "Рябова М.Н.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-c900e3daf4ad.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:07:07.633126+00:00",
-      "fetched_at": "2026-11-28T17:46:21.941420+00:00"
+      "attempted_at": "2026-12-05T18:10:47.826591+00:00",
+      "fetched_at": "2026-12-05T18:10:49.559365+00:00"
     },
     {
       "id": "faculty-662da4921f07",
@@ -1661,8 +1661,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-662da4921f07.json",
       "groups": {},
-      "attempted_at": "2026-12-01T03:07:20.650077+00:00",
-      "fetched_at": "2026-12-01T03:07:22.255748+00:00"
+      "attempted_at": "2026-12-05T18:10:49.559467+00:00",
+      "fetched_at": "2026-12-05T18:10:51.211587+00:00"
     },
     {
       "id": "faculty-68f0ca0ffbfd",
@@ -1678,8 +1678,8 @@
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-12-01T03:07:22.255794+00:00",
-      "fetched_at": "2026-12-01T03:07:23.708418+00:00"
+      "attempted_at": "2026-12-05T18:10:51.211744+00:00",
+      "fetched_at": "2026-12-05T18:10:52.987449+00:00"
     },
     {
       "id": "faculty-a9beb40dc7fd",
@@ -1688,8 +1688,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-a9beb40dc7fd.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:53:32.135999+00:00",
-      "fetched_at": "2026-12-01T20:53:34.068121+00:00"
+      "attempted_at": "2026-12-05T18:10:52.987492+00:00",
+      "fetched_at": "2026-12-05T18:10:54.790582+00:00"
     },
     {
       "id": "faculty-353f5e54045e",
@@ -1698,8 +1698,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-353f5e54045e.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:53:34.068160+00:00",
-      "fetched_at": "2026-12-01T20:53:36.147261+00:00"
+      "attempted_at": "2026-12-05T18:10:54.790667+00:00",
+      "fetched_at": "2026-12-05T18:10:56.434949+00:00"
     },
     {
       "id": "faculty-5378de79d42c",
@@ -1712,8 +1712,8 @@
           "БЖД"
         ]
       },
-      "attempted_at": "2026-12-01T20:53:36.147350+00:00",
-      "fetched_at": "2026-12-01T20:53:38.053186+00:00"
+      "attempted_at": "2026-12-05T18:10:56.435045+00:00",
+      "fetched_at": "2026-12-05T18:10:57.965478+00:00"
     },
     {
       "id": "faculty-2b3058ed4821",
@@ -1722,8 +1722,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-2b3058ed4821.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:53:38.053266+00:00",
-      "fetched_at": "2026-12-01T20:53:39.901126+00:00"
+      "attempted_at": "2026-12-05T18:10:57.965590+00:00",
+      "fetched_at": "2026-12-05T18:10:59.488685+00:00"
     },
     {
       "id": "faculty-a495f649adf4",
@@ -1739,8 +1739,8 @@
           "Правовое обеспечение ПД"
         ]
       },
-      "attempted_at": "2026-12-01T20:53:39.901200+00:00",
-      "fetched_at": "2026-12-01T20:53:41.768880+00:00"
+      "attempted_at": "2026-12-05T18:10:59.488726+00:00",
+      "fetched_at": "2026-12-05T18:11:01.230909+00:00"
     },
     {
       "id": "faculty-f6ea627f1c4a",
