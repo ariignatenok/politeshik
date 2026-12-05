@@ -4,9 +4,9 @@
   "teacher": "Мукбиль Мансур Хассан Мухаммад",
   "full_name": "Мукбиль Мансур Хассан Мухаммад",
   "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-05",
   "from": "2026-11-03",
-  "to": "2026-12-01",
+  "to": "2026-12-08",
   "days": {
     "2026-11-03": {
       "day_name": "Вторник",
@@ -425,6 +425,111 @@
       ],
       "week_number": 14,
       "week_type": "Знаменатель"
+    },
+    "2026-12-02": {
+      "lessons": []
+    },
+    "2026-12-03": {
+      "lessons": []
+    },
+    "2026-12-04": {
+      "lessons": []
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": []
+    },
+    "2026-12-08": {
+      "day_name": "Вторник",
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subject": "Прав. и докум. обесп. в туризме и гостепр.",
+          "teacher": "Мукбиль Мансур Хассан Мухаммад",
+          "group": "24294316/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "235",
+          "campus": "П",
+          "classroom": "каб. 235 (Приморский)",
+          "note": null,
+          "group_list": [
+            "24294316/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 3,
+          "subject": "Прав. и докум. обесп. в туризме и гостепр.",
+          "teacher": "Мукбиль Мансур Хассан Мухаммад",
+          "group": "24294316/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "235",
+          "campus": "П",
+          "classroom": "каб. 235 (Приморский)",
+          "note": null,
+          "group_list": [
+            "24294316/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 4,
+          "subject": "Прав. и докум. обесп. в туризме и гостепр.",
+          "teacher": "Мукбиль Мансур Хассан Мухаммад",
+          "group": "24294316/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "235",
+          "campus": "П",
+          "classroom": "каб. 235 (Приморский)",
+          "note": null,
+          "group_list": [
+            "24294316/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        },
+        {
+          "lesson_number": 5,
+          "subject": "Прав. и докум. обесп. в туризме и гостепр.",
+          "teacher": "Мукбиль Мансур Хассан Мухаммад",
+          "group": "24294316/3091",
+          "subgroup": 0,
+          "is_stream": false,
+          "status": "ok",
+          "zam": "0",
+          "auditorium": "235",
+          "campus": "П",
+          "classroom": "каб. 235 (Приморский)",
+          "note": null,
+          "group_list": [
+            "24294316/3091"
+          ],
+          "original_subject": null,
+          "original_teacher": null,
+          "original_classroom": null
+        }
+      ],
+      "week_number": 15,
+      "week_type": "Числитель"
     }
   }
 }
