@@ -1780,30 +1780,30 @@
       "id": "faculty-61b6d224a0a2",
       "name": "Смирнова Виктория Владимировна",
       "teacher": "Смирнова В.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-61b6d224a0a2.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:53:46.806978+00:00",
+      "attempted_at": "2026-12-06T07:48:57.728827+00:00",
       "fetched_at": "2026-12-01T20:53:48.956132+00:00"
     },
     {
       "id": "faculty-2e145418011e",
       "name": "Смирнова Наталья Ивановна",
       "teacher": "Смирнова Н.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-2e145418011e.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:53:48.956177+00:00",
+      "attempted_at": "2026-12-06T07:48:59.575682+00:00",
       "fetched_at": "2026-12-01T20:53:50.530687+00:00"
     },
     {
       "id": "faculty-10469696c214",
       "name": "Смолина Ирина Михайловна",
       "teacher": "Смолина И.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-10469696c214.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:53:50.530770+00:00",
+      "attempted_at": "2026-12-06T07:49:01.420870+00:00",
       "fetched_at": "2026-12-01T20:53:52.115362+00:00"
     },
     {
