@@ -930,9 +930,7 @@ Object.assign(A, {
     GoogleSync.say('Проверяю…');
     const res = await GoogleSync.ping();
     if (!res.ok) return GoogleSync.say(U.esc(res.error), true);
-    if (res.opaque) return GoogleSync.say('Запрос отправлен, но браузер не показывает ответ Google. Откройте таблицу и отправьте отметки.');
-    const ver = res.data && res.data.version;
-    GoogleSync.say('Связь есть' + (ver ? ', версия скрипта ' + U.esc(ver) : '') + '. Листы таблицы: ' + U.esc(((res.data && res.data.sheets) || []).join(', ')) + (ver === 'v4' ? '' : '<br><b>Скрипт старой версии:</b> вставьте новый код в Apps Script и сделайте «Развернуть» → «Управление развертываниями» → карандаш → «Новая версия».'));
+    GoogleSync.say('Подключена таблица группы ' + U.esc(res.group));
   },
   /**
    * Отправляет отметки в Google Таблицу из окна синхронизации.
@@ -961,13 +959,10 @@ Object.assign(A, {
   async 'gs-quick'() {
     const cfg = GoogleSync.config();
     if (!GoogleSync.isUrl(cfg.url)) return GoogleSync.open();
-    const ym = cfg.ym || U.iso(U.today()).slice(0, 7);
+    const ym = ui.attMonth || cfg.ym || U.iso(U.today()).slice(0, 7);
     toast('Отправляю в Google: ' + GoogleSync.monthTitle(ym) + '…');
-    const records = await GoogleSync.collect(ym < ATT_START.slice(0, 7) ? ATT_START : ym + '-01', monthEnd(ym));
-    if (!records.length) return toast('Нет отметок за ' + GoogleSync.monthTitle(ym));
-    const res = await GoogleSync.send(records, null, {meta: GoogleSync.meta(ym, cfg.group)});
-    toast(res.ok ? (res.opaque ? 'Отправлено в Google: ' + res.total : 'В Google (' + GoogleSync.monthTitle(ym) + ') записано ' + res.written + ' из ' + res.total + (res.skippedCount ? ', не нашлось места: ' + res.skippedCount : '')) : 'Google: ' + res.error);
-    App.renderSoft();
+    const res = await GoogleSync.publish(ym);
+    toast(res.ok ? 'Обновлён лист «' + res.sheet + '»' : 'Google: ' + res.error);
   }
 });
 
