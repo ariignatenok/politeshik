@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-07",
   "source": "https://polytech-schedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1851,27 +1851,27 @@
       "id": "faculty-b64fa733add1",
       "name": "Темченко Константин Александрович",
       "teacher": "Темченко К.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-b64fa733add1.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:53:57.159368+00:00",
+      "attempted_at": "2026-12-06T22:58:26.547891+00:00",
       "fetched_at": "2026-12-01T20:53:58.739501+00:00"
     },
     {
       "id": "faculty-3235afbd6230",
       "name": "Тимофеева Марина Александровна",
       "teacher": "Тимофеева М.А.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-01T20:53:58.739532+00:00",
+      "attempted_at": "2026-12-06T22:58:28.088361+00:00",
       "fetched_at": "2026-12-01T20:54:00.300363+00:00"
     },
     {
       "id": "faculty-982829b192b3",
       "name": "Тлеумбетов Тимур Денисович",
       "teacher": "Тлеумбетов Т.Д.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-982829b192b3.json",
       "groups": {
         "25290909/3091": [
@@ -1881,7 +1881,7 @@
           "ИТ в ПД лр"
         ]
       },
-      "attempted_at": "2026-12-01T20:54:00.300385+00:00",
+      "attempted_at": "2026-12-06T22:58:29.633484+00:00",
       "fetched_at": "2026-12-01T20:54:02.079238+00:00"
     },
     {
