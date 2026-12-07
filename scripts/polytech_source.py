@@ -3,6 +3,7 @@
 import datetime as dt
 import functools
 import re
+import sys
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -23,8 +24,10 @@ def classroom(row):
 def parse_period(xml):
     root = ET.fromstring(xml)
     rows = root.findall("My")
-    if root.tag != "dataroot" or not rows:
-        raise ValueError("Published XML has no schedule rows")
+    if root.tag != "dataroot":
+        raise ValueError("Invalid timetable XML root")
+    if not rows:
+        return None
 
     by_lesson = {}
     dates = set()
@@ -36,6 +39,9 @@ def parse_period(xml):
         group = row.findtext("SPGRUP.NAIM", "").strip()
         key = (date, number, subgroup, group, row.findtext("ID"))
         version = row.findtext("ZAM")
+        if version == "3" and str(key[-1]).startswith("-"):
+            print(f"Skipping unsupported timetable entry {key[-1]} for {group} on {date}", file=sys.stderr)
+            continue
         if version not in {"0", "1", "2"}:
             raise ValueError(f"Unknown timetable status: {version}")
         versions = by_lesson.setdefault(key, {})
@@ -80,6 +86,8 @@ def published_period(academic_year, period):
         if error.code == 404:
             return None
         raise
+    if result is None:
+        return None
     if result[0] < dt.date(academic_year, 9, 1) or result[1] >= dt.date(academic_year + 1, 9, 1):
         return None
     return result
