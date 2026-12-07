@@ -1888,30 +1888,30 @@
       "id": "faculty-01999c98f27b",
       "name": "Трацевская Мария Владимировна",
       "teacher": "Трацевская М.В.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-01T20:54:02.079318+00:00",
+      "attempted_at": "2026-12-07T04:10:53.260421+00:00",
       "fetched_at": "2026-12-01T20:54:03.921457+00:00"
     },
     {
       "id": "faculty-fa360b11545a",
       "name": "Трегубова Людмила Анатольевна",
       "teacher": "Трегубова Л.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-fa360b11545a.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:54:03.921480+00:00",
+      "attempted_at": "2026-12-07T04:10:55.112761+00:00",
       "fetched_at": "2026-12-01T20:54:05.696299+00:00"
     },
     {
       "id": "faculty-189b53945859",
       "name": "Троцюк Светлана Николаевна",
       "teacher": "Троцюк С.Н.",
-      "status": "awaiting_source",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-189b53945859.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:54:05.696348+00:00",
+      "attempted_at": "2026-12-07T04:10:56.680800+00:00",
       "fetched_at": "2026-12-01T20:54:07.261218+00:00"
     },
     {
