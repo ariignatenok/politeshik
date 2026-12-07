@@ -213,14 +213,16 @@ const ScheduleSync = {
     ScheduleSync.busy = true;
     const epoch = ScheduleSync.epoch;
     try {
-      const loaded = await ScheduleSync.fetchSnapshot(ScheduleSync.url + '?t=' + Date.now());
-      if (epoch === ScheduleSync.epoch) ScheduleSync.failed = !loaded;
-    } catch (error) {
+      const query = '?t=' + Date.now();
+      let loaded = false;
+      try { loaded = await ScheduleSync.fetchSnapshot(ScheduleSync.url + query); } catch (error) {}
       if (epoch !== ScheduleSync.epoch) return;
-      ScheduleSync.failed = true;
-      if (!ScheduleSync.snapshot) {
-        try { await ScheduleSync.fetchSnapshot('data/' + ScheduleSync.file); } catch (ignored) {}
+      if (!loaded || !ScheduleSync.day(U.iso(U.today()))) {
+        try {
+          loaded = await ScheduleSync.fetchSnapshot('data/' + ScheduleSync.file + query) || loaded;
+        } catch (error) {}
       }
+      if (epoch === ScheduleSync.epoch) ScheduleSync.failed = !loaded;
     } finally {
       if (epoch === ScheduleSync.epoch) { ScheduleSync.busy = false; App.renderSoft(); }
     }
