@@ -62,30 +62,30 @@
       "id": "faculty-7cbb895cc502",
       "name": "Ахмадиева Светлана Ахатовна",
       "teacher": "Ахмадиева С.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-7cbb895cc502.json",
       "groups": {},
-      "attempted_at": "2026-12-02T16:45:20.457203+00:00",
+      "attempted_at": "2026-12-07T15:46:11.311080+00:00",
       "fetched_at": "2026-12-02T16:45:22.199406+00:00"
     },
     {
       "id": "faculty-6b744383922e",
       "name": "Багнюк Виталий Евгеньевич",
       "teacher": "Багнюк В.Е.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-6b744383922e.json",
       "groups": {},
-      "attempted_at": "2026-12-03T18:31:16.087911+00:00",
+      "attempted_at": "2026-12-07T15:46:36.642534+00:00",
       "fetched_at": "2026-12-03T18:31:17.803402+00:00"
     },
     {
       "id": "faculty-9df33402caee",
       "name": "Баженова Татьяна Сергеевна",
       "teacher": "Баженова Т.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-9df33402caee.json",
       "groups": {},
-      "attempted_at": "2026-12-03T18:31:17.803537+00:00",
+      "attempted_at": "2026-12-07T15:47:01.969376+00:00",
       "fetched_at": "2026-12-03T18:31:19.531165+00:00"
     },
     {
