@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "group": "26290911/3111",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-07",
   "from": "2026-11-02",
-  "to": "2026-12-04",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1740,420 +1740,750 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОСиС",
-          "teacher": "Втюрин Р.Л.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Втюрин Р.Л.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Физ. культура",
-          "teacher": "Смирнов А.Н.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ск5",
-          "campus": "Э",
-          "classroom": "каб. ск5 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Смирнов А.Н.",
+          "classroom": "ск5 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОПБД",
-          "teacher": "Андреев В.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "315",
-          "campus": "Э",
-          "classroom": "каб. 315 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Андреев В.А.",
+          "classroom": "315 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Матем. аппарат в отр. ИТ",
-          "teacher": "Субботин А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Субботин А.А.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Матем. аппарат в отр. ИТ",
+          "original_teacher": "Субботин А.А.",
+          "original_classroom": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Основы работы с информацией",
-          "teacher": "Шаврова Л.С.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы работы с информацией",
+          "status": "ok",
+          "teacher": "Шаврова Л.С.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОАП",
-          "teacher": "Девятко Н.С.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Девятко Н.С.",
+          "classroom": "113 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Архитектура аппаратных средств",
-          "teacher": "Игнатьев Е.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Архитектура аппаратных средств",
+          "status": "ok",
+          "teacher": "Игнатьев Е.А.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Матем. аппарат в отр. ИТ",
-          "teacher": "Субботин А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Матем. аппарат в отр. ИТ",
+          "status": "ok",
+          "teacher": "Субботин А.А.",
+          "classroom": "243 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП",
-          "teacher": "Девятко Н.С.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Девятко Н.С.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Муравьева Ю.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "210 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Матем. аппарат в отр. ИТ",
-          "teacher": "Субботин А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Матем. аппарат в отр. ИТ",
+          "status": "ok",
+          "teacher": "Субботин А.А.",
+          "classroom": "243 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3111"
+          ],
           "subject": "Ин. яз. в ПД",
+          "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "551 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3111"
+          ],
           "subject": "Ин. яз. в ПД",
+          "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "302 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
           "subject": "Архитектура аппаратных средств",
+          "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
           "subject": "ОАП",
+          "status": "ok",
           "teacher": "Девятко Н.С.",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
-    },
-    "2026-12-04": {
-      "day_name": "Пятница",
-      "lessons": [
-        {
-          "lesson_number": 1,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Муравьева Ю.А.",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
-          "teacher": "Рамазанов М.Ф.",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Данилова О.С.",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3111"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОПБД",
-          "teacher": "Андреев В.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОПБД",
+          "status": "replacement",
+          "teacher": "Андреев В.А.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-04": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "210 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
+          "status": "ok",
+          "teacher": "Рамазанов М.Ф.",
+          "classroom": "сп.зал (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "445 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "301 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Матем. аппарат в отр. ИТ",
+          "status": "replacement",
+          "teacher": "Субботин А.А.",
+          "classroom": "113 (Э)",
+          "note": "",
+          "original_subject": "ОПБД",
+          "original_teacher": "Андреев В.А.",
+          "original_classroom": "113 (Э)"
+        }
+      ]
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Матем. аппарат в отр. ИТ",
+          "status": "ok",
+          "teacher": "Субботин А.А.",
+          "classroom": "305 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Девятко Н.С.",
+          "classroom": "401 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Девятко Н.С.",
+          "classroom": "401 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "325 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Втюрин Р.Л.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Матем. аппарат в отр. ИТ",
+          "status": "ok",
+          "teacher": "Субботин А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Гусарова М.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Любицкая Е.К.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": []
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Гусарова М.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Любицкая Е.К.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
+          "status": "ok",
+          "teacher": "Рамазанов М.Ф.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Основы информационной безопасности",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Киселева Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Матем. аппарат в отр. ИТ",
+          "status": "ok",
+          "teacher": "Субботин А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Девятко Н.С.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Втюрин Р.Л.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Матем. аппарат в отр. ИТ",
+          "status": "ok",
+          "teacher": "Субботин А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Матем. аппарат в отр. ИТ",
+          "status": "ok",
+          "teacher": "Субботин А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Смирнов А.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-16": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Девятко Н.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Девятко Н.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Гусарова М.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Любицкая Е.К.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
+          "status": "ok",
+          "teacher": "Рамазанов М.Ф.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Девятко Н.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
+          "status": "ok",
+          "teacher": "Рамазанов М.Ф.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "Основы работы с информацией",
+          "status": "ok",
+          "teacher": "Шаврова Л.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": []
+    },
+    "2026-12-22": {
+      "lessons": []
+    },
+    "2026-12-23": {
+      "lessons": []
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

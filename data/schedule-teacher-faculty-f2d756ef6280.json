@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Шаблаев М.В.",
   "full_name": "Шаблаев Михаил Викторович",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-02",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-07",
   "from": "2026-11-02",
-  "to": "2026-11-30",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -865,31 +865,382 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОТМЕНА",
-          "teacher": "Шаблаев М.В.",
-          "group": "25291506/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291506/1091"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Термодинамика, теплотехника и гидравлика",
           "original_teacher": "Шаблаев М.В.",
-          "original_classroom": "каб. 103 (Приморский)"
+          "original_classroom": "103 (П)"
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "replacement",
+          "teacher": "Поединок О.В.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "original_teacher": "Шаблаев М.В.",
+          "original_classroom": "103 (П)"
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-01": {
+      "lessons": []
+    },
+    "2026-12-02": {
+      "lessons": []
+    },
+    "2026-12-03": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "replacement",
+          "teacher": "Поединок О.В.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "original_teacher": "Шаблаев М.В.",
+          "original_classroom": "103 (П)"
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "replacement",
+          "teacher": "Поединок О.В.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "original_teacher": "Шаблаев М.В.",
+          "original_classroom": "103 (П)"
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.03.01 Вед. рабоч. и проек. докум. систем холодоснаб.",
+          "status": "replacement",
+          "teacher": "Поединок О.В.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "original_teacher": "Шаблаев М.В.",
+          "original_classroom": "103 (П)"
+        }
+      ]
+    },
+    "2026-12-04": {
+      "lessons": []
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": []
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "subject": "Термодинамика, теплотехника и гидравлика",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "subject": "Термодинамика, теплотехника и гидравлика",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "102 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "100 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "100 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": []
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "100 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "subject": "Термодинамика, теплотехника и гидравлика",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "100 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": []
+    },
+    "2026-12-16": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-17": {
+      "lessons": []
+    },
+    "2026-12-18": {
+      "lessons": []
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "117 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": []
+    },
+    "2026-12-23": {
+      "lessons": []
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "100 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24291506/1091"
+          ],
+          "subject": "МДК.02.02 Програм. и испыт. холод. обор. (раздел Програм.)",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "100 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25291506/1091"
+          ],
+          "subject": "Термодинамика, теплотехника и гидравлика",
+          "status": "ok",
+          "teacher": "Шаблаев М.В.",
+          "classroom": "100 (П)",
+          "note": ""
+        }
+      ]
     }
   }
 }

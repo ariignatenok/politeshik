@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "group": "25290907/1091",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-07",
   "from": "2026-11-02",
-  "to": "2026-12-04",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1946,478 +1946,1027 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
-          "teacher": "Шаврова Л.С.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "432",
-          "campus": "Э",
-          "classroom": "каб. 432 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "status": "ok",
+          "teacher": "Шаврова Л.С.",
+          "classroom": "432 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Архитектура аппаратных средств",
-          "teacher": "Игнатьев Е.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Архитектура аппаратных средств",
+          "status": "ok",
+          "teacher": "Игнатьев Е.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "БЖД",
-          "teacher": "Назаров С.Ю.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "257",
-          "campus": "Э",
-          "classroom": "каб. 257 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Назаров С.Ю.",
+          "classroom": "257 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "341",
-          "campus": "Э",
-          "classroom": "каб. 341 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "УП.04.01 Учебная практика",
-          "teacher": "Панченко Я.А.",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Панченко Я.А.",
+          "classroom": "ВЦ 320 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "УП.04.01 Учебная практика",
-          "teacher": "Кулакова Д.М.",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Кулакова Д.М.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "УП.04.01 Учебная практика",
-          "teacher": "Панченко Я.А.",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Панченко Я.А.",
+          "classroom": "ВЦ 320 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "УП.04.01 Учебная практика",
-          "teacher": "Кулакова Д.М.",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Кулакова Д.М.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
-          "teacher": "Шаврова Л.С.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "status": "ok",
+          "teacher": "Шаврова Л.С.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
           "subject": "Ин. яз. в ПД",
+          "status": "ok",
           "teacher": "Саитова В.С.",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "311 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП",
-          "teacher": "Молькова Л.Ю.",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
           "subject": "ОАП",
+          "status": "replacement",
           "teacher": "Журавлева О.А.",
+          "classroom": "203 (Э)",
+          "note": "",
+          "original_subject": "ОАП",
+          "original_teacher": "Молькова Л.Ю.",
+          "original_classroom": "203 (Э)"
+        },
+        {
+          "lesson_number": 2,
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "История ОГСЭ",
-          "teacher": "Чебачева Е.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История ОГСЭ",
+          "status": "ok",
+          "teacher": "Чебачева Е.В.",
+          "classroom": "226 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
-          "teacher": "Латровкин А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
+          "status": "ok",
+          "teacher": "Латровкин А.А.",
+          "classroom": "600 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Краснопёрова А.Д.",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "325 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "415 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОПБД",
-          "teacher": "Медведева Е.Е.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Медведева Е.Е.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Муравьева Ю.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "210 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Физ. культура",
-          "teacher": "Моторина Е.Л.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Моторина Е.Л.",
+          "classroom": "ск1 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "История ОГСЭ",
-          "teacher": "Чебачева Е.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История ОГСЭ",
+          "status": "ok",
+          "teacher": "Чебачева Е.В.",
+          "classroom": "226 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ЭВМ",
-          "teacher": "Бурмистрова М.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ЭВМ",
+          "status": "ok",
+          "teacher": "Бурмистрова М.В.",
+          "classroom": "247 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ЭВМ",
+          "status": "ok",
+          "teacher": "Бурмистрова М.В.",
+          "classroom": "247 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Назаров С.Ю.",
+          "classroom": "113 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "status": "ok",
+          "teacher": "Шаврова Л.С.",
+          "classroom": "432 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "325 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Панченко Я.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Кулакова Д.М.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Панченко Я.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Кулакова Д.М.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Моторина Е.Л.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Саитова В.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
+          "status": "ok",
+          "teacher": "Латровкин А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Молькова Л.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Молькова Л.Ю.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "История ОГСЭ",
+          "status": "ok",
+          "teacher": "Чебачева Е.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Назаров С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Медведева Е.Е.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "status": "ok",
+          "teacher": "Шаврова Л.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-16": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Саитова В.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Талалаева Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
+          "status": "ok",
+          "teacher": "Латровкин А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "История ОГСЭ",
+          "status": "ok",
+          "teacher": "Чебачева Е.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Медведева Е.Е.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ЭВМ",
+          "status": "ok",
+          "teacher": "Бурмистрова М.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Назаров С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Моторина Е.Л.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": []
+    },
+    "2026-12-22": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ЭВМ",
+          "status": "ok",
+          "teacher": "Бурмистрова М.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "История ОГСЭ",
+          "status": "ok",
+          "teacher": "Чебачева Е.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Саитова В.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Талалаева Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
+          "status": "ok",
+          "teacher": "Латровкин А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "status": "ok",
+          "teacher": "Шаврова Л.С.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Моторина Е.Л.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Медведева Е.Е.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

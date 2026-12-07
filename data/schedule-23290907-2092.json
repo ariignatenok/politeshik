@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "group": "23290907/2092",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-07",
   "from": "2026-11-02",
-  "to": "2026-12-05",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1531,388 +1531,910 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Основы философии",
-          "teacher": "Матвеева О.И.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "218",
-          "campus": "Э",
-          "classroom": "каб. 218 (Энгельса)",
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы философии",
+          "status": "ok",
+          "teacher": "Матвеева О.И.",
+          "classroom": "218 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Менеджм. в проф. деят.",
-          "teacher": "Вимберг С.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "511",
-          "campus": "Э",
-          "classroom": "каб. 511 (Энгельса)",
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Менеджм. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вимберг С.В.",
+          "classroom": "511 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОТМЕНА",
-          "teacher": "Яценко А.И.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Яценко А.И.",
+          "classroom": "",
+          "note": "",
           "original_subject": "МДК.01.03 Разработка мобильных приложений",
           "original_teacher": "Яценко А.И.",
-          "original_classroom": null
+          "original_classroom": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.02.02 ИСРПО",
-          "teacher": "Тузова Д.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "403_П (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.02 ИСРПО",
-          "teacher": "Тузова Д.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "403_П (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Бурмистрова Р.Д.",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Бурмистрова Р.Д.",
+          "classroom": "408 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Саитова В.С.",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Саитова В.С.",
+          "classroom": "311 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Физ. культура",
-          "teacher": "Моторина Е.Л.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Моторина Е.Л.",
+          "classroom": "ск1 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.01.04 Системное программирование",
-          "teacher": "Журавлева О.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.01.04 Системное программирование",
-          "teacher": "Журавлева О.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.03 Мат. моделирование",
-          "teacher": "Зернова Е.Н.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.03 Мат. моделирование",
+          "status": "ok",
+          "teacher": "Зернова Е.Н.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.03 Мат. моделирование",
-          "teacher": "Зернова Е.Н.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.03 Мат. моделирование",
+          "status": "ok",
+          "teacher": "Зернова Е.Н.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Менеджм. в проф. деят.",
-          "teacher": "Вимберг С.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Менеджм. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вимберг С.В.",
+          "classroom": "511 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.01.03 Разработка мобильных приложений",
-          "teacher": "Яценко А.И.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "ok",
+          "teacher": "Яценко А.И.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
           "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "ok",
           "teacher": "Яценко А.И.",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "23290907/2092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
-    },
-    "2026-12-05": {
-      "day_name": "Суббота",
-      "lessons": [
-        {
-          "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "23290907/2092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "ВЦ 318 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "replacement",
+          "teacher": "Яценко А.И.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-05": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Менеджм. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вимберг С.В.",
+          "classroom": "511 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "ok",
+          "teacher": "Яценко А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Бурмистрова Р.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Саитова В.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Менеджм. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вимберг С.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "ok",
+          "teacher": "Яценко А.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.03 Мат. моделирование",
+          "status": "ok",
+          "teacher": "Зернова Е.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.03 Мат. моделирование",
+          "status": "ok",
+          "teacher": "Зернова Е.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Менеджм. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вимберг С.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Основы философии",
+          "status": "ok",
+          "teacher": "Матвеева О.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Моторина Е.Л.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "ok",
+          "teacher": "Яценко А.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Менеджм. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вимберг С.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.03 Мат. моделирование",
+          "status": "ok",
+          "teacher": "Зернова Е.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-16": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Бурмистрова Р.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Моторина Е.Л.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Менеджм. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вимберг С.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-19": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.03 Мат. моделирование",
+          "status": "ok",
+          "teacher": "Зернова Е.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.03 Мат. моделирование",
+          "status": "ok",
+          "teacher": "Зернова Е.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.03 Мат. моделирование",
+          "status": "ok",
+          "teacher": "Зернова Е.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.04 Системное программирование",
+          "status": "ok",
+          "teacher": "Журавлева О.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "ok",
+          "teacher": "Яценко А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Саитова В.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "ok",
+          "teacher": "Яценко А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.02 ИСРПО",
+          "status": "ok",
+          "teacher": "Тузова Д.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

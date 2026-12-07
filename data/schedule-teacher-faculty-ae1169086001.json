@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Андреев Д.В.",
   "full_name": "Андреев Дмитрий Викторович",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-02",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-07",
   "from": "2026-11-02",
-  "to": "2026-12-03",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -824,217 +824,541 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290901/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290907/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290901/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290901/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
       "lessons": []
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОСиС",
-          "teacher": "Андреев Д.В.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-04": {
+      "lessons": []
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1092"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/2092"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "415 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/3091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1092"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/3091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1093"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1092"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": []
+    },
+    "2026-12-16": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/2092"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1093"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/3091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/3091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/2091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/3091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1093"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/3091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290901/3091"
+          ],
+          "subject": "ОСиС",
+          "status": "ok",
+          "teacher": "Андреев Д.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

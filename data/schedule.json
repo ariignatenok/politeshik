@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "group": "25290909/3091",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-11-29",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-07",
   "from": "2026-11-02",
-  "to": "2026-12-04",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1730,441 +1730,1076 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОПБД",
-          "teacher": "Андреев В.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Андреев В.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "История России",
-          "teacher": "Зубарев А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "549",
-          "campus": "Э",
-          "classroom": "каб. 549 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Зубарев А.А.",
+          "classroom": "549 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
-          "teacher": "Васильев С.Ю.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "322",
-          "campus": "Э",
-          "classroom": "каб. 322 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
-          "teacher": "Васильев С.Ю.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "322",
-          "campus": "Э",
-          "classroom": "каб. 322 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
           "subject": "Ин. яз. в ПД",
+          "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290909/3091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "551 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
           "subject": "ОАП_лр",
+          "status": "ok",
           "teacher": "Данилова О.С.",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290909/3091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "445 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП_лр",
-          "teacher": "Тлеумбетов Т.Д.",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "325 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ЭВМ",
-          "teacher": "Кудрявцева Е.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ЭВМ",
+          "status": "ok",
+          "teacher": "Кудрявцева Е.В.",
+          "classroom": "209 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Компьютерные сети",
-          "teacher": "Ольнев А.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "БЖД",
-          "teacher": "Симоненко С.И.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "222 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Муравьева Ю.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "210 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
-          "teacher": "Васильев С.Ю.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
-          "teacher": "Васильев С.Ю.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "ВЦ 320 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
-          "teacher": "Рябова В.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "status": "ok",
+          "teacher": "Рябова В.В.",
+          "classroom": "301 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОПБД",
-          "teacher": "Андреев В.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Андреев В.А.",
+          "classroom": "315 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
-          "teacher": "Рябова В.В.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "status": "ok",
+          "teacher": "Рябова В.В.",
+          "classroom": "301 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
           "subject": "Ин. яз. в ПД",
+          "status": "ok",
           "teacher": "Кузнецова Л.И.",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290909/3091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "441 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Краснопёрова А.Д.",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "325 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Данилова О.С.",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "445 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "БЖД",
-          "teacher": "Симоненко С.И.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "222 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Физ. культура",
-          "teacher": "Мадаев Р.А.",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Мадаев Р.А.",
+          "classroom": "ск7 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "status": "ok",
+          "teacher": "Рябова В.В.",
+          "classroom": "301 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Зубарев А.А.",
+          "classroom": "549 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Андреев В.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Кузнецова Л.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Гусарова М.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "status": "ok",
+          "teacher": "Рябова В.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ЭВМ",
+          "status": "ok",
+          "teacher": "Кудрявцева Е.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "status": "ok",
+          "teacher": "Рябова В.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Мадаев Р.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Физ. культура",
+          "status": "ok",
+          "teacher": "Мадаев Р.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Андреев В.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Андреев В.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Гусарова М.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-16": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "status": "ok",
+          "teacher": "Рябова В.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ЭВМ",
+          "status": "ok",
+          "teacher": "Кудрявцева Е.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "status": "ok",
+          "teacher": "Рябова В.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
+          "status": "ok",
+          "teacher": "Рябова В.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Кузнецова Л.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Зубарев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-19": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОПБД",
+          "status": "ok",
+          "teacher": "Андреев В.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ЭВМ",
+          "status": "ok",
+          "teacher": "Кудрявцева Е.В.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "БЖД",
+          "status": "ok",
+          "teacher": "Симоненко С.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.01 Технология разработки информационных ресурсов",
+          "status": "ok",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-25": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Муравьева Ю.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
     }
   }
 }
