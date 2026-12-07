@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "checked_at": "2026-12-07",
-  "source": "https://polytech-schedule.ru",
+  "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
     {
@@ -1918,34 +1918,34 @@
       "id": "faculty-433728c880fc",
       "name": "Тузова Диана Анатольевна",
       "teacher": "Тузова Д.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-433728c880fc.json",
       "groups": {
         "23290907/2092": [
           "МДК.02.02 ИСРПО"
         ]
       },
-      "attempted_at": "2026-12-01T20:54:07.261243+00:00",
+      "attempted_at": "2026-12-07T07:13:47.975745+00:00",
       "fetched_at": "2026-12-01T20:54:09.040383+00:00"
     },
     {
       "id": "faculty-7f0089cd8cbb",
       "name": "Федотова Галина Николаевна",
       "teacher": "Федотова Г.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-7f0089cd8cbb.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:54:09.040439+00:00",
+      "attempted_at": "2026-12-07T07:13:49.745909+00:00",
       "fetched_at": "2026-12-01T20:54:10.610132+00:00"
     },
     {
       "id": "faculty-c63a2b32787e",
       "name": "Фурсова Анастасия Викторовна",
       "teacher": "Фурсова А.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c63a2b32787e.json",
       "groups": {},
-      "attempted_at": "2026-12-01T20:54:10.610165+00:00",
+      "attempted_at": "2026-12-07T07:13:51.597553+00:00",
       "fetched_at": "2026-12-01T20:54:12.190352+00:00"
     },
     {
