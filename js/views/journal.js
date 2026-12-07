@@ -135,7 +135,7 @@ function viewJournal(asTeacher) {
     const html = viewJournal(true);
     return Cloud.isCurator ? html : Teacher.readOnly(html);
   }
-  if (!Cloud.isAdmin && !Deputies.canMark() && !asTeacher) return viewJournalSelf();
+  if (!Cloud.isAdmin && !Deputies.canEditJournal() && !asTeacher) return viewJournalSelf();
   const today = U.iso(U.today());
   if (!ui.attMonth) ui.attMonth = today.slice(0, 7);
   const days = journalDays(ui.attMonth),
@@ -248,12 +248,16 @@ function viewJournal(asTeacher) {
     (Cloud.isAdmin && Groups.current === 'group_1' ? '<button class="btn primary" data-action="qa-open">Ввод из журнала</button>' : '') +
     (Cloud.isAdmin
       ? '<button class="btn" data-action="gs-open">Синхронизация с Google</button><button class="btn" data-action="gs-quick">Отправить в Google</button>'
-      : '') +
+      : Deputies.canManageJournal() ? '<button class="btn" data-action="gs-open">Отправить в Google</button>' : '') +
     '<button class="btn" data-action="grp-xlsx" title="Таблица как в журнале группы: строки — студенты, столбцы — дни и пары">' +
     ICONS.arrowDown +
     ' Скачать в Excel</button><button class="btn" data-action="grp-csv">' +
     ICONS.arrowDown +
     ' Скачать журнал</button></div></div>' +
+    (Deputies.canManageJournal()
+      ? '<details class="card"><summary>Больничные группы</summary>' +
+        (Deputies.sickRows().map(x => certRow(x, true)).join('') || '<p>Больничных пока нет</p>') +
+        '</details>' : '') +
     '<div class="period"><div class="monthnav"><button class="icon-btn" data-action="att-month" data-d="-1" aria-label="Предыдущий месяц">' +
     ICONS.playLeft +
     '</button><b>' +

@@ -1241,6 +1241,7 @@ const Cloud = (() => {
       c.id === id
         ? Object.assign({}, c, {
             confirmed: !!ok,
+            rejected: false,
             confirmedAt: ok ? new Date().toISOString() : ''
           })
         : c
@@ -1291,7 +1292,7 @@ const Cloud = (() => {
    * @param {Object<string,string>} changes Отметки вида {"дата|пара": статус или пустая строка}.
    */
   C.saveMarksFor = async (uid, changes) => {
-    if (Deputies.canMark()) return Deputies.saveMarks(uid, changes);
+    if (Deputies.canEditJournal()) return Deputies.saveMarks(uid, changes);
     const own = uid === C.uid,
       before = own ? null : C.adm.att[uid];
     const cur = Object.assign({}, own ? Store.s.attendance.marks : (C.adm.att[uid] || {}).marks || {});

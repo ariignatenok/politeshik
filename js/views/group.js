@@ -474,7 +474,7 @@ function certPeriod(c) {
  * @param {Object} x Справка с данными студента.
  * @returns {string} HTML.
  */
-function certRow(x) {
+function certRow(x, delegated = false) {
   const c = x.c,
     ok = !!c.confirmed;
   return (
@@ -496,21 +496,26 @@ function certRow(x) {
     '<span class="tag status ' +
     (ok ? 'prep' : 'past') +
     '">' +
-    (ok ? 'Подтверждена' : 'На проверке') +
+    (ok ? 'Подтверждена' : c.rejected ? 'Отклонена' : 'На проверке') +
     '</span></div></div>' +
     '<div class="sick-actions"><button class="btn sm" data-action="cert-view" data-uid="' +
     x.uid +
     '" data-id="' +
-    c.id +
+    U.esc(c.id) +
     '">' +
     ICONS.picture +
     ' Фото</button>' +
-    '<button class="btn sm' +
+    (delegated
+      ? '<button class="btn sm" data-action="journal-sick" data-uid="' + x.uid + '" data-id="' + U.esc(c.id) +
+        '" data-ok="' + (ok ? '0">Отклонить' : '1">Подтвердить') + '</button>' +
+        (!ok && !c.rejected ? '<button class="btn sm" data-action="journal-sick" data-uid="' + x.uid +
+          '" data-id="' + U.esc(c.id) + '" data-ok="0">Отклонить</button>' : '')
+      : '<button class="btn sm' +
     (ok ? '' : ' primary') +
     '" data-action="cert-ok" data-uid="' +
     x.uid +
     '" data-id="' +
-    c.id +
+    U.esc(c.id) +
     '" data-ok="' +
     (ok ? '0' : '1') +
     '">' +
@@ -519,10 +524,10 @@ function certRow(x) {
     '<button class="icon-btn" data-action="cert-adm-del" data-uid="' +
     x.uid +
     '" data-id="' +
-    c.id +
+    U.esc(c.id) +
     '" aria-label="Удалить справку">' +
     ICONS.wastebasket +
-    '</button></div></div>'
+    '</button>') + '</div></div>'
   );
 }
 /**
@@ -533,9 +538,9 @@ function grpSick() {
   const all = allCerts(),
     f = ui.sickFilter,
     today = U.iso(U.today());
-  const list = all.filter(x => f === 'all' || (f === 'new' ? !x.c.confirmed : x.c.confirmed));
-  const waiting = all.filter(x => !x.c.confirmed).length,
-    now = all.filter(x => x.c.from <= today && x.c.to >= today).length;
+  const list = all.filter(x => f === 'all' || (f === 'new' ? !x.c.confirmed && !x.c.rejected : x.c.confirmed));
+  const waiting = all.filter(x => !x.c.confirmed && !x.c.rejected).length,
+    now = all.filter(x => !x.c.rejected && x.c.from <= today && x.c.to >= today).length;
   /**
    * Строит кнопку фильтра справок.
    * @param {string} id Значение фильтра.
@@ -566,7 +571,7 @@ function grpSick() {
     chip('ok', 'Подтверждённые') +
     '</div>' +
     (list.length
-      ? '<div class="items">' + list.map(certRow).join('') + '</div>'
+      ? '<div class="items">' + list.map(x => certRow(x)).join('') + '</div>'
       : empty(ICONS.stethoscope, all.length ? 'В этом списке пусто' : 'Студенты пока не прикрепляли справок'))
   );
 }
@@ -583,7 +588,7 @@ function viewGroup() {
     );
   if (!ui.attMonth) ui.attMonth = U.iso(U.today()).slice(0, 7);
   const nreq = pendingReqs().length,
-    newCerts = allCerts().filter(x => !x.c.confirmed).length,
+    newCerts = allCerts().filter(x => !x.c.confirmed && !x.c.rejected).length,
     tabs = [
       ['today', ICONS.calendarDay + ' Сегодня'],
       ['students', ICONS.busts + ' Список группы'],

@@ -461,7 +461,7 @@ function attendanceCertificatesHtml() {
               '<span class="tag status ' +
               (c.confirmed ? 'prep' : 'review') +
               '">' +
-              (c.confirmed ? 'Подтверждена админом' : 'На проверке') +
+              (c.confirmed ? 'Подтверждена' : c.rejected ? 'Отклонена' : 'На проверке') +
               '</span></div>' +
               '</div><div class="item-actions"><button class="icon-btn" data-action="cert-view" data-uid="' +
               Cloud.uid +

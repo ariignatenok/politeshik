@@ -101,7 +101,11 @@ Object.assign(A, {
    */
   'cert-view'(el) {
     if (Cloud.status !== 'online') return;
-    showImage('Справка', Cloud.getCertImg(el.dataset.uid, el.dataset.id));
+    const {uid, id} = el.dataset;
+    const image = Deputies.canManageJournal() && uid !== Cloud.uid
+      ? Deputies.sick(uid, id, null, true).then(({data, error}) => error ? null : data)
+      : Cloud.getCertImg(uid, id);
+    showImage('Справка', image);
   },
   /**
    * Удаляет справку.

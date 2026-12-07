@@ -4,6 +4,10 @@
 const Deputies = {
   rows: [], candidates: [], owner: '', pending: null, error: '',
   canMark() { return Cloud.status === 'online' && Cloud.role === 'student' && Cloud.isDeputy === true; },
+  canManageJournal() {
+    return Cloud.status === 'online' && Cloud.role === 'student' && Cloud.canManageJournal === true;
+  },
+  canEditJournal() { return Deputies.canMark() || Deputies.canManageJournal(); },
   has(uid) { return Deputies.rows.some(x => x.uid === uid); },
   manageButton() {
     return Cloud.isAdmin ? '<button class="btn" data-action="deputy-manage">Добавить зама</button>' : '';
@@ -12,11 +16,11 @@ const Deputies = {
     const owner = Cloud.uid + ':' + Cloud.tenantId;
     if (Deputies.owner !== owner) {
       Deputies.clearJournal();
-      Deputies.owner = owner; Deputies.rows = []; Deputies.candidates = []; Cloud.isDeputy = false;
+      Deputies.owner = owner; Deputies.rows = []; Deputies.candidates = []; Cloud.isDeputy = false; Cloud.canManageJournal = false;
       Deputies.pending = null; Deputies.error = '';
     }
     if (Cloud.status !== 'online' || !Cloud.hasCabinet() || !['student','admin','developer'].includes(Cloud.role)) {
-      Deputies.clearJournal(); Cloud.isDeputy = false; return false;
+      Deputies.clearJournal(); Cloud.isDeputy = false; Cloud.canManageJournal = false; return false;
     }
     if (Deputies.pending) return Deputies.pending;
     const request = (async () => {
@@ -29,7 +33,7 @@ const Deputies = {
         if (owner === Cloud.uid + ':' + Cloud.tenantId) {
           Deputies.error = error.message;
           // Hide privileged controls on an unverified session; server also checks every write.
-          Deputies.clearJournal(); Cloud.isDeputy = false;
+          Deputies.clearJournal(); Cloud.isDeputy = false; Cloud.canManageJournal = false;
         }
         return false;
       }
@@ -38,15 +42,16 @@ const Deputies = {
     try { return await request; } finally { if (Deputies.pending === request) Deputies.pending = null; }
   },
   clearJournal() {
-    if (Cloud.isDeputy && !Cloud.realAdmin && !Cloud.isDeveloper) {
+    if ((Cloud.isDeputy || Cloud.canManageJournal) && !Cloud.realAdmin && !Cloud.isDeveloper) {
       Cloud.adm.profiles = {}; Cloud.adm.att = {}; Cloud.adm.certs = {}; Cloud.admReady = false;
     }
   },
   apply(data) {
-    if (!data.is_deputy) Deputies.clearJournal();
+    if (!data.is_deputy && !data.can_manage_journal) Deputies.clearJournal();
+    Cloud.canManageJournal = data.can_manage_journal === true;
     Cloud.isDeputy = data.is_deputy === true;
     Deputies.rows = data.deputies || []; Deputies.candidates = data.candidates || [];
-    if (Cloud.isDeputy) {
+    if (Cloud.isDeputy || Cloud.canManageJournal) {
       const profiles = {}, att = {}, certs = {};
       (data.journal || []).forEach(x => {
         profiles[x.uid] = x.profile; att[x.uid] = x.attendance; certs[x.uid] = {items: x.certs || []};
@@ -87,6 +92,24 @@ const Deputies = {
       Deputies.apply(data); Deputies.show(); App.renderSoft();
       toast(el.dataset.enabled === '1' ? 'Зам старосты назначен' : 'Полномочия зама сняты');
     } catch (error) { toast(error.message); el.disabled = false; }
+  },
+  sickRows() {
+    return Object.entries(Cloud.adm.certs).flatMap(([uid, doc]) => {
+      const profile = Cloud.adm.profiles[uid];
+      return (doc.items || []).filter(c => c.kind === 'Больничный')
+        .map(c => ({uid, c, name: profile?.name || 'Студент', sub: profile?.subgroup}));
+    }).sort((a, b) => String(b.c.from).localeCompare(String(a.c.from)));
+  },
+  async sick(uid, id, approved, photo = false) {
+    if (!Deputies.canManageJournal()) return {error: {message: 'Нет доступа к больничным'}};
+    const owner = Cloud.uid + ':' + Cloud.tenantId;
+    const result = await supa.rpc('journal_sick', {p_uid: uid, p_id: id, p_approved: approved, p_photo: photo});
+    if (owner !== Cloud.uid + ':' + Cloud.tenantId) return {error: {message: 'Аккаунт или группа изменились'}};
+    if (!result.error && !photo) {
+      const cert = Cloud.adm.certs[uid]?.items.find(c => c.id === id);
+      if (cert) Object.assign(cert, result.data);
+    }
+    return result;
   },
   async saveMarks(uid, changes) {
     const owner = Cloud.uid + ':' + Cloud.tenantId;

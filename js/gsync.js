@@ -15,10 +15,14 @@ const GoogleSync = {
    * Возвращает сохранённые настройки синхронизации (хранятся только на этом устройстве).
    * @returns {Object} url, token, auto, last.
    */
+  configKey() {
+    return Deputies.canManageJournal() ? GoogleSync.KEY + ':' + Cloud.tenantId + ':' + Cloud.uid : GoogleSync.KEY;
+  },
+
   config() {
     const base = {url: '', token: '', auto: false, last: null, ym: '', group: GROUP_NAME, groups: [GROUP_NAME]};
     try {
-      return Object.assign(base, JSON.parse(window.localStorage.getItem(GoogleSync.KEY) || '{}'));
+      return Object.assign(base, JSON.parse(window.localStorage.getItem(GoogleSync.configKey()) || '{}'));
     } catch (error) {
       return base;
     }
@@ -32,7 +36,7 @@ const GoogleSync = {
   save(patch) {
     const cfg = Object.assign(GoogleSync.config(), patch);
     try {
-      window.localStorage.setItem(GoogleSync.KEY, JSON.stringify(cfg));
+      window.localStorage.setItem(GoogleSync.configKey(), JSON.stringify(cfg));
     } catch (error) { }
     return cfg;
   },
@@ -247,8 +251,11 @@ const GoogleSync = {
    * @param {boolean} dry true — проверка без записи.
    */
   async run(el, dry) {
+    if (Deputies.canManageJournal() && (!await Deputies.refresh() || !Deputies.canManageJournal()))
+      return GoogleSync.say('Журнал недоступен', true);
     GoogleSync.readForm();
     const pk = GoogleSync.picked();
+    if (Deputies.canManageJournal()) pk.group = GROUP_NAME;
     if (!GoogleSync.isGroup(pk.group)) return GoogleSync.say('Номер группы должен быть вида 25290909/3091', true);
     const rg = [pk.ym < ATT_START.slice(0, 7) ? ATT_START : pk.ym + '-01', monthEnd(pk.ym)];
     el.disabled = true;
@@ -380,8 +387,9 @@ const GoogleSync = {
    * Открывает окно настройки и отправки.
    */
   open() {
+    const delegated = Deputies.canManageJournal();
     const cfg = GoogleSync.config(),
-      pickedYm = cfg.ym || U.iso(U.today()).slice(0, 7),
+      pickedYm = (delegated && ui.attMonth) || cfg.ym || U.iso(U.today()).slice(0, 7),
       f = (label, html) => '<label class="field"><span>' + label + '</span>' + html + '</label>';
     UI.open(
       'Синхронизация с Google Таблицей',
@@ -389,14 +397,15 @@ const GoogleSync = {
         '<p class="md-help">Отметки из Политешика отправляются в вашу Google Таблицу (только в одну сторону). Сначала установите скрипт по инструкции, затем вставьте сюда его ссылку.</p>' +
         f('Ссылка на скрипт (Web App URL)', '<input class="input" id="gs-url" placeholder="https://script.google.com/macros/s/…/exec" value="' + U.esc(cfg.url) + '" autocomplete="off">') +
         f('Ключ (тот же, что в скрипте)', '<input class="input" id="gs-token" type="password" value="' + U.esc(cfg.token) + '" autocomplete="off">') +
-        '<label class="check-row"><input type="checkbox" id="gs-auto"' +
+        (delegated ? '' : '<label class="check-row"><input type="checkbox" id="gs-auto"' +
         (cfg.auto ? ' checked' : '') +
         '> Отправлять автоматически, когда староста ставит отметку или вносит пары из журнала</label>' +
-        '<div class="head-actions" style="margin:8px 0 14px"><button class="btn primary" data-action="gs-save">Сохранить</button><button class="btn" data-action="gs-test">Проверить связь</button></div>' +
+        '<div class="head-actions" style="margin:8px 0 14px"><button class="btn primary" data-action="gs-save">Сохранить</button><button class="btn" data-action="gs-test">Проверить связь</button></div>') +
         f('Выберите месяц', '<select class="input" id="gs-month">' + GoogleSync.monthList().map(m => '<option value="' + m.ym + '"' + (m.ym === pickedYm ? ' selected' : '') + '>' + U.esc(m.label) + '</option>').join('') + '</select>') +
-        f('Выберите группу', '<input class="input" id="gs-group" list="gs-groups" value="' + U.esc(cfg.group || GROUP_NAME) + '" placeholder="25290909/3091" autocomplete="off"><datalist id="gs-groups">' + (cfg.groups || [GROUP_NAME]).map(x => '<option value="' + U.esc(x) + '"></option>').join('') + '</datalist>') +
+        (delegated ? '' : f('Выберите группу', '<input class="input" id="gs-group" list="gs-groups" value="' + U.esc(cfg.group || GROUP_NAME) + '" placeholder="25290909/3091" autocomplete="off"><datalist id="gs-groups">' + (cfg.groups || [GROUP_NAME]).map(x => '<option value="' + U.esc(x) + '"></option>').join('') + '</datalist>')) +
         '<p class="md-help">В таблицу уйдут отметки только за выбранный месяц, в лист с его названием (если листа нет, он создастся сам). Номер группы передаётся в скрипт; данные берутся из вашей группы.</p>' +
-        '<div class="head-actions" style="margin-bottom:6px"><button class="btn" data-action="gs-dry">Проверить без записи</button><button class="btn" data-action="gs-xls">' + ICONS.arrowDown + ' Скачать в Excel (таблица)</button></div>' +
+        '<div class="head-actions" style="margin-bottom:6px"><button class="btn" data-action="gs-dry">Проверить без записи</button>' +
+        (delegated ? '' : '<button class="btn" data-action="gs-xls">' + ICONS.arrowDown + ' Скачать в Excel (таблица)</button>') + '</div>' +
         '<button class="btn primary big" data-action="gs-send">Отправить в Google</button>' +
         '<div id="gs-status" class="md-help" style="margin-top:10px"></div></div>',
       {noFocus: true}

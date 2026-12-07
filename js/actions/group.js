@@ -1,6 +1,20 @@
 'use strict';
 
 Object.assign(A, {
+  async 'journal-sick'(el) {
+    if (!Deputies.canManageJournal()) return;
+    el.disabled = true;
+    const approved = el.dataset.ok === '1';
+    try {
+      const {uid, id} = el.dataset;
+      const {error} = await Deputies.sick(uid, id, approved);
+      if (error) return toast(error.message);
+      const row = Deputies.sickRows().find(x => x.uid === uid && x.c.id === id);
+      const item = el.closest('.sick-item');
+      if (item && row) item.outerHTML = certRow(row, true);
+      toast(approved ? 'Больничный подтверждён' : 'Больничный отклонён');
+    } finally { el.disabled = false; }
+  },
   'deputy-manage'() { Deputies.open(); },
   async 'deputy-set'(el) { await Deputies.assign(el); },
   'subgroup-edit'(el){
@@ -148,6 +162,8 @@ Object.assign(A, {
    * Скачивает журнал посещаемости в формате CSV.
    */
   async 'grp-csv'() {
+    if (Deputies.canManageJournal() && (!await Deputies.refresh() || !Deputies.canManageJournal()))
+      return toast('Журнал недоступен');
     toast('Готовлю журнал…');
     await AttReport.load(true);
     const items = AttReport.items(ATT_START, U.iso(U.today()));
@@ -165,6 +181,8 @@ Object.assign(A, {
    * Скачивает журнал месяца в Excel в виде матрицы: строки — студенты, столбцы — дни и пары.
    */
   async 'grp-xlsx'() {
+    if (Deputies.canManageJournal() && (!await Deputies.refresh() || !Deputies.canManageJournal()))
+      return toast('Журнал недоступен');
     const ym = Att.limitMonth();
     toast('Готовлю таблицу…');
     await AttReport.load(true);

@@ -871,7 +871,7 @@ function openStudent(uid, date0) {
                 '<span class="tag status ' +
                 (c.confirmed ? 'prep' : 'past') +
                 '">' +
-                (c.confirmed ? 'Подтверждена админом' : 'Ждёт подтверждения') +
+                (c.confirmed ? 'Подтверждена' : c.rejected ? 'Отклонена' : 'Ждёт подтверждения') +
                 '</span></div>' +
                 '</div><div class="item-actions"><button class="btn sm" data-action="cert-view" data-uid="' +
                 uid +
@@ -1071,7 +1071,8 @@ function openAttendanceEditor(uid, date) {
    */
   const row = pr => {
     const cur = r.marks[day + '|' + pr.pair] || '',
-      readonlyExcused = (!Cloud.isAdmin && ['у','уп'].includes(cur)) || (Deputies.canMark() && !!certKindFor(r.certs, day, pr.pair)),
+      readonlyExcused = (!Cloud.isAdmin && (cur === 'у' || (cur === 'уп' && !Deputies.canManageJournal()))) ||
+        (Deputies.canEditJournal() && !!certKindFor(r.certs, day, pr.pair)),
       l = pr.lessons[0],
       sb = subj(l.subjectId);
     /**
@@ -1107,10 +1108,10 @@ function openAttendanceEditor(uid, date) {
       '<div class="ed-opts">' +
       (readonlyExcused ? '<span class="tag">' + (cur ? cur.toUpperCase() : 'УП') + ' · меняет только староста</span>' :
       opt('п', 'Присутствовал(а)') +
-      (Deputies.canMark() ? (cur === 'о' ? '<span class="tag">О</span>' : '') : opt('о', 'Опоздал(а)')) +
+      (Deputies.canMark() && !Deputies.canManageJournal() ? (cur === 'о' ? '<span class="tag">О</span>' : '') : opt('о', 'Опоздал(а)')) +
       opt('н', 'Нет') +
-      (Cloud.isAdmin ? opt('уп', 'Уважительный пропуск') : '') +
-      (Deputies.canMark() ? (cur ? '' : '<span class="tag">Нет отметки</span>') : opt('', 'Нет отметки'))) +
+      ((Cloud.isAdmin || Deputies.canManageJournal()) ? opt('уп', 'Уважительный пропуск') : '') +
+      (Deputies.canMark() && !Deputies.canManageJournal() ? (cur ? '' : '<span class="tag">Нет отметки</span>') : opt('', 'Нет отметки'))) +
       '</div></div>'
     );
   };
@@ -1131,7 +1132,7 @@ function openAttendanceEditor(uid, date) {
           today +
           '">'
       ) +
-      ((Cloud.isAdmin || Deputies.canMark()) && prs.length ? '<div class="head-actions day-marks"><button class="btn" data-action="att-day-full" data-st="п">Был весь день</button><button class="btn" data-action="att-day-full" data-st="н">Не был весь день</button></div><p class="hint">УП и подтверждённые справки сохраняются.</p>' : '') +
+      ((Cloud.isAdmin || Deputies.canEditJournal()) && prs.length ? '<div class="head-actions day-marks"><button class="btn" data-action="att-day-full" data-st="п">Был весь день</button><button class="btn" data-action="att-day-full" data-st="н">Не был весь день</button></div><p class="hint">УП и подтверждённые справки сохраняются.</p>' : '') +
       certDayNote(r.certs, day) +
       (prs.length ? prs.map(row).join('') : '<div class="empty">В этот день у студента пар нет</div>') +
       '<div class="modal-foot"><button class="btn" data-action="modal-close">Отмена</button><button class="btn primary" data-action="save-form">Сохранить</button></div></div>'

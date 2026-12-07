@@ -99,7 +99,8 @@ Object.assign(A, {
       f &&
       !canEdit() &&
       !(Cloud.isCurator && f.dataset.form === 'att-edit') &&
-      !(Deputies.canMark() && ['att-edit', 'news'].includes(f.dataset.form)) &&
+      !(Deputies.canEditJournal() && f.dataset.form === 'att-edit') &&
+      !(Deputies.canMark() && f.dataset.form === 'news') &&
       (RO_FORMS.has(f.dataset.form) || (f.dataset.form === 'note' && f.dataset.sid))
     )
       return toast('Это может делать только админ группы');
