@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "26290911/3111",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2086,7 +2086,7 @@
           "subject": "ДМ с ЭМЛ",
           "status": "ok",
           "teacher": "Муравьева Ю.А.",
-          "classroom": "",
+          "classroom": "210 (Э)",
           "note": ""
         },
         {
@@ -2098,7 +2098,7 @@
           "subject": "ОСиС",
           "status": "ok",
           "teacher": "Втюрин Р.Л.",
-          "classroom": "",
+          "classroom": "201 (Э)",
           "note": ""
         },
         {
@@ -2110,7 +2110,7 @@
           "subject": "Матем. аппарат в отр. ИТ",
           "status": "ok",
           "teacher": "Субботин А.А.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         },
         {
@@ -2122,7 +2122,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "classroom": "",
+          "classroom": "551 (Э)",
           "note": ""
         },
         {
@@ -2134,7 +2134,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "classroom": "",
+          "classroom": "302 (Э)",
           "note": ""
         }
       ]

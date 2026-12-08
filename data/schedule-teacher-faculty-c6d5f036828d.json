@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Бурова Т.Е.",
   "full_name": "Бурова Татьяна Евгеньевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-03",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
-  "to": "2026-12-21",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -772,91 +772,56 @@
       "lessons": []
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Биология",
-          "teacher": "Бурова Т.Е.",
-          "group": "26294316/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "217",
-          "campus": "П",
-          "classroom": "каб. 217 (Приморский)",
-          "note": null,
           "group_list": [
             "26294316/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Бурова Т.Е.",
-          "group": "26294315/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "217",
-          "campus": "П",
-          "classroom": "каб. 217 (Приморский)",
-          "note": null,
           "group_list": [
             "26294315/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Бурова Т.Е.",
-          "group": "26294315/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "217",
-          "campus": "П",
-          "classroom": "каб. 217 (Приморский)",
-          "note": null,
           "group_list": [
             "26294315/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Биология",
-          "teacher": "Бурова Т.Е.",
-          "group": "26293803/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "217",
-          "campus": "П",
-          "classroom": "каб. 217 (Приморский)",
-          "note": null,
           "group_list": [
             "26293803/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
       "lessons": []
@@ -871,83 +836,130 @@
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Бурова Т.Е.",
-          "group": "26290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "226 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Бурова Т.Е.",
-          "group": "26290901/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "226 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Биология",
-          "teacher": "Бурова Т.Е.",
-          "group": "26290901/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "226 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
       "lessons": []
     },
     "2026-12-09": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26294316/1092"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26293801/3091"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26294315/1091"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-10": {
       "lessons": []
     },
     "2026-12-11": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "Эколог. основы природопольз.",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26294316/3091"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "Эколог. основы природопольз.",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-12": {
       "lessons": []
@@ -962,13 +974,87 @@
       "lessons": []
     },
     "2026-12-16": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26294315/2091"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26291506/1091"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26294315/2092"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-17": {
       "lessons": []
     },
     "2026-12-18": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "Эколог. основы природопольз.",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "Эколог. основы природопольз.",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-19": {
       "lessons": []
@@ -977,31 +1063,143 @@
       "lessons": []
     },
     "2026-12-21": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Бурова Т.Е.",
-          "group": "26290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-22": {
+      "lessons": []
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "Эколог. основы природопольз.",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26294316/1091"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "Эколог. основы природопольз.",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "Эколог. основы природопольз.",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26293801/3091"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-25": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26293803/3091"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26294315/2092"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "Эколог. основы природопольз.",
+          "status": "ok",
+          "teacher": "Бурова Т.Е.",
+          "classroom": "217 (П)",
+          "note": ""
+        }
+      ]
     }
   }
 }

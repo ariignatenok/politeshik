@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Большакова А.В.",
   "full_name": "Большакова Анна Владимировна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-03",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-05",
-  "to": "2026-12-03",
+  "to": "2026-12-25",
   "days": {
     "2026-11-05": {
       "day_name": "Четверг",
@@ -482,151 +482,347 @@
       "lessons": []
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Большакова А.В.",
-          "group": "26294316/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "226",
-          "campus": "П",
-          "classroom": "каб. 226 (Приморский)",
-          "note": null,
           "group_list": [
             "26294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Большакова А.В.",
-          "group": "26294316/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "226",
-          "campus": "П",
-          "classroom": "каб. 226 (Приморский)",
-          "note": null,
           "group_list": [
             "26294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Большакова А.В.",
-          "group": "26294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26294315/1092"
           ],
+          "subject": "Ин. яз.",
+          "status": "replacement",
+          "teacher": "Большакова А.В.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Ин. яз.",
           "original_teacher": "Саитова В.С.",
-          "original_classroom": "каб. 230 (Приморский)"
+          "original_classroom": "230 (П)"
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Большакова А.В.",
-          "group": "26294315/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "226",
-          "campus": "П",
-          "classroom": "каб. 226 (Приморский)",
-          "note": null,
           "group_list": [
             "26294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Большакова А.В.",
-          "group": "26294315/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26294315/2092"
           ],
+          "subject": "Ин. яз.",
+          "status": "replacement",
+          "teacher": "Большакова А.В.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Ин. яз.",
           "original_teacher": "Саитова В.С.",
-          "original_classroom": "каб. 230 (Приморский)"
+          "original_classroom": "230 (П)"
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Большакова А.В.",
-          "group": "26294315/2092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "226",
-          "campus": "П",
-          "classroom": "каб. 226 (Приморский)",
-          "note": null,
           "group_list": [
             "26294315/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Ин. яз.",
-          "teacher": "Большакова А.В.",
-          "group": "26294315/2092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "226",
-          "campus": "П",
-          "classroom": "каб. 226 (Приморский)",
-          "note": null,
           "group_list": [
             "26294315/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-04": {
+      "lessons": []
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": []
+    },
+    "2026-12-08": {
+      "lessons": []
+    },
+    "2026-12-09": {
+      "lessons": []
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "26294316/3091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/2092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 2,
+          "group_list": [
+            "26294316/3091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-11": {
+      "lessons": []
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": []
+    },
+    "2026-12-15": {
+      "lessons": []
+    },
+    "2026-12-16": {
+      "lessons": []
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "26294316/3091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "26294316/3091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/2092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/2092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "226 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": []
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": []
+    },
+    "2026-12-22": {
+      "lessons": []
+    },
+    "2026-12-23": {
+      "lessons": []
+    },
+    "2026-12-24": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "26294316/3091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "316 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "26294316/3091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "316 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/2092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "316 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "316 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/1092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Большакова А.В.",
+          "classroom": "316 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

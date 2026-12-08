@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Вакулин А.И.",
   "full_name": "Вакулин Андрей Игоревич",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-03",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1144,272 +1144,164 @@
       "lessons": []
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "24291506/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "231",
-          "campus": "П",
-          "classroom": "каб. 231 (Приморский)",
-          "note": null,
           "group_list": [
             "24291506/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "231 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291506/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "231",
-          "campus": "П",
-          "classroom": "каб. 231 (Приморский)",
-          "note": null,
           "group_list": [
             "25291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "231 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Вакулин А.И.",
-          "group": "26291506/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "231",
-          "campus": "П",
-          "classroom": "каб. 231 (Приморский)",
-          "note": null,
           "group_list": [
             "26291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "231 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25290901/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Вакулин А.И.",
-          "group": "26290911/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "23290907/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "23290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/3093",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25290901/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "599б",
-          "campus": "Э",
-          "classroom": "каб. 599б (Энгельса)",
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "599б (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
       "lessons": []
@@ -1421,208 +1313,176 @@
       "lessons": []
     },
     "2026-12-08": {
-      "lessons": []
-    },
-    "2026-12-09": {
-      "day_name": "Среда",
-      "lessons": [
-        {
-          "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "23290907/2091",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "23290907/2091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1091",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25291312/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/3093",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/3093"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
-    },
-    "2026-12-10": {
-      "day_name": "Четверг",
-      "lessons": [
-        {
-          "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/3092",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/3092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Вакулин А.И.",
-          "group": "26290911/3092",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1092",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25291312/1092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
-    },
-    "2026-12-11": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25290901/1091",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "subgroup": 2,
           "group_list": [
-            "25290901/1091"
+            "26291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "321 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25290901/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "25290901/3091"
+            "25291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "321 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/1094",
           "subgroup": 2,
-          "is_stream": false,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "teacher": "Вакулин А.И.",
+          "classroom": "321 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "24291506/2091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "321 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/3093"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "25290901/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
           "group_list": [
             "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-12": {
       "lessons": []
@@ -1634,208 +1494,164 @@
       "lessons": []
     },
     "2026-12-15": {
-      "lessons": []
-    },
-    "2026-12-16": {
-      "day_name": "Среда",
-      "lessons": [
-        {
-          "lesson_number": 3,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/1094",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/1094"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1092",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25291312/1092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
-    },
-    "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "25290907/3092"
+            "24291506/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/3093",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "25290907/3093"
+            "25291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "25291312/1091"
+            "26291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
           "subject": "Ин. яз.",
-          "teacher": "Вакулин А.И.",
-          "group": "26290911/3092",
-          "subgroup": 2,
-          "is_stream": false,
           "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26290911/3092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 5,
-          "subject": "Ин. яз. в ПД",
           "teacher": "Вакулин А.И.",
-          "group": "23290907/2091",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "23290907/2091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
-    "2026-12-18": {
-      "day_name": "Пятница",
+    "2026-12-16": {
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25290901/1091",
-          "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "subgroup": 2,
           "group_list": [
-            "25290901/1091"
+            "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/3093"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 2,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290901/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
     },
     "2026-12-19": {
       "lessons": []
@@ -1847,188 +1663,164 @@
       "lessons": []
     },
     "2026-12-22": {
-      "lessons": []
-    },
-    "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "25290907/1094"
+            "26291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Вакулин А.И.",
-          "group": "26290911/3092",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "subgroup": 1,
           "group_list": [
-            "26290911/3092"
+            "25291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "25291312/1091"
+            "26291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "23290907/2091",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "subgroup": 1,
           "group_list": [
-            "23290907/2091"
+            "25291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
-    "2026-12-24": {
-      "day_name": "Четверг",
+    "2026-12-23": {
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25291312/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Вакулин А.И.",
-          "group": "25291312/1092",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25291312/1092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/3092",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290907/3092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
-    },
-    "2026-12-25": {
-      "day_name": "Пятница",
-      "lessons": [
-        {
-          "lesson_number": 1,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Вакулин А.И.",
-          "group": "25290907/1094",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3092"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-24": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25291312/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25291312/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-25": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Вакулин А.И.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
     }
   }
 }

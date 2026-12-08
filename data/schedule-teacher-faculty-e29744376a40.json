@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Галушкина И.В.",
   "full_name": "Галушкина Ирина Васильевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-03",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -344,112 +344,68 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "215",
-          "campus": "Э",
-          "classroom": "каб. 215 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "215 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290911/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "215",
-          "campus": "Э",
-          "classroom": "каб. 215 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "215 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290911/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "243",
-          "campus": "Э",
-          "classroom": "каб. 243 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "243 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290912/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "243",
-          "campus": "Э",
-          "classroom": "каб. 243 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290912/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "243 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
       "lessons": []
@@ -461,105 +417,64 @@
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290911/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "215 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "215 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290912/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290912/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "243 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290911/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
       "lessons": []
@@ -577,108 +492,67 @@
       "lessons": []
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 4,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290912/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290912/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
       "lessons": []
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290911/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290911/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
       "lessons": []
@@ -687,71 +561,44 @@
       "lessons": []
     },
     "2026-12-21": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290911/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290911/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-22": {
       "lessons": []
@@ -763,31 +610,20 @@
       "lessons": []
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Обществознание",
-          "teacher": "Галушкина И.В.",
-          "group": "26290912/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290912/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Обществознание",
+          "status": "ok",
+          "teacher": "Галушкина И.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }

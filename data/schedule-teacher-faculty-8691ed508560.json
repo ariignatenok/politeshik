@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Балдина Л.С.",
   "full_name": "Балдина Любовь Сергеевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-03",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
-  "to": "2026-12-04",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -961,315 +961,677 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "24294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "323",
-          "campus": "П",
-          "classroom": "каб. 323 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "323 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "323",
-          "campus": "П",
-          "classroom": "каб. 323 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "323 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Балдина Л.С.",
-          "group": "26294315/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "323",
-          "campus": "П",
-          "classroom": "каб. 323 (Приморский)",
-          "note": null,
           "group_list": [
             "26294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "323 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "323",
-          "campus": "П",
-          "classroom": "каб. 323 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "323 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
       "lessons": []
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Балдина Л.С.",
-          "group": "26294315/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "230",
-          "campus": "П",
-          "classroom": "каб. 230 (Приморский)",
-          "note": null,
           "group_list": [
             "26294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "230 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "230",
-          "campus": "П",
-          "classroom": "каб. 230 (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "230 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "24294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "230",
-          "campus": "П",
-          "classroom": "каб. 230 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "230 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "24294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "217",
-          "campus": "П",
-          "classroom": "каб. 217 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "217 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "217",
-          "campus": "П",
-          "classroom": "каб. 217 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "217 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "24294315/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "217",
-          "campus": "П",
-          "classroom": "каб. 217 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "217 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Балдина Л.С.",
-          "group": "26294315/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26294315/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "replacement",
+          "teacher": "Балдина Л.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Балдина Л.С.",
-          "group": "26294315/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "316",
-          "campus": "П",
-          "classroom": "каб. 316 (Приморский)",
-          "note": null,
           "group_list": [
             "26294315/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "316 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Балдина Л.С.",
-          "group": "23294315/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "321",
-          "campus": "П",
-          "classroom": "каб. 321 (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "321 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОТМЕНА",
-          "teacher": "Балдина Л.С.",
-          "group": "26294315/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26294315/2091"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Балдина Л.С.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Ин. яз.",
           "original_teacher": "Балдина Л.С.",
-          "original_classroom": "каб. 321 (Приморский)"
+          "original_classroom": "321 (П)"
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "316 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/2091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "211 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "26294315/1091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "211 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "23294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "201 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "23294315/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "201 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "201 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": []
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "218 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "218 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "218 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "23294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "218 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/3111"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "316 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "316 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "316 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "26294315/1091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "321 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "23294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "321 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "104 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "23294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "104 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "104 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-16": {
+      "lessons": []
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "116 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "116 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "23294315/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "26294315/1091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/2091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "226 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/2091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "104 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "104 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "104 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "104 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/3111"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "117 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "26294315/1091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "230 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "26294315/2091"
+          ],
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "230 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1092"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "201 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Балдина Л.С.",
+          "classroom": "201 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

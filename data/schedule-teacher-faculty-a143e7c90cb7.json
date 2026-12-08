@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Бурлакова Е.Н.",
   "full_name": "Бурлакова Елена Николаевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-03",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-03",
-  "to": "2026-12-19",
+  "to": "2026-12-25",
   "days": {
     "2026-11-03": {
       "day_name": "Вторник",
@@ -516,71 +516,44 @@
       "lessons": []
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "410",
-          "campus": "Э",
-          "classroom": "каб. 410 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "410 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "410",
-          "campus": "Э",
-          "classroom": "каб. 410 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "410 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "410",
-          "campus": "Э",
-          "classroom": "каб. 410 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "410 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
       "lessons": []
@@ -592,51 +565,32 @@
       "lessons": []
     },
     "2026-12-05": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "411 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "411 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-06": {
       "lessons": []
@@ -645,51 +599,32 @@
       "lessons": []
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "113 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "113 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
       "lessons": []
@@ -701,51 +636,32 @@
       "lessons": []
     },
     "2026-12-12": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-13": {
       "lessons": []
@@ -754,51 +670,32 @@
       "lessons": []
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
       "lessons": []
@@ -810,51 +707,50 @@
       "lessons": []
     },
     "2026-12-19": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Основы электротехники и электронной техники",
-          "teacher": "Бурлакова Е.Н.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Основы электротехники и электронной техники",
+          "status": "ok",
+          "teacher": "Бурлакова Е.Н.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": []
+    },
+    "2026-12-22": {
+      "lessons": []
+    },
+    "2026-12-23": {
+      "lessons": []
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

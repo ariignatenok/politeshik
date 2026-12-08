@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290907/3111",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -763,7 +763,7 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Девятко Н.С.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -775,7 +775,7 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Девятко Н.С.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -787,7 +787,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         },
         {
@@ -799,7 +799,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Петрова С.Н.",
-          "classroom": "",
+          "classroom": "ск6 (Э)",
           "note": ""
         }
       ]

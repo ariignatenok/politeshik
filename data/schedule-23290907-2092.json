@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "23290907/2092",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1827,7 +1827,7 @@
           "subject": "МДК.02.02 ИСРПО",
           "status": "ok",
           "teacher": "Тузова Д.А.",
-          "classroom": "",
+          "classroom": "403_П (П)",
           "note": ""
         },
         {
@@ -1839,7 +1839,7 @@
           "subject": "МДК.02.02 ИСРПО",
           "status": "ok",
           "teacher": "Тузова Д.А.",
-          "classroom": "",
+          "classroom": "403_П (П)",
           "note": ""
         }
       ]

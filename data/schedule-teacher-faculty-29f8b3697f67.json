@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Бирюкова Т.Н.",
   "full_name": "Бирюкова Татьяна Николаевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-03",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
-  "to": "2026-12-22",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -845,208 +845,127 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "История России",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "25294316/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "235",
-          "campus": "П",
-          "classroom": "каб. 235 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "235 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "История России",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "25294316/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "235",
-          "campus": "П",
-          "classroom": "каб. 235 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "235 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "История России",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "25293801/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "235",
-          "campus": "П",
-          "classroom": "каб. 235 (Приморский)",
-          "note": null,
           "group_list": [
             "25293801/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "235 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291506/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "235",
-          "campus": "П",
-          "classroom": "каб. 235 (Приморский)",
-          "note": null,
           "group_list": [
             "26291506/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "235 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "549",
-          "campus": "Э",
-          "classroom": "каб. 549 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "549 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "549",
-          "campus": "Э",
-          "classroom": "каб. 549 (Энгельса)",
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "549 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "549",
-          "campus": "Э",
-          "classroom": "каб. 549 (Энгельса)",
-          "note": null,
           "group_list": [
             "26291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "549 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
       "lessons": []
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "549",
-          "campus": "Э",
-          "classroom": "каб. 549 (Энгельса)",
-          "note": null,
           "group_list": [
             "26291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "549 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "549",
-          "campus": "Э",
-          "classroom": "каб. 549 (Энгельса)",
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "549 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
       "lessons": []
@@ -1058,7 +977,56 @@
       "lessons": []
     },
     "2026-12-07": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26291506/1091"
+          ],
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26291506/1091"
+          ],
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "217 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "217 (П)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-08": {
       "lessons": []
@@ -1067,71 +1035,44 @@
       "lessons": []
     },
     "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-11": {
       "lessons": []
@@ -1143,203 +1084,226 @@
       "lessons": []
     },
     "2026-12-14": {
-      "lessons": []
-    },
-    "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
-          "lesson_number": 2,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1092",
+          "lesson_number": 1,
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "26291312/1092"
+            "25293801/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "105 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26291506/1091"
+          ],
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "105 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1091",
           "subgroup": 0,
-          "is_stream": false,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "История России",
           "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "105 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26291312/1092"
+          ],
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
       "lessons": []
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
       "lessons": []
     },
     "2026-12-19": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "226 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "226 (П)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-20": {
       "lessons": []
     },
     "2026-12-21": {
-      "lessons": []
-    },
-    "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
-          "lesson_number": 2,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "26291312/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
           "lesson_number": 3,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "26291312/1092"
+            "25294316/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История России",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "226 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "История",
-          "teacher": "Бирюкова Т.Н.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
+          "group_list": [
+            "26291506/1091"
+          ],
+          "subject": "История",
           "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "226 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26291312/1091"
+          ],
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26291312/1092"
+          ],
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "История",
+          "status": "ok",
+          "teacher": "Бирюкова Т.Н.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-23": {
+      "lessons": []
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

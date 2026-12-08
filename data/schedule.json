@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290909/3091",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2058,7 +2058,7 @@
           "subject": "ОАП",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         },
         {
@@ -2070,7 +2070,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "315 (Э)",
           "note": ""
         }
       ]

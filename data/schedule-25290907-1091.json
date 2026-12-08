@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290907/1091",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2313,7 +2313,7 @@
           "subject": "УП.04.01 Учебная практика",
           "status": "ok",
           "teacher": "Панченко Я.А.",
-          "classroom": "",
+          "classroom": "ВЦ 322 (Э)",
           "note": ""
         },
         {
@@ -2325,7 +2325,7 @@
           "subject": "УП.04.01 Учебная практика",
           "status": "ok",
           "teacher": "Кулакова Д.М.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         },
         {
@@ -2337,7 +2337,7 @@
           "subject": "УП.04.01 Учебная практика",
           "status": "ok",
           "teacher": "Панченко Я.А.",
-          "classroom": "",
+          "classroom": "ВЦ 322 (Э)",
           "note": ""
         },
         {
@@ -2349,7 +2349,7 @@
           "subject": "УП.04.01 Учебная практика",
           "status": "ok",
           "teacher": "Кулакова Д.М.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         },
         {
@@ -2361,7 +2361,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Моторина Е.Л.",
-          "classroom": "",
+          "classroom": "ск1 (Э)",
           "note": ""
         }
       ]
