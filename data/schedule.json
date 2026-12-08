@@ -2086,7 +2086,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Кузнецова Л.И.",
-          "classroom": "",
+          "classroom": "441 (Э)",
           "note": ""
         },
         {
@@ -2098,7 +2098,7 @@
           "subject": "ОАП",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         },
         {
@@ -2110,7 +2110,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Симоненко С.И.",
-          "classroom": "",
+          "classroom": "222 (Э)",
           "note": ""
         },
         {
@@ -2122,7 +2122,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Симоненко С.И.",
-          "classroom": "",
+          "classroom": "222 (Э)",
           "note": ""
         }
       ]

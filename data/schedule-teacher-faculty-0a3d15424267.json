@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Данилова О.С.",
   "full_name": "Данилова Ольга Сергеевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-04",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
-  "to": "2026-12-23",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1496,408 +1496,240 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "349",
-          "campus": "Э",
-          "classroom": "каб. 349 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "349",
-          "campus": "Э",
-          "classroom": "каб. 349 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "428",
-          "campus": "Э",
-          "classroom": "каб. 428 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3093",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "347",
-          "campus": "Э",
-          "classroom": "каб. 347 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "445",
-          "campus": "Э",
-          "classroom": "каб. 445 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "445 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "445",
-          "campus": "Э",
-          "classroom": "каб. 445 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "445 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "322",
-          "campus": "Э",
-          "classroom": "каб. 322 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "322",
-          "campus": "Э",
-          "classroom": "каб. 322 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "436",
-          "campus": "Э",
-          "classroom": "каб. 436 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "436 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3112",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "347",
-          "campus": "Э",
-          "classroom": "каб. 347 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "428",
-          "campus": "Э",
-          "classroom": "каб. 428 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/2093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3112",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "428",
-          "campus": "Э",
-          "classroom": "каб. 428 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1095",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "341",
-          "campus": "Э",
-          "classroom": "каб. 341 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": "341",
-          "campus": "Э",
-          "classroom": "каб. 341 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "445",
-          "campus": "Э",
-          "classroom": "каб. 445 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "445 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "445",
-          "campus": "Э",
-          "classroom": "каб. 445 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "445 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3111",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "445",
-          "campus": "Э",
-          "classroom": "каб. 445 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "445 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3112",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "445",
-          "campus": "Э",
-          "classroom": "каб. 445 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "445 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
       "lessons": []
@@ -1906,352 +1738,212 @@
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "428",
-          "campus": "Э",
-          "classroom": "каб. 428 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "428",
-          "campus": "Э",
-          "classroom": "каб. 428 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3093",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "428",
-          "campus": "Э",
-          "classroom": "каб. 428 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "428",
-          "campus": "Э",
-          "classroom": "каб. 428 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3111",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": "428",
-          "campus": "Э",
-          "classroom": "каб. 428 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "325 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1095",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3112",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3112",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-11": {
       "lessons": []
@@ -2263,399 +1955,240 @@
       "lessons": []
     },
     "2026-12-14": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3112",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1095",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3112",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1095",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП",
-          "teacher": "Данилова О.С.",
-          "group": "26290911/3112",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "ДМ с ЭМЛ",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ДМ с ЭМЛ",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
       "lessons": []
@@ -2664,121 +2197,81 @@
       "lessons": []
     },
     "2026-12-21": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-22": {
       "lessons": []
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1095",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОАП_лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290909/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Данилова О.С.",
-          "group": "25290907/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Данилова О.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

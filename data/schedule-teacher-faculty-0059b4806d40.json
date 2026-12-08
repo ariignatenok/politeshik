@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Егорова К.А.",
   "full_name": "Егорова Ксения Александровна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-04",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -873,138 +873,84 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/3112",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "26291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Егорова К.А.",
-          "group": "24290907/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "24290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26292706/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "26292706/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Егорова К.А.",
-          "group": "25290901/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
       "lessons": []
@@ -1013,91 +959,56 @@
       "lessons": []
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/1093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Егорова К.А.",
-          "group": "24290901/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
       "lessons": []
@@ -1106,228 +1017,139 @@
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Егорова К.А.",
-          "group": "24290907/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "24290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Егорова К.А.",
-          "group": "24290901/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Егорова К.А.",
-          "group": "25290901/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26292706/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "546",
-          "campus": "Э",
-          "classroom": "каб. 546 (Энгельса)",
-          "note": null,
           "group_list": [
             "26292706/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "546 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
       "lessons": []
     },
     "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/1093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/3112",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-11": {
       "lessons": []
@@ -1339,272 +1161,164 @@
       "lessons": []
     },
     "2026-12-14": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Егорова К.А.",
-          "group": "24290907/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Егорова К.А.",
-          "group": "24290907/3092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Егорова К.А.",
-          "group": "24290901/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26292706/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26292706/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/1093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/3112",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/3112",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
       "lessons": []
@@ -1619,188 +1333,115 @@
       "lessons": []
     },
     "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26291312/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Егорова К.А.",
-          "group": "24290901/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26292706/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26292706/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-24": {
       "lessons": []
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/1093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз.",
-          "teacher": "Егорова К.А.",
-          "group": "26290911/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Егорова К.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }

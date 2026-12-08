@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Горбанёва Ю.С.",
   "full_name": "Горбанёва Юлия Сергеевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-04",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-06",
   "to": "2026-12-25",
   "days": {
@@ -237,31 +237,20 @@
       "lessons": []
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 4,
-          "subject": "География",
-          "teacher": "Горбанёва Ю.С.",
-          "group": "26290911/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "304",
-          "campus": "Э",
-          "classroom": "каб. 304 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "География",
+          "status": "ok",
+          "teacher": "Горбанёва Ю.С.",
+          "classroom": "304 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
       "lessons": []
@@ -270,31 +259,20 @@
       "lessons": []
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "География",
-          "teacher": "Горбанёва Ю.С.",
-          "group": "26290911/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "411",
-          "campus": "Э",
-          "classroom": "каб. 411 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "География",
+          "status": "ok",
+          "teacher": "Горбанёва Ю.С.",
+          "classroom": "411 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
       "lessons": []
@@ -306,31 +284,20 @@
       "lessons": []
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 4,
-          "subject": "География",
-          "teacher": "Горбанёва Ю.С.",
-          "group": "26290911/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "География",
+          "status": "ok",
+          "teacher": "Горбанёва Ю.С.",
+          "classroom": "310 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
       "lessons": []
@@ -339,31 +306,20 @@
       "lessons": []
     },
     "2026-12-11": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "География",
-          "teacher": "Горбанёва Ю.С.",
-          "group": "26290911/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "География",
+          "status": "ok",
+          "teacher": "Горбанёва Ю.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-12": {
       "lessons": []
@@ -384,31 +340,20 @@
       "lessons": []
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "География",
-          "teacher": "Горбанёва Ю.С.",
-          "group": "26290911/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "География",
+          "status": "ok",
+          "teacher": "Горбанёва Ю.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
       "lessons": []
@@ -423,61 +368,39 @@
       "lessons": []
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "География",
-          "teacher": "Горбанёва Ю.С.",
-          "group": "26290911/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "География",
+          "status": "ok",
+          "teacher": "Горбанёва Ю.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-24": {
       "lessons": []
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "География",
-          "teacher": "Горбанёва Ю.С.",
-          "group": "26290911/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "География",
+          "status": "ok",
+          "teacher": "Горбанёва Ю.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }

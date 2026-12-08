@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Глушко Е.И.",
   "full_name": "Глушко Елена Ивановна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-04",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-08",
   "from": "2026-11-05",
   "to": "2026-12-25",
   "days": {
@@ -232,31 +232,20 @@
       "lessons": []
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Глушко Е.И.",
-          "group": "26291312/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "302",
-          "campus": "Э",
-          "classroom": "каб. 302 (Энгельса)",
-          "note": null,
           "group_list": [
             "26291312/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Глушко Е.И.",
+          "classroom": "302 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
       "lessons": []
@@ -277,31 +266,20 @@
       "lessons": []
     },
     "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Ин. яз.",
-          "teacher": "Глушко Е.И.",
-          "group": "26291312/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Глушко Е.И.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-11": {
       "lessons": []
@@ -316,51 +294,32 @@
       "lessons": []
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Ин. яз.",
-          "teacher": "Глушко Е.И.",
-          "group": "26291312/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Глушко Е.И.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Глушко Е.И.",
-          "group": "24290907/1095",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Глушко Е.И.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
       "lessons": []
@@ -390,31 +349,20 @@
       "lessons": []
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 4,
-          "subject": "Ин. яз.",
-          "teacher": "Глушко Е.И.",
-          "group": "26291312/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз.",
+          "status": "ok",
+          "teacher": "Глушко Е.И.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }
