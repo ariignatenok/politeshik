@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Ефимова-Сойни Е.А.",
   "full_name": "Ефимова-Сойни Елена Абрамовна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-04",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-09",
   "from": "2026-11-02",
-  "to": "2026-12-23",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -951,1067 +951,651 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "226",
-          "campus": "Э",
-          "classroom": "каб. 226 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "226 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "226",
-          "campus": "Э",
-          "classroom": "каб. 226 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "226 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
       "lessons": []
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "247",
-          "campus": "Э",
-          "classroom": "каб. 247 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "247 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Инженерная компьютерная графика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "25290901/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "320",
-          "campus": "Э",
-          "classroom": "каб. 320 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Инженерная компьютерная графика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "ВЦ 320 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "247",
-          "campus": "Э",
-          "classroom": "каб. 247 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "247 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "215",
-          "campus": "Э",
-          "classroom": "каб. 215 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "215 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "215",
-          "campus": "Э",
-          "classroom": "каб. 215 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "215 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "215",
-          "campus": "Э",
-          "classroom": "каб. 215 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "215 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "243",
-          "campus": "Э",
-          "classroom": "каб. 243 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "243 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Инженерная компьютерная графика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Инженерная компьютерная графика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "215",
-          "campus": "Э",
-          "classroom": "каб. 215 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "215 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "215",
-          "campus": "Э",
-          "classroom": "каб. 215 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "215 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-06": {
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Инженерная компьютерная графика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "325",
-          "campus": "Э",
-          "classroom": "каб. 325 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Инженерная компьютерная графика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "325 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "211",
-          "campus": "Э",
-          "classroom": "каб. 211 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "211 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "218 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Инженерная компьютерная графика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "25290901/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Инженерная компьютерная графика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "207 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Инженерная компьютерная графика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Инженерная компьютерная графика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "209 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "209 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
       "lessons": []
     },
     "2026-12-11": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-12": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-13": {
       "lessons": []
     },
     "2026-12-14": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Инженерная компьютерная графика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "25290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Инженерная компьютерная графика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-15": {
       "lessons": []
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
       "lessons": []
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-20": {
       "lessons": []
     },
     "2026-12-21": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Инженерная компьютерная графика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "25290901/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Инженерная компьютерная графика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Математика",
-          "teacher": "Ефимова-Сойни Е.А.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Ефимова-Сойни Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Корнеева Т.А.",
   "full_name": "Корнеева Татьяна Алексеевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-04",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-09",
   "from": "2026-11-07",
   "to": "2026-12-25",
   "days": {
@@ -454,31 +454,68 @@
       "lessons": []
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОТМЕНА",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Химия",
           "original_teacher": "Корнеева Т.А.",
-          "original_classroom": "каб. 116 (Приморский)"
+          "original_classroom": "116 (П)"
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "Психология общения",
+          "status": "replacement",
+          "teacher": "Матвеева С.П.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Химия",
+          "original_teacher": "Корнеева Т.А.",
+          "original_classroom": "116 (П)"
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "Психология общения",
+          "status": "replacement",
+          "teacher": "Матвеева С.П.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Химия",
+          "original_teacher": "Корнеева Т.А.",
+          "original_classroom": "116 (П)"
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
+          ],
+          "subject": "БЖД",
+          "status": "replacement",
+          "teacher": "Волков Д.И.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Химия",
+          "original_teacher": "Корнеева Т.А.",
+          "original_classroom": "116 (П)"
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
       "lessons": []
@@ -487,51 +524,38 @@
       "lessons": []
     },
     "2026-12-05": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОТМЕНА",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Химия",
           "original_teacher": "Корнеева Т.А.",
-          "original_classroom": "каб. 116 (Приморский)"
+          "original_classroom": "116 (П)"
         },
         {
           "lesson_number": 2,
-          "subject": "ОТМЕНА",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Химия",
           "original_teacher": "Корнеева Т.А.",
-          "original_classroom": "каб. 116 (Приморский)"
+          "original_classroom": "116 (П)"
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-06": {
       "lessons": []
@@ -543,71 +567,44 @@
       "lessons": []
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
       "lessons": []
@@ -616,91 +613,56 @@
       "lessons": []
     },
     "2026-12-12": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-13": {
       "lessons": []
@@ -712,91 +674,56 @@
       "lessons": []
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
       "lessons": []
@@ -805,51 +732,32 @@
       "lessons": []
     },
     "2026-12-19": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-20": {
       "lessons": []
@@ -861,205 +769,124 @@
       "lessons": []
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-24": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Химия",
-          "teacher": "Корнеева Т.А.",
-          "group": "25294315/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "116",
-          "campus": "П",
-          "classroom": "каб. 116 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Химия",
+          "status": "ok",
+          "teacher": "Корнеева Т.А.",
+          "classroom": "116 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }
