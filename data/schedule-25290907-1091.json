@@ -2377,7 +2377,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Саитова В.С.",
-          "classroom": "230_П (П)",
+          "classroom": "302 (Э)",
           "note": ""
         },
         {
@@ -2429,7 +2429,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -2441,7 +2441,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -2450,11 +2450,14 @@
           "group_list": [
             "25290907/1091"
           ],
-          "subject": "ОАП",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Молькова Л.Ю.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "ОАП",
+          "original_teacher": "Молькова Л.Ю.",
+          "original_classroom": ""
         },
         {
           "lesson_number": 4,
@@ -2462,11 +2465,14 @@
           "group_list": [
             "25290907/1091"
           ],
-          "subject": "ОАП",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Молькова Л.Ю.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "ОАП",
+          "original_teacher": "Молькова Л.Ю.",
+          "original_classroom": ""
         }
       ]
     },

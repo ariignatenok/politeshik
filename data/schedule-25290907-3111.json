@@ -855,7 +855,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -867,7 +867,7 @@
           "subject": "Правовое обеспечение ПД",
           "status": "ok",
           "teacher": "Смекалова Ю.В.",
-          "classroom": "",
+          "classroom": "249 (Э)",
           "note": ""
         },
         {
@@ -879,7 +879,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         }
       ]

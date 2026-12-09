@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Малькова Е.Т.",
   "full_name": "Малькова Елена Тимофеевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-05",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-09",
   "from": "2026-11-03",
-  "to": "2026-12-24",
+  "to": "2026-12-25",
   "days": {
     "2026-11-03": {
       "day_name": "Вторник",
@@ -768,181 +768,111 @@
       "lessons": []
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "308",
-          "campus": "Э",
-          "classroom": "каб. 308 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "308",
-          "campus": "Э",
-          "classroom": "каб. 308 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "308",
-          "campus": "Э",
-          "classroom": "каб. 308 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "308",
-          "campus": "Э",
-          "classroom": "каб. 308 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290901/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
       "lessons": []
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "308",
-          "campus": "Э",
-          "classroom": "каб. 308 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "308",
-          "campus": "Э",
-          "classroom": "каб. 308 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "308",
-          "campus": "Э",
-          "classroom": "каб. 308 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "308",
-          "campus": "Э",
-          "classroom": "каб. 308 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290901/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
       "lessons": []
@@ -957,138 +887,84 @@
       "lessons": []
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "308 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "307 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "307 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "307 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
       "lessons": []
@@ -1106,141 +982,87 @@
       "lessons": []
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
       "lessons": []
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 4,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
       "lessons": []
@@ -1255,205 +1077,127 @@
       "lessons": []
     },
     "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-24": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290911/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Информатика",
-          "teacher": "Малькова Е.Т.",
-          "group": "26290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Малькова Е.Т.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

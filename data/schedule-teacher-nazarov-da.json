@@ -649,6 +649,21 @@
           "note": ""
         },
         {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24290907/1093"
+          ],
+          "subject": "Психология общения",
+          "status": "replacement",
+          "teacher": "Назаров Д.А.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Компьютерные сети",
+          "original_teacher": "Казаков Д.Н.",
+          "original_classroom": "436 (Э)"
+        },
+        {
           "lesson_number": 3,
           "subgroup": 0,
           "group_list": [
@@ -666,11 +681,14 @@
           "group_list": [
             "24290907/1093"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Назаров Д.А.",
-          "classroom": "305 (Э)",
-          "note": ""
+          "classroom": "",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "305 (Э)"
         }
       ]
     },
@@ -685,7 +703,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         },
         {
@@ -697,7 +715,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         },
         {
@@ -709,7 +727,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         }
       ]

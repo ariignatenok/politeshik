@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Курылева А.А.",
   "full_name": "Курылева Анастасия Александровна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-05",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-09",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2364,1979 +2364,1208 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "335",
-          "campus": "Э",
-          "classroom": "каб. 335 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "335",
-          "campus": "Э",
-          "classroom": "каб. 335 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "335",
-          "campus": "Э",
-          "classroom": "каб. 335 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "335",
-          "campus": "Э",
-          "classroom": "каб. 335 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "322",
-          "campus": "Э",
-          "classroom": "каб. 322 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "322",
-          "campus": "Э",
-          "classroom": "каб. 322 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "322",
-          "campus": "Э",
-          "classroom": "каб. 322 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "322",
-          "campus": "Э",
-          "classroom": "каб. 322 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 322 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "415",
-          "campus": "Э",
-          "classroom": "каб. 415 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "415 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "401",
-          "campus": "Э",
-          "classroom": "каб. 401 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "401 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": "401",
-          "campus": "Э",
-          "classroom": "каб. 401 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "replacement",
+          "teacher": "Курылева А.А.",
+          "classroom": "401 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "325",
-          "campus": "Э",
-          "classroom": "каб. 325 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "325 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-06": {
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "replacement",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "23290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "replacement",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "417 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "417 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
-    },
-    "2026-12-11": {
-      "day_name": "Пятница",
-      "lessons": [
-        {
-          "lesson_number": 1,
           "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2091",
-          "subgroup": 0,
-          "is_stream": false,
           "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "23290907/2091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "teacher": "Курылева А.А.",
+          "classroom": "417 (Э)",
+          "note": ""
         },
         {
-          "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2091",
+          "lesson_number": 4,
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
-            "23290907/2091"
+            "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "replacement",
+          "teacher": "Курылева А.А.",
+          "classroom": "417 (Э)",
+          "note": ""
         },
         {
-          "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "23290907/1093"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
-    },
-    "2026-12-12": {
-      "day_name": "Суббота",
-      "lessons": [
-        {
-          "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "23290907/2092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "23290907/2092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2093",
+          "lesson_number": 5,
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "replacement",
+          "teacher": "Курылева А.А.",
+          "classroom": "417 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/1093"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/2093"
+          ],
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
     },
     "2026-12-13": {
       "lessons": []
     },
     "2026-12-14": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-20": {
       "lessons": []
     },
     "2026-12-21": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "24290907/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.02.01 ТРПО",
-          "teacher": "Курылева А.А.",
-          "group": "23290907/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 ТРПО",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-24": {
       "lessons": []
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Курылева А.А.",
-          "group": "25290907/2094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }

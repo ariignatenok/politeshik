@@ -2153,7 +2153,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "classroom": "",
+          "classroom": "551 (Э)",
           "note": ""
         },
         {
@@ -2165,7 +2165,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "classroom": "",
+          "classroom": "302 (Э)",
           "note": ""
         },
         {
@@ -2177,7 +2177,7 @@
           "subject": "МДК.07.01 Оператор беспилотных авиационных систем",
           "status": "ok",
           "teacher": "Рамазанов М.Ф.",
-          "classroom": "",
+          "classroom": "504 (Э)",
           "note": ""
         },
         {
@@ -2189,7 +2189,7 @@
           "subject": "ДМ с ЭМЛ",
           "status": "ok",
           "teacher": "Муравьева Ю.А.",
-          "classroom": "",
+          "classroom": "210 (Э)",
           "note": ""
         }
       ]

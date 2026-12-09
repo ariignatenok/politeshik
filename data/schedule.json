@@ -2138,7 +2138,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "classroom": "",
+          "classroom": "551 (Э)",
           "note": ""
         },
         {
@@ -2150,7 +2150,7 @@
           "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
           "status": "ok",
           "teacher": "Рябова В.В.",
-          "classroom": "",
+          "classroom": "301 (Э)",
           "note": ""
         },
         {
@@ -2162,7 +2162,7 @@
           "subject": "ЭВМ",
           "status": "ok",
           "teacher": "Кудрявцева Е.В.",
-          "classroom": "",
+          "classroom": "209 (Э)",
           "note": ""
         },
         {
@@ -2174,7 +2174,7 @@
           "subject": "ДМ с ЭМЛ",
           "status": "ok",
           "teacher": "Муравьева Ю.А.",
-          "classroom": "",
+          "classroom": "210 (Э)",
           "note": ""
         }
       ]
