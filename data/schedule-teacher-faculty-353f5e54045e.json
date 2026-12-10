@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Селифонтова А.С.",
   "full_name": "Селифонтова Анна Сергеевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-05",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-10",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2105,2074 +2105,1260 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113_П (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113_П (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОТМЕНА",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "",
+          "note": "",
           "original_subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
           "original_teacher": "Селифонтова А.С.",
-          "original_classroom": "каб. 113 (Приморский)"
+          "original_classroom": "113 (П)"
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОТМЕНА",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24294315/1091"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "",
+          "note": "",
           "original_subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
           "original_teacher": "Селифонтова А.С.",
-          "original_classroom": "каб. 113 (Приморский)"
+          "original_classroom": "113_П (П)"
         },
         {
           "lesson_number": 4,
-          "subject": "ОТМЕНА",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24294315/1091"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "",
+          "note": "",
           "original_subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
           "original_teacher": "Селифонтова А.С.",
-          "original_classroom": "каб. 113 (Приморский)"
+          "original_classroom": "113_П (П)"
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
+          "subject": "МДК.08.01 л.р",
+          "status": "replacement",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "",
+          "note": "",
           "original_subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
           "original_teacher": "Селифонтова А.С.",
-          "original_classroom": "каб. 113 (Приморский)"
+          "original_classroom": "113 (П)"
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
+          "subject": "МДК.08.01 л.р",
+          "status": "replacement",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "",
+          "note": "",
           "original_subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
           "original_teacher": "Селифонтова А.С.",
-          "original_classroom": "каб. 113 (Приморский)"
+          "original_classroom": "113 (П)"
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "replacement",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-06": {
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-11": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-12": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-13": {
       "lessons": []
     },
     "2026-12-14": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": "П",
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.07.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Организация и технология приготовления горячих блюд….",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-20": {
       "lessons": []
     },
     "2026-12-21": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ",
-          "campus": "П",
-          "classroom": "каб. ЛАБ (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 0,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 1,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.08.01 л.р",
-          "teacher": "Селифонтова А.С.",
-          "group": "23294315/1092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "ЛАБ,",
-          "campus": "П",
-          "classroom": "каб. ЛАБ, (Приморский)",
-          "note": null,
           "group_list": [
             "23294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 л.р",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "лаб, (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/3111",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.08.01 Техн. приг. блюд заруб. кухни в соотв. с междун. станд.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.07.01 Выполнение работ по профессии «Повар»",
-          "teacher": "Селифонтова А.С.",
-          "group": "25294315/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "25294315/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.07.01 Выполнение работ по профессии «Повар»",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-24": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
-          "teacher": "Селифонтова А.С.",
-          "group": "24294315/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "113",
-          "campus": "П",
-          "classroom": "каб. 113 (Приморский)",
-          "note": null,
           "group_list": [
             "24294315/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Орг. и техн. пригот. полуфабр. для блюд, кулин. изделий сложн. ассорт.",
+          "status": "ok",
+          "teacher": "Селифонтова А.С.",
+          "classroom": "113 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }

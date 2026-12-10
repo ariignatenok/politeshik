@@ -1971,7 +1971,7 @@
           "subject": "Менеджм. в проф. деят.",
           "status": "ok",
           "teacher": "Вимберг С.В.",
-          "classroom": "",
+          "classroom": "511 (Э)",
           "note": ""
         },
         {
@@ -1983,7 +1983,7 @@
           "subject": "Основы философии",
           "status": "ok",
           "teacher": "Матвеева О.И.",
-          "classroom": "",
+          "classroom": "218 (Э)",
           "note": ""
         },
         {
@@ -1995,7 +1995,19 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Моторина Е.Л.",
-          "classroom": "",
+          "classroom": "ск1 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "replacement",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         }
       ]

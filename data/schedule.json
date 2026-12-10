@@ -2190,7 +2190,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 345 (Э)",
           "note": ""
         },
         {
@@ -2202,7 +2202,7 @@
           "subject": "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов",
           "status": "ok",
           "teacher": "Рябова В.В.",
-          "classroom": "",
+          "classroom": "301 (Э)",
           "note": ""
         },
         {
@@ -2214,7 +2214,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Симоненко С.И.",
-          "classroom": "",
+          "classroom": "222 (Э)",
           "note": ""
         },
         {
@@ -2226,7 +2226,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Мадаев Р.А.",
-          "classroom": "",
+          "classroom": "ск7 (Э)",
           "note": ""
         }
       ]

@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Печковский А.В.",
   "full_name": "Печковский Александр Владимирович",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-05",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-10",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -938,379 +938,228 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "105",
-          "campus": "Э",
-          "classroom": "каб. 105 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Промышленная электроника",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Промышленная электроника",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "105",
-          "campus": "Э",
-          "classroom": "каб. 105 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "105",
-          "campus": "Э",
-          "classroom": "каб. 105 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/2091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "105",
-          "campus": "Э",
-          "classroom": "каб. 105 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/2091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "105",
-          "campus": "Э",
-          "classroom": "каб. 105 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
       "lessons": []
@@ -1319,339 +1168,204 @@
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "509",
-          "campus": "Э",
-          "classroom": "каб. 509 (Энгельса)",
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "105",
-          "campus": "Э",
-          "classroom": "каб. 105 (Энгельса)",
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "106 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Промышленная электроника",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Промышленная электроника",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-11": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "105 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "509 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-12": {
       "lessons": []
@@ -1663,252 +1377,152 @@
       "lessons": []
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Промышленная электроника",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Промышленная электроника",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
-          "teacher": "Печковский А.В.",
-          "group": "24291303/1091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24291303/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
       "lessons": []
@@ -1929,91 +1543,56 @@
       "lessons": []
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Охрана труда",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Охрана труда",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Энергообор. электр. станций, сетей и систем_лр",
-          "teacher": "Печковский А.В.",
-          "group": "25291312/1092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25291312/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Энергообор. электр. станций, сетей и систем_лр",
+          "status": "ok",
+          "teacher": "Печковский А.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }

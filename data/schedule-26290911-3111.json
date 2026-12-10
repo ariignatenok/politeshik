@@ -2197,6 +2197,18 @@
     "2026-12-11": {
       "lessons": [
         {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
+        },
+        {
           "lesson_number": 3,
           "subgroup": 0,
           "group_list": [
@@ -2205,7 +2217,7 @@
           "subject": "Основы информационной безопасности",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 345 (Э)",
           "note": ""
         },
         {
@@ -2217,7 +2229,7 @@
           "subject": "История России",
           "status": "ok",
           "teacher": "Киселева Д.А.",
-          "classroom": "",
+          "classroom": "201 (Э)",
           "note": ""
         },
         {
@@ -2229,7 +2241,7 @@
           "subject": "ДМ с ЭМЛ",
           "status": "ok",
           "teacher": "Муравьева Ю.А.",
-          "classroom": "",
+          "classroom": "210 (Э)",
           "note": ""
         }
       ]
