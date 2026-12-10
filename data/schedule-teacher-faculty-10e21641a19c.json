@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Никольский В.В.",
   "full_name": "Никольский Валентин Валентинович",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-05",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-10",
   "from": "2026-11-03",
-  "to": "2026-12-23",
+  "to": "2026-12-25",
   "days": {
     "2026-11-03": {
       "day_name": "Вторник",
@@ -592,98 +592,93 @@
       "lessons": []
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОТМЕНА",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3092"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Биология",
           "original_teacher": "Никольский В.В.",
-          "original_classroom": null
-        }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
-    },
-    "2026-12-02": {
-      "day_name": "Среда",
-      "lessons": [
-        {
-          "lesson_number": 1,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26291312/1092",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "547",
-          "campus": "Э",
-          "classroom": "каб. 547 (Энгельса)",
-          "note": null,
-          "group_list": [
-            "26291312/1092"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_classroom": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26292706/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "547",
-          "campus": "Э",
-          "classroom": "каб. 547 (Энгельса)",
-          "note": null,
           "group_list": [
-            "26292706/1092"
+            "26290911/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОПД",
+          "status": "replacement",
+          "teacher": "Андреев В.А.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Биология",
+          "original_teacher": "Никольский В.В.",
+          "original_classroom": "401 (Э)"
         },
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26291312/1091",
           "subgroup": 0,
-          "is_stream": false,
+          "group_list": [
+            "26290911/1094"
+          ],
+          "subject": "Физика",
+          "status": "replacement",
+          "teacher": "Варфоломеева Н.М.",
+          "classroom": "541 (Э)",
+          "note": "",
+          "original_subject": "Биология",
+          "original_teacher": "Никольский В.В.",
+          "original_classroom": "541 (Э)"
+        }
+      ]
+    },
+    "2026-12-02": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26291312/1092"
+          ],
+          "subject": "Биология",
           "status": "ok",
-          "zam": "0",
-          "auditorium": "547",
-          "campus": "Э",
-          "classroom": "каб. 547 (Энгельса)",
-          "note": null,
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26292706/1092"
+          ],
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
       "lessons": []
@@ -701,158 +696,96 @@
       "lessons": []
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290912/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290912/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26292706/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26292706/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "547 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
       "lessons": []
@@ -870,158 +803,96 @@
       "lessons": []
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26292706/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26292706/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/2092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
       "lessons": []
@@ -1039,178 +910,114 @@
       "lessons": []
     },
     "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26292706/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26292706/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26291312/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26291312/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26290909/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Биология",
-          "teacher": "Никольский В.В.",
-          "group": "26292706/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26292706/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Биология",
+          "status": "ok",
+          "teacher": "Никольский В.В.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

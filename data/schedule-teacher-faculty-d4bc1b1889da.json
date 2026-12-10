@@ -3,8 +3,8 @@
   "kind": "teacher",
   "teacher": "Ольнев А.А.",
   "full_name": "Ольнев Александр Александрович",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-05",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-10",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2069,1938 +2069,1155 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "341",
-          "campus": "Э",
-          "classroom": "каб. 341 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "341",
-          "campus": "Э",
-          "classroom": "каб. 341 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "341",
-          "campus": "Э",
-          "classroom": "каб. 341 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "341",
-          "campus": "Э",
-          "classroom": "каб. 341 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Компьютерные сети",
-          "teacher": "Ольнев А.А.",
-          "group": "25290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "ОТМЕНА",
-          "teacher": "Ольнев А.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Курсы.Код_будущего",
           "original_teacher": "Ольнев А.А.",
-          "original_classroom": null
+          "original_classroom": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "339",
-          "campus": "Э",
-          "classroom": "каб. 339 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "ОТМЕНА",
-          "teacher": "Ольнев А.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": "",
           "original_subject": "Курсы.Код_будущего",
           "original_teacher": "Ольнев А.А.",
-          "original_classroom": null
+          "original_classroom": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "326",
-          "campus": "Э",
-          "classroom": "каб. 326 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-06": {
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "349",
-          "campus": "Э",
-          "classroom": "каб. 349 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "349",
-          "campus": "Э",
-          "classroom": "каб. 349 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "349",
-          "campus": "Э",
-          "classroom": "каб. 349 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "349",
-          "campus": "Э",
-          "classroom": "каб. 349 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "301 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "301 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "401 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "401 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "401 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-09": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "301 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "301 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "301 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "301 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "203 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-11": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-12": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-13": {
       "lessons": []
     },
     "2026-12-14": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Компьютерные сети",
-          "teacher": "Ольнев А.А.",
-          "group": "24290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Курсы.Код_будущего",
-          "teacher": "Ольнев А.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Курсы.Код_будущего",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Компьютерные сети",
-          "teacher": "Ольнев А.А.",
-          "group": "24290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Курсы.Код_будущего",
-          "teacher": "Ольнев А.А.",
-          "group": "26290911/1094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Курсы.Код_будущего",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-20": {
       "lessons": []
     },
     "2026-12-21": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/2094",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/3092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-24": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1093",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Компьютерные сети",
-          "teacher": "Ольнев А.А.",
-          "group": "25290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-25": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Компьютерные сети",
-          "teacher": "Ольнев А.А.",
-          "group": "25290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Компьютерные сети",
-          "teacher": "Ольнев А.А.",
-          "group": "25290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Компьютерные сети",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.01 Внедрение и поддержка КС",
-          "teacher": "Ольнев А.А.",
-          "group": "25290907/1095",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/1095"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "ok",
+          "teacher": "Ольнев А.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     }
   }
 }

@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Нургалиева Е.А.",
   "full_name": "Нургалиева Елена Александровна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-05",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-10",
   "from": "2026-11-02",
-  "to": "2026-12-23",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1217,738 +1217,473 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "325",
-          "campus": "Э",
-          "classroom": "каб. 325 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "325 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 4,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "417",
-          "campus": "Э",
-          "classroom": "каб. 417 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "417 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "417",
-          "campus": "Э",
-          "classroom": "каб. 417 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "417 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "ИТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "25290901/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "УП.04.01 (ПЭВМ)",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 (ПЭВМ)",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-06": {
       "lessons": []
     },
     "2026-12-07": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "345",
-          "campus": "Э",
-          "classroom": "каб. 345 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-08": {
-      "day_name": "Вторник",
-      "lessons": [
-        {
-          "lesson_number": 3,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "24290901/3091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 4,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "24290901/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 5,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
-          "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "24290901/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
-    },
-    "2026-12-09": {
-      "lessons": []
-    },
-    "2026-12-10": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "25290901/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
-          "group_list": [
-            "25290901/3091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
-        },
-        {
-          "lesson_number": 2,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "replacement",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "24290901/1091"
+          ],
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "replacement",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "subgroup": 2,
+          "group_list": [
+            "24290901/1091"
+          ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "classroom": "",
+          "note": "",
+          "original_subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "original_teacher": "Нургалиева Е.А.",
+          "original_classroom": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 2,
+          "group_list": [
+            "24290901/1091"
+          ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "original_teacher": "Нургалиева Е.А.",
+          "original_classroom": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "replacement",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 15,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-10": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290901/3091"
+          ],
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "24290901/1091"
+          ],
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24290901/3091"
+          ],
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "24290901/3091"
+          ],
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-11": {
       "lessons": []
@@ -1960,319 +1695,192 @@
       "lessons": []
     },
     "2026-12-14": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "25290901/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-15": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "ИТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "25290901/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-16": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-17": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ИТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "25290901/2091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-18": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 16,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-19": {
       "lessons": []
@@ -2281,165 +1889,106 @@
       "lessons": []
     },
     "2026-12-21": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-22": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "25290901/2092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
     },
     "2026-12-23": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
-          "teacher": "Нургалиева Е.А.",
-          "group": "24290901/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24290901/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ лр",
-          "teacher": "Нургалиева Е.А.",
-          "group": "25290901/1091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290901/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ лр",
+          "status": "ok",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 17,
-      "week_type": "Числитель"
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }
