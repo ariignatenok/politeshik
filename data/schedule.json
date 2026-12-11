@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290909/3091",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2187,11 +2187,14 @@
           "group_list": [
             "25290909/3091"
           ],
-          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Васильев С.Ю.",
-          "classroom": "ВЦ 345 (Э)",
-          "note": ""
+          "classroom": "",
+          "note": "",
+          "original_subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "original_teacher": "Васильев С.Ю.",
+          "original_classroom": "ВЦ 345 (Э)"
         },
         {
           "lesson_number": 2,
@@ -2234,6 +2237,18 @@
     "2026-12-12": {
       "lessons": [
         {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "status": "replacement",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
+        },
+        {
           "lesson_number": 2,
           "subgroup": 0,
           "group_list": [
@@ -2242,7 +2257,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -2254,7 +2269,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         }
       ]

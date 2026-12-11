@@ -4,7 +4,7 @@
   "teacher": "Чужакова П.О.",
   "full_name": "Чужакова Полина Олеговна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-11",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -765,7 +765,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Чужакова П.О.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         },
         {
@@ -777,7 +777,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Чужакова П.О.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         }
       ]
@@ -796,7 +796,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Чужакова П.О.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         },
         {
@@ -808,7 +808,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Чужакова П.О.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         },
         {
@@ -820,7 +820,7 @@
           "subject": "ЭВМ",
           "status": "ok",
           "teacher": "Чужакова П.О.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         }
       ]
@@ -839,7 +839,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Чужакова П.О.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         },
         {
@@ -851,7 +851,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Чужакова П.О.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         }
       ]

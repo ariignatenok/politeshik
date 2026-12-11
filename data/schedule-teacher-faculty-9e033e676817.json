@@ -4,7 +4,7 @@
   "teacher": "Черемонцева И.В.",
   "full_name": "Черемонцева Ирина Васильевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-11",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -951,7 +951,7 @@
           "subject": "Базы данных",
           "status": "ok",
           "teacher": "Черемонцева И.В.",
-          "classroom": "",
+          "classroom": "417 (Э)",
           "note": ""
         },
         {
@@ -963,7 +963,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Черемонцева И.В.",
-          "classroom": "",
+          "classroom": "417 (Э)",
           "note": ""
         },
         {
@@ -975,7 +975,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Черемонцева И.В.",
-          "classroom": "",
+          "classroom": "417 (Э)",
           "note": ""
         }
       ]
@@ -991,7 +991,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Черемонцева И.В.",
-          "classroom": "",
+          "classroom": "417 (Э)",
           "note": ""
         },
         {
@@ -1003,7 +1003,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Черемонцева И.В.",
-          "classroom": "",
+          "classroom": "417 (Э)",
           "note": ""
         },
         {
@@ -1015,7 +1015,7 @@
           "subject": "Базы данных",
           "status": "ok",
           "teacher": "Черемонцева И.В.",
-          "classroom": "",
+          "classroom": "417 (Э)",
           "note": ""
         }
       ]

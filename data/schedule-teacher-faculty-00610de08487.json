@@ -4,7 +4,7 @@
   "teacher": "Чекан С.И.",
   "full_name": "Чекан Сергей Иванович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-11",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1283,7 +1283,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -1295,7 +1295,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -1307,7 +1307,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "402 (Э)",
           "note": ""
         },
         {
@@ -1319,7 +1319,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "436 (Э)",
           "note": ""
         },
         {
@@ -1331,7 +1331,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "436 (Э)",
           "note": ""
         }
       ]
@@ -1350,7 +1350,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "301 (Э)",
           "note": ""
         },
         {
@@ -1362,7 +1362,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "301 (Э)",
           "note": ""
         },
         {
@@ -1374,7 +1374,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "301 (Э)",
           "note": ""
         },
         {
@@ -1386,7 +1386,7 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "301 (Э)",
           "note": ""
         }
       ]
@@ -1428,6 +1428,18 @@
           ],
           "subject": "Компьютерные сети",
           "status": "ok",
+          "teacher": "Чекан С.И.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/3111"
+          ],
+          "subject": "Компьютерные сети",
+          "status": "replacement",
           "teacher": "Чекан С.И.",
           "classroom": "",
           "note": ""

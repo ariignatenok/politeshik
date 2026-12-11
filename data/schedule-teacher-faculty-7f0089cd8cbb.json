@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Федотова Г.Н.",
   "full_name": "Федотова Галина Николаевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-01",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-11",
   "from": "2026-11-03",
-  "to": "2026-12-03",
+  "to": "2026-12-25",
   "days": {
     "2026-11-03": {
       "day_name": "Вторник",
@@ -516,121 +516,366 @@
       "lessons": []
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Федотова Г.Н.",
-          "group": "24290907/1093",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "404",
-          "campus": "Э",
-          "classroom": "каб. 404 (Энгельса)",
-          "note": null,
           "group_list": [
             "24290907/1093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Федотова Г.Н.",
-          "group": "25290907/2094",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "404",
-          "campus": "Э",
-          "classroom": "каб. 404 (Энгельса)",
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
       "lessons": []
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Федотова Г.Н.",
-          "group": "23290907/1094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/1094"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Ин. яз. в ПД",
-          "teacher": "Федотова Г.Н.",
-          "group": "23290907/2091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "23290907/2091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Ин. яз. в проф. деят.",
-          "teacher": "Федотова Г.Н.",
-          "group": "25290907/3093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-04": {
+      "lessons": []
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": []
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "24290907/1093"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "23290907/1094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/2094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/2094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "replacement",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Ин. яз. в ПД",
+          "original_teacher": "Давыдов С.Н.",
+          "original_classroom": "551 (Э)"
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3093"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "404 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": []
+    },
+    "2026-12-11": {
+      "lessons": []
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "24290907/3092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "24290907/1093"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/2094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "24290907/3092"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": []
+    },
+    "2026-12-16": {
+      "lessons": []
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3093"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "23290907/1094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "24290907/1093"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": []
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/2094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/2094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": []
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/2094"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "ok",
+          "teacher": "Федотова Г.Н.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": []
     }
   }
 }

@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290907/3111",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -990,6 +990,18 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Девятко Н.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/3111"
+          ],
+          "subject": "Компьютерные сети",
+          "status": "replacement",
+          "teacher": "Чекан С.И.",
           "classroom": "",
           "note": ""
         }

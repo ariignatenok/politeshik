@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "26290911/3111",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2275,6 +2275,18 @@
           "subject": "ОАП",
           "status": "ok",
           "teacher": "Девятко Н.С.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОПБД",
+          "status": "replacement",
+          "teacher": "Андреев В.А.",
           "classroom": "",
           "note": ""
         }

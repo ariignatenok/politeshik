@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1770,71 +1770,71 @@
       "id": "faculty-cebe0fe805df",
       "name": "Смирнов Сергей Геннадьевич",
       "teacher": "Смирнов С.Г.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-cebe0fe805df.json",
       "groups": {},
-      "attempted_at": "2026-12-06T00:15:56.772369+00:00",
-      "fetched_at": "2026-12-01T20:53:46.806953+00:00"
+      "attempted_at": "2026-12-11T10:27:04.053985+00:00",
+      "fetched_at": "2026-12-11T10:27:10.198063+00:00"
     },
     {
       "id": "faculty-61b6d224a0a2",
       "name": "Смирнова Виктория Владимировна",
       "teacher": "Смирнова В.В.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-61b6d224a0a2.json",
       "groups": {},
-      "attempted_at": "2026-12-06T07:48:57.728827+00:00",
-      "fetched_at": "2026-12-01T20:53:48.956132+00:00"
+      "attempted_at": "2026-12-11T10:27:10.198093+00:00",
+      "fetched_at": "2026-12-11T10:27:10.243204+00:00"
     },
     {
       "id": "faculty-2e145418011e",
       "name": "Смирнова Наталья Ивановна",
       "teacher": "Смирнова Н.И.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-2e145418011e.json",
       "groups": {},
-      "attempted_at": "2026-12-06T07:48:59.575682+00:00",
-      "fetched_at": "2026-12-01T20:53:50.530687+00:00"
+      "attempted_at": "2026-12-11T10:27:10.243247+00:00",
+      "fetched_at": "2026-12-11T10:27:10.286367+00:00"
     },
     {
       "id": "faculty-10469696c214",
       "name": "Смолина Ирина Михайловна",
       "teacher": "Смолина И.М.",
-      "status": "stale",
+      "status": "awaiting_source",
       "schedule_file": "schedule-teacher-faculty-10469696c214.json",
       "groups": {},
-      "attempted_at": "2026-12-06T07:49:01.420870+00:00",
-      "fetched_at": "2026-12-01T20:53:52.115362+00:00"
+      "attempted_at": "2026-12-11T10:27:10.286405+00:00",
+      "fetched_at": "2026-12-11T10:27:10.322647+00:00"
     },
     {
       "id": "faculty-3e3e72a1b0a2",
       "name": "Субботин Андрей Александрович",
       "teacher": "Субботин А.А.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-3e3e72a1b0a2.json",
       "groups": {
         "26290911/3111": [
           "Матем. аппарат в отр. ИТ"
         ]
       },
-      "attempted_at": "2026-12-06T16:37:57.694343+00:00",
-      "fetched_at": "2026-12-01T20:53:53.677149+00:00"
+      "attempted_at": "2026-12-11T10:27:10.322710+00:00",
+      "fetched_at": "2026-12-11T10:27:10.361870+00:00"
     },
     {
       "id": "faculty-c03ea348a29e",
       "name": "Сысоева Анастасия Дмитриевна",
       "teacher": "Сысоева А.Д.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-c03ea348a29e.json",
       "groups": {},
-      "attempted_at": "2026-12-06T16:37:59.353519+00:00",
-      "fetched_at": "2026-12-01T20:53:55.245375+00:00"
+      "attempted_at": "2026-12-11T10:27:10.361906+00:00",
+      "fetched_at": "2026-12-11T10:27:10.399614+00:00"
     },
     {
       "id": "faculty-ec314451fd1e",
       "name": "Талалаева Дарья Александровна",
       "teacher": "Талалаева Д.А.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-ec314451fd1e.json",
       "groups": {
         "24290907/2092": [
@@ -1844,34 +1844,34 @@
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-12-06T16:38:01.060639+00:00",
-      "fetched_at": "2026-12-01T20:53:57.159278+00:00"
+      "attempted_at": "2026-12-11T10:27:10.399649+00:00",
+      "fetched_at": "2026-12-11T10:27:10.441339+00:00"
     },
     {
       "id": "faculty-b64fa733add1",
       "name": "Темченко Константин Александрович",
       "teacher": "Темченко К.А.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-b64fa733add1.json",
       "groups": {},
-      "attempted_at": "2026-12-06T22:58:26.547891+00:00",
-      "fetched_at": "2026-12-01T20:53:58.739501+00:00"
+      "attempted_at": "2026-12-11T10:27:10.441396+00:00",
+      "fetched_at": "2026-12-11T10:27:10.480568+00:00"
     },
     {
       "id": "faculty-3235afbd6230",
       "name": "Тимофеева Марина Александровна",
       "teacher": "Тимофеева М.А.",
-      "status": "source_error",
+      "status": "awaiting_source",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-06T22:58:28.088361+00:00",
-      "fetched_at": "2026-12-01T20:54:00.300363+00:00"
+      "attempted_at": "2026-12-11T10:27:10.480600+00:00",
+      "fetched_at": "2026-12-11T10:27:10.517402+00:00"
     },
     {
       "id": "faculty-982829b192b3",
       "name": "Тлеумбетов Тимур Денисович",
       "teacher": "Тлеумбетов Т.Д.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-982829b192b3.json",
       "groups": {
         "25290909/3091": [
@@ -1881,72 +1881,72 @@
           "ИТ в ПД лр"
         ]
       },
-      "attempted_at": "2026-12-06T22:58:29.633484+00:00",
-      "fetched_at": "2026-12-01T20:54:02.079238+00:00"
+      "attempted_at": "2026-12-11T10:27:10.517429+00:00",
+      "fetched_at": "2026-12-11T10:27:10.561633+00:00"
     },
     {
       "id": "faculty-01999c98f27b",
       "name": "Трацевская Мария Владимировна",
       "teacher": "Трацевская М.В.",
-      "status": "source_error",
+      "status": "awaiting_source",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-07T04:10:53.260421+00:00",
-      "fetched_at": "2026-12-01T20:54:03.921457+00:00"
+      "attempted_at": "2026-12-11T10:27:10.561691+00:00",
+      "fetched_at": "2026-12-11T10:27:10.599129+00:00"
     },
     {
       "id": "faculty-fa360b11545a",
       "name": "Трегубова Людмила Анатольевна",
       "teacher": "Трегубова Л.А.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-fa360b11545a.json",
       "groups": {},
-      "attempted_at": "2026-12-07T04:10:55.112761+00:00",
-      "fetched_at": "2026-12-01T20:54:05.696299+00:00"
+      "attempted_at": "2026-12-11T10:27:10.599155+00:00",
+      "fetched_at": "2026-12-11T10:27:10.644230+00:00"
     },
     {
       "id": "faculty-189b53945859",
       "name": "Троцюк Светлана Николаевна",
       "teacher": "Троцюк С.Н.",
-      "status": "stale",
+      "status": "awaiting_source",
       "schedule_file": "schedule-teacher-faculty-189b53945859.json",
       "groups": {},
-      "attempted_at": "2026-12-07T04:10:56.680800+00:00",
-      "fetched_at": "2026-12-01T20:54:07.261218+00:00"
+      "attempted_at": "2026-12-11T10:27:10.644289+00:00",
+      "fetched_at": "2026-12-11T10:27:10.680263+00:00"
     },
     {
       "id": "faculty-433728c880fc",
       "name": "Тузова Диана Анатольевна",
       "teacher": "Тузова Д.А.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-433728c880fc.json",
       "groups": {
         "23290907/2092": [
           "МДК.02.02 ИСРПО"
         ]
       },
-      "attempted_at": "2026-12-07T07:13:47.975745+00:00",
-      "fetched_at": "2026-12-01T20:54:09.040383+00:00"
+      "attempted_at": "2026-12-11T10:27:10.680291+00:00",
+      "fetched_at": "2026-12-11T10:27:10.726228+00:00"
     },
     {
       "id": "faculty-7f0089cd8cbb",
       "name": "Федотова Галина Николаевна",
       "teacher": "Федотова Г.Н.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-7f0089cd8cbb.json",
       "groups": {},
-      "attempted_at": "2026-12-07T07:13:49.745909+00:00",
-      "fetched_at": "2026-12-01T20:54:10.610132+00:00"
+      "attempted_at": "2026-12-11T10:27:10.726289+00:00",
+      "fetched_at": "2026-12-11T10:27:10.766695+00:00"
     },
     {
       "id": "faculty-c63a2b32787e",
       "name": "Фурсова Анастасия Викторовна",
       "teacher": "Фурсова А.В.",
-      "status": "stale",
+      "status": "ready",
       "schedule_file": "schedule-teacher-faculty-c63a2b32787e.json",
       "groups": {},
-      "attempted_at": "2026-12-07T07:13:51.597553+00:00",
-      "fetched_at": "2026-12-01T20:54:12.190352+00:00"
+      "attempted_at": "2026-12-11T10:27:10.766734+00:00",
+      "fetched_at": "2026-12-11T10:27:10.805585+00:00"
     },
     {
       "id": "faculty-7a1e08221a25",
@@ -1955,8 +1955,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-7a1e08221a25.json",
       "groups": {},
-      "attempted_at": "2026-12-07T07:16:00.912933+00:00",
-      "fetched_at": "2026-12-07T07:16:09.322391+00:00"
+      "attempted_at": "2026-12-11T10:27:10.805614+00:00",
+      "fetched_at": "2026-12-11T10:27:10.849650+00:00"
     },
     {
       "id": "faculty-c5bb74ed5fbc",
@@ -1969,8 +1969,8 @@
           "История ОГСЭ"
         ]
       },
-      "attempted_at": "2026-12-07T07:16:09.322428+00:00",
-      "fetched_at": "2026-12-07T07:16:09.366438+00:00"
+      "attempted_at": "2026-12-11T10:27:10.849699+00:00",
+      "fetched_at": "2026-12-11T10:27:10.895163+00:00"
     },
     {
       "id": "faculty-00610de08487",
@@ -1983,8 +1983,8 @@
           "Компьютерные сети"
         ]
       },
-      "attempted_at": "2026-12-07T07:16:09.366471+00:00",
-      "fetched_at": "2026-12-07T07:16:09.407722+00:00"
+      "attempted_at": "2026-12-11T10:27:10.895229+00:00",
+      "fetched_at": "2026-12-11T10:27:10.958230+00:00"
     },
     {
       "id": "faculty-8b0d83aa0c37",
@@ -1997,8 +1997,8 @@
           "МДК.11.01 ТРиЗБД"
         ]
       },
-      "attempted_at": "2026-12-07T07:16:09.407749+00:00",
-      "fetched_at": "2026-12-07T07:16:09.452096+00:00"
+      "attempted_at": "2026-12-11T10:27:10.958289+00:00",
+      "fetched_at": "2026-12-11T10:27:11.005016+00:00"
     },
     {
       "id": "faculty-9e033e676817",
@@ -2007,8 +2007,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-9e033e676817.json",
       "groups": {},
-      "attempted_at": "2026-12-07T07:16:09.452135+00:00",
-      "fetched_at": "2026-12-07T07:16:09.492678+00:00"
+      "attempted_at": "2026-12-11T10:27:11.005063+00:00",
+      "fetched_at": "2026-12-11T10:27:11.047675+00:00"
     },
     {
       "id": "faculty-56f8c3a61d19",
@@ -2017,8 +2017,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-56f8c3a61d19.json",
       "groups": {},
-      "attempted_at": "2026-12-07T07:16:09.492710+00:00",
-      "fetched_at": "2026-12-07T07:16:09.530010+00:00"
+      "attempted_at": "2026-12-11T10:27:11.047708+00:00",
+      "fetched_at": "2026-12-11T10:27:11.086494+00:00"
     },
     {
       "id": "faculty-ac23e036bc3e",
@@ -2027,8 +2027,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-ac23e036bc3e.json",
       "groups": {},
-      "attempted_at": "2026-12-07T07:16:09.530037+00:00",
-      "fetched_at": "2026-12-07T07:16:09.569211+00:00"
+      "attempted_at": "2026-12-11T10:27:11.086524+00:00",
+      "fetched_at": "2026-12-11T10:27:11.129554+00:00"
     },
     {
       "id": "faculty-f2d756ef6280",
@@ -2037,8 +2037,8 @@
       "status": "ready",
       "schedule_file": "schedule-teacher-faculty-f2d756ef6280.json",
       "groups": {},
-      "attempted_at": "2026-12-07T07:16:09.569240+00:00",
-      "fetched_at": "2026-12-07T07:16:09.609677+00:00"
+      "attempted_at": "2026-12-11T10:27:11.129592+00:00",
+      "fetched_at": "2026-12-11T10:27:11.173051+00:00"
     },
     {
       "id": "faculty-0c1388d2ff9a",

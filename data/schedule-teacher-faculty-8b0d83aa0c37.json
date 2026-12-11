@@ -4,7 +4,7 @@
   "teacher": "Челищева Л.Н.",
   "full_name": "Челищева Лилия Наталиевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-11",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1533,7 +1533,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "110 (Э)",
           "note": ""
         },
         {
@@ -1545,7 +1545,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "415 (Э)",
           "note": ""
         },
         {
@@ -1557,7 +1557,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "110 (Э)",
           "note": ""
         }
       ]
@@ -1573,7 +1573,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "ВЦ 349 (Э)",
           "note": ""
         },
         {
@@ -1585,13 +1585,25 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "ВЦ 349 (Э)",
           "note": ""
         }
       ]
     },
     "2026-12-10": {
       "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24290907/2091"
+          ],
+          "subject": "МДК.11.01 ТРиЗБД",
+          "status": "replacement",
+          "teacher": "Челищева Л.Н.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": ""
+        },
         {
           "lesson_number": 2,
           "subgroup": 0,
@@ -1601,7 +1613,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "110 (Э)",
           "note": ""
         },
         {
@@ -1613,7 +1625,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         },
         {
@@ -1625,7 +1637,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         }
       ]
@@ -1641,7 +1653,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         },
         {
@@ -1653,7 +1665,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         },
         {
@@ -1665,7 +1677,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         },
         {
@@ -1677,7 +1689,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         }
       ]
@@ -1693,7 +1705,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "ВЦ 341 (Э)",
           "note": ""
         },
         {
@@ -1705,7 +1717,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "110 (Э)",
           "note": ""
         }
       ]

@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Тлеумбетов Т.Д.",
   "full_name": "Тлеумбетов Тимур Денисович",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-01",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-11",
   "from": "2026-11-02",
-  "to": "2026-12-05",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1528,348 +1528,655 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "26290911/3092",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "443",
-          "campus": "Э",
-          "classroom": "каб. 443 (Энгельса)",
-          "note": null,
           "group_list": [
             "26290911/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "443 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП_лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/3093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "417",
-          "campus": "Э",
-          "classroom": "каб. 417 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/3093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "417 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 5,
-          "subject": "Информатика",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "26290911/3091",
           "subgroup": 1,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "417",
-          "campus": "Э",
-          "classroom": "каб. 417 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "26290911/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "417 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП_лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/2093",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "417",
-          "campus": "Э",
-          "classroom": "каб. 417 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290907/2093"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "417 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "ОАП_лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290909/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "325",
-          "campus": "Э",
-          "classroom": "каб. 325 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "25290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "325 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Информатика",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "203",
-          "campus": "Э",
-          "classroom": "каб. 203 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "203 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "26290911/3112",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "341",
-          "campus": "Э",
-          "classroom": "каб. 341 (Энгельса)",
-          "computers": true,
-          "note": null,
           "group_list": [
             "26290911/3112"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 341 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОТМЕНА",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/2094",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "cancellation",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2094"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": "",
           "original_subject": "ОАП_лр",
           "original_teacher": "Тлеумбетов Т.Д.",
-          "original_classroom": "каб. 325 (Энгельса)"
+          "original_classroom": "325 (Э)"
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "subject": "ОАП_лр",
+          "status": "replacement",
+          "teacher": "Рябова В.В.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "ОАП_лр",
+          "original_teacher": "Тлеумбетов Т.Д.",
+          "original_classroom": "325 (Э)"
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
       "lessons": []
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "ОАП_лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/3091",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Информатика",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "26290909/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290909/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "301 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ИТ в ПД лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "26290911/3111",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "26290911/3111"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "301 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "ОАП_лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/2092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/2092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-05": {
-      "day_name": "Суббота",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "УП.04.01 Учебная практика",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "УП.04.01 Учебная практика",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "ОАП_лр",
-          "teacher": "Тлеумбетов Т.Д.",
-          "group": "25290907/3092",
           "subgroup": 2,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "25290907/3092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290909/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3093"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-08": {
+      "lessons": []
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26290909/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": []
+    },
+    "2026-12-11": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 320 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 320 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 320 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3093"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "ВЦ 320 (Э)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290909/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/1095"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3092"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": []
+    },
+    "2026-12-16": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3092"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290909/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-17": {
+      "lessons": []
+    },
+    "2026-12-18": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290909/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 2,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-19": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "УП.04.01 Учебная практика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290909/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": []
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3092"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3092"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 2,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "ОАП_лр",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26290909/3091"
+          ],
+          "subject": "Информатика",
+          "status": "ok",
+          "teacher": "Тлеумбетов Т.Д.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
     }
   }
 }

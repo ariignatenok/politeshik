@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "23290907/2092",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2023,7 +2023,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2035,7 +2035,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2047,7 +2047,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         }
       ]
@@ -2090,6 +2090,18 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "replacement",
+          "teacher": "Яценко А.И.",
           "classroom": "",
           "note": ""
         }
