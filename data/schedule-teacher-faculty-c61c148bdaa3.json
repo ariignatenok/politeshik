@@ -4,7 +4,7 @@
   "teacher": "Волчков И.В.",
   "full_name": "Волчков Иван Витальевич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-24",
   "to": "2026-12-25",
   "days": {
@@ -189,7 +189,7 @@
           "subject": "Основы бережливого производства",
           "status": "ok",
           "teacher": "Волчков И.В.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         }
       ]
@@ -205,7 +205,7 @@
           "subject": "Основы бережливого производства",
           "status": "ok",
           "teacher": "Волчков И.В.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         }
       ]

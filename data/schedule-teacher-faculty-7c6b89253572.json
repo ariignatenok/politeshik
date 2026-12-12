@@ -4,7 +4,7 @@
   "teacher": "Голубев Д.М.",
   "full_name": "Голубев Дэнис Михайлович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1535,7 +1535,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "105 (Э)",
           "note": ""
         },
         {
@@ -1547,7 +1547,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "105 (Э)",
           "note": ""
         },
         {
@@ -1559,7 +1559,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "105 (Э)",
           "note": ""
         },
         {
@@ -1571,7 +1571,7 @@
           "subject": "МДК.01.02 Наладка ЭО электр. станций, сетей и систем",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "402 (Э)",
           "note": ""
         }
       ]
@@ -1587,7 +1587,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         },
         {
@@ -1599,7 +1599,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         },
         {
@@ -1611,7 +1611,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         }
       ]
@@ -1627,7 +1627,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         },
         {
@@ -1639,7 +1639,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         },
         {
@@ -1651,7 +1651,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         }
       ]
@@ -1670,7 +1670,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         },
         {
@@ -1682,7 +1682,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         },
         {
@@ -1694,7 +1694,7 @@
           "subject": "УП.06.01 Учебная практика",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "106 (Э)",
           "note": ""
         },
         {
@@ -1706,7 +1706,7 @@
           "subject": "МДК.01.02 Наладка ЭО электр. станций, сетей и систем",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "402 (Э)",
           "note": ""
         },
         {
@@ -1718,7 +1718,7 @@
           "subject": "Электротехника",
           "status": "ok",
           "teacher": "Голубев Д.М.",
-          "classroom": "",
+          "classroom": "402 (Э)",
           "note": ""
         }
       ]
@@ -1779,11 +1779,14 @@
           "group_list": [
             "24291303/1091"
           ],
-          "subject": "МДК.02.01 ТЭЭЭССиС",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Голубев Д.М.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "МДК.02.01 ТЭЭЭССиС",
+          "original_teacher": "Голубев Д.М.",
+          "original_classroom": ""
         }
       ]
     },

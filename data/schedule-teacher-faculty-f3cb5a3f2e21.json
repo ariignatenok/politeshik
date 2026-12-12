@@ -4,7 +4,7 @@
   "teacher": "Глушко Е.И.",
   "full_name": "Глушко Елена Ивановна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-05",
   "to": "2026-12-25",
   "days": {
@@ -276,7 +276,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Глушко Е.И.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         }
       ]

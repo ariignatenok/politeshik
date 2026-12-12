@@ -4,7 +4,7 @@
   "teacher": "Вакулин А.И.",
   "full_name": "Вакулин Андрей Игоревич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1375,7 +1375,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         },
         {
@@ -1387,7 +1387,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         },
         {
@@ -1399,7 +1399,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         }
       ]
@@ -1415,7 +1415,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         },
         {
@@ -1427,7 +1427,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         },
         {
@@ -1439,7 +1439,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         }
       ]
@@ -1455,7 +1455,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         },
         {
@@ -1467,7 +1467,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         },
         {
@@ -1479,7 +1479,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Вакулин А.И.",
-          "classroom": "",
+          "classroom": "599б (Э)",
           "note": ""
         }
       ]

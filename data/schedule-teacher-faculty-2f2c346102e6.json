@@ -4,7 +4,7 @@
   "teacher": "Васильев С.Ю.",
   "full_name": "Васильев Сергей Юрьевич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1583,7 +1583,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -1595,7 +1595,7 @@
           "subject": "Основы информационной безопасности",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         }
       ]
@@ -1611,7 +1611,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -1623,7 +1623,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         }
       ]
@@ -1636,11 +1636,14 @@
           "group_list": [
             "25290909/3091"
           ],
-          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Васильев С.Ю.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "original_teacher": "Васильев С.Ю.",
+          "original_classroom": "ВЦ 345 (Э)"
         },
         {
           "lesson_number": 2,
@@ -1651,7 +1654,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 345 (Э)",
           "note": ""
         },
         {
@@ -1663,13 +1666,25 @@
           "subject": "Основы информационной безопасности",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 345 (Э)",
           "note": ""
         }
       ]
     },
     "2026-12-12": {
       "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290909/3091"
+          ],
+          "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
+          "status": "replacement",
+          "teacher": "Васильев С.Ю.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
+        },
         {
           "lesson_number": 2,
           "subgroup": 0,
@@ -1679,7 +1694,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -1691,7 +1706,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         }
       ]
@@ -1710,7 +1725,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -1722,7 +1737,7 @@
           "subject": "МДК.01.01 Технология разработки информационных ресурсов",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -1734,7 +1749,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Васильев С.Ю.",
-          "classroom": "",
+          "classroom": "257 (Э)",
           "note": ""
         }
       ]

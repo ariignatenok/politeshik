@@ -4,7 +4,7 @@
   "teacher": "Бурмистрова Р.Д.",
   "full_name": "Бурмистрова Руслана Дмитриевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1523,7 +1523,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         },
         {
@@ -1535,7 +1535,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         },
         {
@@ -1547,7 +1547,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         }
       ]
@@ -1591,7 +1591,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         },
         {
@@ -1603,7 +1603,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         }
       ]
@@ -1625,7 +1625,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         },
         {
@@ -1637,7 +1637,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         },
         {
@@ -1649,7 +1649,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         }
       ]

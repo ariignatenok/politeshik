@@ -4,7 +4,7 @@
   "teacher": "Веснин Е.Ю.",
   "full_name": "Веснин Евгений Юрьевич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1189,11 +1189,14 @@
           "group_list": [
             "24294316/3091"
           ],
-          "subject": "Психология делового общения и конфликтология",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Веснин Е.Ю.",
-          "classroom": "226 (П)",
-          "note": ""
+          "classroom": "",
+          "note": "",
+          "original_subject": "Психология делового общения и конфликтология",
+          "original_teacher": "Веснин Е.Ю.",
+          "original_classroom": "226 (П)"
         },
         {
           "lesson_number": 2,

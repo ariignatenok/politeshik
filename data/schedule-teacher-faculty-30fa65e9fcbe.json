@@ -4,7 +4,7 @@
   "teacher": "Буров В.А.",
   "full_name": "Буров Владимир Александрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1565,7 +1565,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Буров В.А.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         },
         {
@@ -1577,7 +1577,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Буров В.А.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         },
         {
@@ -1589,7 +1589,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Буров В.А.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         },
         {
@@ -1601,7 +1601,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Буров В.А.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         }
       ]
@@ -1691,7 +1691,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Буров В.А.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         },
         {
@@ -1703,7 +1703,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Буров В.А.",
-          "classroom": "",
+          "classroom": "411 (Э)",
           "note": ""
         }
       ]

@@ -4,7 +4,7 @@
   "teacher": "Гарифуллина И.А.",
   "full_name": "Гарифуллина Ирина Алексеевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1043,7 +1043,32 @@
       ]
     },
     "2026-12-09": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25292706/1091"
+          ],
+          "subject": "ЭВМ",
+          "status": "replacement",
+          "teacher": "Гарифуллина И.А.",
+          "classroom": "211 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25292706/1091"
+          ],
+          "subject": "ЭВМ",
+          "status": "replacement",
+          "teacher": "Гарифуллина И.А.",
+          "classroom": "211 (Э)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-10": {
       "lessons": [
@@ -1056,7 +1081,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Гарифуллина И.А.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         },
         {
@@ -1068,7 +1093,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Гарифуллина И.А.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         },
         {
@@ -1080,7 +1105,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Гарифуллина И.А.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         }
       ]
@@ -1096,7 +1121,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Гарифуллина И.А.",
-          "classroom": "",
+          "classroom": "209 (Э)",
           "note": ""
         },
         {
@@ -1108,7 +1133,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Гарифуллина И.А.",
-          "classroom": "",
+          "classroom": "209 (Э)",
           "note": ""
         }
       ]
@@ -1130,7 +1155,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Гарифуллина И.А.",
-          "classroom": "",
+          "classroom": "209 (Э)",
           "note": ""
         },
         {
@@ -1142,7 +1167,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Гарифуллина И.А.",
-          "classroom": "",
+          "classroom": "209 (Э)",
           "note": ""
         },
         {
@@ -1154,7 +1179,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Гарифуллина И.А.",
-          "classroom": "",
+          "classroom": "209 (Э)",
           "note": ""
         }
       ]

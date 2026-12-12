@@ -4,7 +4,7 @@
   "teacher": "Бурмистрова М.В.",
   "full_name": "Бурмистрова Марина Васильевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1443,7 +1443,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         },
         {
@@ -1455,7 +1455,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         },
         {
@@ -1467,7 +1467,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         },
         {
@@ -1479,7 +1479,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         }
       ]
@@ -1495,7 +1495,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         },
         {
@@ -1507,7 +1507,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         },
         {
@@ -1519,7 +1519,7 @@
           "subject": "ЭВМ",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         },
         {
@@ -1531,7 +1531,7 @@
           "subject": "ЭВМ",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         }
       ]
@@ -1553,7 +1553,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         },
         {
@@ -1565,7 +1565,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Бурмистрова М.В.",
-          "classroom": "",
+          "classroom": "247 (Э)",
           "note": ""
         }
       ]

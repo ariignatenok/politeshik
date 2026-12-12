@@ -4,7 +4,7 @@
   "teacher": "Галушкина И.В.",
   "full_name": "Галушкина Ирина Васильевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -471,7 +471,7 @@
           "subject": "Обществознание",
           "status": "ok",
           "teacher": "Галушкина И.В.",
-          "classroom": "",
+          "classroom": "257 (Э)",
           "note": ""
         }
       ]

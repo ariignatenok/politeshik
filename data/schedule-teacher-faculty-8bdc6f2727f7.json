@@ -4,7 +4,7 @@
   "teacher": "Волков Д.И.",
   "full_name": "Волков Дмитрий Иванович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1943,7 +1943,7 @@
           "subject": "ОБиЗР",
           "status": "ok",
           "teacher": "Волков Д.И.",
-          "classroom": "",
+          "classroom": "222 (Э)",
           "note": ""
         },
         {
@@ -1955,7 +1955,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Волков Д.И.",
-          "classroom": "",
+          "classroom": "222 (Э)",
           "note": ""
         },
         {
@@ -1967,7 +1967,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Волков Д.И.",
-          "classroom": "",
+          "classroom": "222 (Э)",
           "note": ""
         }
       ]
@@ -2062,11 +2062,14 @@
           "group_list": [
             "25294315/3091"
           ],
-          "subject": "БЖД",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Волков Д.И.",
-          "classroom": "314 (П)",
-          "note": ""
+          "classroom": "",
+          "note": "",
+          "original_subject": "БЖД",
+          "original_teacher": "Волков Д.И.",
+          "original_classroom": "314 (П)"
         }
       ]
     },

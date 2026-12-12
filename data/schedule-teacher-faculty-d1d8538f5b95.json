@@ -4,7 +4,7 @@
   "teacher": "Васильев А.В.",
   "full_name": "Васильев Андрей Васильевич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1260,7 +1260,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Васильев А.В.",
-          "classroom": "",
+          "classroom": "430 (Э)",
           "note": ""
         },
         {
@@ -1272,7 +1272,7 @@
           "subject": "ЭВМ",
           "status": "ok",
           "teacher": "Васильев А.В.",
-          "classroom": "",
+          "classroom": "430 (Э)",
           "note": ""
         }
       ]
@@ -1291,7 +1291,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Васильев А.В.",
-          "classroom": "",
+          "classroom": "430 (Э)",
           "note": ""
         },
         {
@@ -1303,7 +1303,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Васильев А.В.",
-          "classroom": "",
+          "classroom": "430 (Э)",
           "note": ""
         },
         {
@@ -1315,7 +1315,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Васильев А.В.",
-          "classroom": "",
+          "classroom": "430 (Э)",
           "note": ""
         }
       ]
@@ -1337,7 +1337,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Васильев А.В.",
-          "classroom": "",
+          "classroom": "430 (Э)",
           "note": ""
         },
         {
@@ -1349,7 +1349,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Васильев А.В.",
-          "classroom": "",
+          "classroom": "430 (Э)",
           "note": ""
         },
         {
@@ -1361,7 +1361,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Васильев А.В.",
-          "classroom": "",
+          "classroom": "430 (Э)",
           "note": ""
         }
       ]

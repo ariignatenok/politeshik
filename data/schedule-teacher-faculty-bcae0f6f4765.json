@@ -4,7 +4,7 @@
   "teacher": "Герасимова М.П.",
   "full_name": "Герасимова Мария Павловна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1967,7 +1967,7 @@
           "subject": "Инженерная компьютерная графика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -1979,7 +1979,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         }
       ]
@@ -1995,7 +1995,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         },
         {
@@ -2007,7 +2007,7 @@
           "subject": "Инженерная компьютерная графика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2019,7 +2019,7 @@
           "subject": "Инженерная компьютерная графика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2031,7 +2031,7 @@
           "subject": "Инженерная компьютерная графика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         }
       ]
@@ -2047,7 +2047,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         },
         {
@@ -2059,7 +2059,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         }
       ]
@@ -2078,7 +2078,7 @@
           "subject": "Инженерная компьютерная графика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2090,7 +2090,7 @@
           "subject": "Инженерная графика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2102,7 +2102,7 @@
           "subject": "Инженерная графика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2114,7 +2114,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Герасимова М.П.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         }
       ]

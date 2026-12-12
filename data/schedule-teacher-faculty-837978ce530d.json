@@ -4,7 +4,7 @@
   "teacher": "Голованков Д.В.",
   "full_name": "Голованков Денис Владимирович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1528,7 +1528,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         },
         {
@@ -1540,7 +1540,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         },
         {
@@ -1552,7 +1552,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         },
         {
@@ -1564,7 +1564,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         }
       ]
@@ -1580,7 +1580,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         },
         {
@@ -1592,7 +1592,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         },
         {
@@ -1604,7 +1604,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         }
       ]
@@ -1626,7 +1626,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         },
         {
@@ -1638,7 +1638,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         },
         {
@@ -1650,7 +1650,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Голованков Д.В.",
-          "classroom": "",
+          "classroom": "211 (Э)",
           "note": ""
         }
       ]

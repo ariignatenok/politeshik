@@ -4,7 +4,7 @@
   "teacher": "Герчикова И.Г.",
   "full_name": "Герчикова Ирина Григорьевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1174,7 +1174,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Герчикова И.Г.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         },
         {
@@ -1186,7 +1186,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Герчикова И.Г.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         },
         {
@@ -1198,7 +1198,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Герчикова И.Г.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         }
       ]
@@ -1236,7 +1236,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Герчикова И.Г.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         },
         {
@@ -1248,7 +1248,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Герчикова И.Г.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         }
       ]
@@ -1256,16 +1256,34 @@
     "2026-12-15": {
       "lessons": [
         {
-          "lesson_number": 4,
+          "lesson_number": 3,
           "subgroup": 0,
           "group_list": [
             "23292706/1092"
           ],
           "subject": "Ин. яз. в проф. деят.",
-          "status": "ok",
+          "status": "replacement",
           "teacher": "Герчикова И.Г.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "МДК.01.01 Технология ремонта и техобсл.",
+          "original_teacher": "Ревина О.С.",
+          "original_classroom": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23292706/1092"
+          ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Герчикова И.Г.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Ин. яз. в проф. деят.",
+          "original_teacher": "Герчикова И.Г.",
+          "original_classroom": ""
         }
       ]
     },
