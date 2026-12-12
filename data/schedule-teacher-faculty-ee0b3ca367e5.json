@@ -4,7 +4,7 @@
   "teacher": "Шаврова Л.С.",
   "full_name": "Шаврова Любовь Сергеевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1253,8 +1253,23 @@
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/2094"
+          ],
+          "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
+          "status": "replacement",
+          "teacher": "Шаврова Л.С.",
+          "classroom": "ВЦ 326 (Э)",
+          "note": "",
+          "original_subject": "БЖД",
+          "original_teacher": "Симоненко С.И.",
+          "original_classroom": "ВЦ 326 (Э)"
         },
         {
           "lesson_number": 2,
@@ -1265,7 +1280,7 @@
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         }
       ]
@@ -1284,7 +1299,7 @@
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -1296,7 +1311,7 @@
           "subject": "ОПД",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "432 (Э)",
           "note": ""
         }
       ]
@@ -1321,7 +1336,7 @@
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -1333,7 +1348,7 @@
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -1345,7 +1360,7 @@
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -1357,7 +1372,7 @@
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         }
       ]

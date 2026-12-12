@@ -4,7 +4,7 @@
   "teacher": "Шиляев И.К.",
   "full_name": "Шиляев Иван Константинович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1487,7 +1487,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         },
         {
@@ -1499,7 +1499,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         },
         {
@@ -1511,7 +1511,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         },
         {
@@ -1523,7 +1523,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         }
       ]
@@ -1539,7 +1539,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "515 (Э)",
           "note": ""
         },
         {
@@ -1551,7 +1551,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "515 (Э)",
           "note": ""
         }
       ]
@@ -1567,7 +1567,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "515 (Э)",
           "note": ""
         },
         {
@@ -1579,7 +1579,7 @@
           "subject": "Аналоговая схемотехника",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "515 (Э)",
           "note": ""
         },
         {
@@ -1591,7 +1591,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -1603,7 +1603,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         }
       ]
@@ -1619,7 +1619,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -1631,7 +1631,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -1643,7 +1643,7 @@
           "subject": "УП.02.02 Учебная практика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         }
       ]
@@ -1665,7 +1665,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "515 (Э)",
           "note": ""
         },
         {
@@ -1677,7 +1677,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Шиляев И.К.",
-          "classroom": "",
+          "classroom": "515 (Э)",
           "note": ""
         }
       ]

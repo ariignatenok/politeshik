@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "26290911/3111",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2263,7 +2263,7 @@
           "subject": "Матем. аппарат в отр. ИТ",
           "status": "ok",
           "teacher": "Субботин А.А.",
-          "classroom": "",
+          "classroom": "113 (Э)",
           "note": ""
         },
         {
@@ -2275,7 +2275,7 @@
           "subject": "ОАП",
           "status": "ok",
           "teacher": "Девятко Н.С.",
-          "classroom": "",
+          "classroom": "110 (Э)",
           "note": ""
         },
         {
@@ -2287,7 +2287,7 @@
           "subject": "ОПБД",
           "status": "replacement",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "315 (Э)",
           "note": ""
         }
       ]

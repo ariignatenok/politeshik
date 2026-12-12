@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290907/1091",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2545,7 +2545,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Назаров С.Ю.",
-          "classroom": "",
+          "classroom": "257 (Э)",
           "note": ""
         },
         {
@@ -2557,7 +2557,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Медведева Е.Е.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -2569,7 +2569,7 @@
           "subject": "МДК.12.01 Техн. созд., админ. и анал. информ. ресур.",
           "status": "ok",
           "teacher": "Шаврова Л.С.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -2581,7 +2581,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "415 (Э)",
           "note": ""
         }
       ]
@@ -2590,15 +2590,30 @@
       "lessons": [
         {
           "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Архитектура аппаратных средств",
+          "status": "replacement",
+          "teacher": "Игнатьев Е.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 1,
           "subgroup": 1,
           "group_list": [
             "25290907/1091"
           ],
-          "subject": "ИТ лр",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Краснопёрова А.Д.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "ИТ лр",
+          "original_teacher": "Краснопёрова А.Д.",
+          "original_classroom": ""
         },
         {
           "lesson_number": 2,

@@ -4,7 +4,7 @@
   "teacher": "Юзова Ю.А.",
   "full_name": "Юзова Юлия Александровна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1671,7 +1671,7 @@
           "subject": "Литература",
           "status": "ok",
           "teacher": "Юзова Ю.А.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         },
         {
@@ -1683,7 +1683,7 @@
           "subject": "Литература",
           "status": "ok",
           "teacher": "Юзова Ю.А.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         },
         {
@@ -1695,7 +1695,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Юзова Ю.А.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         },
         {
@@ -1707,7 +1707,7 @@
           "subject": "Литература",
           "status": "ok",
           "teacher": "Юзова Ю.А.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         }
       ]
@@ -1775,7 +1775,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Юзова Ю.А.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         },
         {
@@ -1787,7 +1787,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Юзова Ю.А.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         },
         {
@@ -1799,7 +1799,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Юзова Ю.А.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         }
       ]

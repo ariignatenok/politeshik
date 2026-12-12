@@ -4,7 +4,7 @@
   "teacher": "Бирюкова Т.Н.",
   "full_name": "Бирюкова Татьяна Николаевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1045,7 +1045,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Бирюкова Т.Н.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         },
         {
@@ -1057,7 +1057,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Бирюкова Т.Н.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         },
         {
@@ -1069,7 +1069,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Бирюкова Т.Н.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         }
       ]

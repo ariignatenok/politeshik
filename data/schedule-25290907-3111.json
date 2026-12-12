@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290907/3111",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-12",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -966,7 +966,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "315 (Э)",
           "note": ""
         },
         {
@@ -978,7 +978,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Бурмистрова Р.Д.",
-          "classroom": "",
+          "classroom": "408 (Э)",
           "note": ""
         },
         {
@@ -990,7 +990,7 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Девятко Н.С.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -1002,7 +1002,7 @@
           "subject": "Компьютерные сети",
           "status": "replacement",
           "teacher": "Чекан С.И.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         }
       ]

@@ -3,10 +3,10 @@
   "kind": "teacher",
   "teacher": "Баженова Т.С.",
   "full_name": "Баженова Татьяна Сергеевна",
-  "source": "https://polytech-schedule.ru",
-  "checked_at": "2026-12-03",
+  "source": "https://polytech-shedule.ru",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
-  "to": "2026-12-04",
+  "to": "2026-12-25",
   "days": {
     "2026-11-02": {
       "day_name": "Понедельник",
@@ -1509,439 +1509,833 @@
       "lessons": []
     },
     "2026-11-30": {
-      "day_name": "Понедельник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
-          "teacher": "Баженова Т.С.",
-          "group": "24294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "24294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
-          "teacher": "Баженова Т.С.",
-          "group": "24294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "24294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.02 Туроператорская деятельность",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "Туристский потенциал Санкт-Петербурга",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-01": {
-      "day_name": "Вторник",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.04.02 Туроператорская деятельность",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
           "group_list": [
             "25294316/1092"
           ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "replacement",
+          "teacher": "Баженова Т.С.",
+          "classroom": "",
+          "note": "",
           "original_subject": "МДК.01.01 Управл. деят. функцион. подразд.",
           "original_teacher": "Осипова А.С.",
-          "original_classroom": "каб. 229 (Приморский)"
-        },
-        {
-          "lesson_number": 2,
-          "subject": "МДК.04.02 Туроператорская деятельность",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1091",
-          "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
-          "group_list": [
-            "25294316/1091"
-          ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "original_classroom": "229 (П)"
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.02 Туроператорская деятельность",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-02": {
-      "day_name": "Среда",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Туристский потенциал Санкт-Петербурга",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
-          "teacher": "Баженова Т.С.",
-          "group": "24294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "24294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.02 Туроператорская деятельность",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-03": {
-      "day_name": "Четверг",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "Туристский потенциал Санкт-Петербурга",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Туристский потенциал Санкт-Петербурга",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "Туристский потенциал Санкт-Петербурга",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
-          "teacher": "Баженова Т.С.",
-          "group": "24294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "replacement",
-          "zam": "1",
-          "auditorium": null,
-          "campus": null,
-          "classroom": null,
-          "note": null,
           "group_list": [
             "24294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
+          "status": "replacement",
+          "teacher": "Баженова Т.С.",
+          "classroom": "",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
     },
     "2026-12-04": {
-      "day_name": "Пятница",
       "lessons": [
         {
           "lesson_number": 1,
-          "subject": "МДК.04.02 Туроператорская деятельность",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 2,
-          "subject": "Туристский потенциал Санкт-Петербурга",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 3,
-          "subject": "МДК.04.02 Туроператорская деятельность",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/1092",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/1092"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         },
         {
           "lesson_number": 4,
-          "subject": "МДК.04.02 Туроператорская деятельность",
-          "teacher": "Баженова Т.С.",
-          "group": "25294316/3091",
           "subgroup": 0,
-          "is_stream": false,
-          "status": "ok",
-          "zam": "0",
-          "auditorium": "319",
-          "campus": "П",
-          "classroom": "каб. 319 (Приморский)",
-          "note": null,
           "group_list": [
             "25294316/3091"
           ],
-          "original_subject": null,
-          "original_teacher": null,
-          "original_classroom": null
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
         }
-      ],
-      "week_number": 14,
-      "week_type": "Знаменатель"
+      ]
+    },
+    "2026-12-05": {
+      "lessons": []
+    },
+    "2026-12-06": {
+      "lessons": []
+    },
+    "2026-12-07": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24294316/3091"
+          ],
+          "subject": "МДК.02.01 Орган. деятельн. службы приёма и размещ. гостин.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-08": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-09": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-10": {
+      "lessons": []
+    },
+    "2026-12-11": {
+      "lessons": []
+    },
+    "2026-12-12": {
+      "lessons": []
+    },
+    "2026-12-13": {
+      "lessons": []
+    },
+    "2026-12-14": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-15": {
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-16": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-17": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-18": {
+      "lessons": []
+    },
+    "2026-12-19": {
+      "lessons": []
+    },
+    "2026-12-20": {
+      "lessons": []
+    },
+    "2026-12-21": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-23": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.01.01 Управл. деят. функцион. подразд.",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "lessons": []
+    },
+    "2026-12-25": {
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1092"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/1091"
+          ],
+          "subject": "Туристский потенциал Санкт-Петербурга",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "МДК.04.02 Туроператорская деятельность",
+          "status": "ok",
+          "teacher": "Баженова Т.С.",
+          "classroom": "319 (П)",
+          "note": ""
+        }
+      ]
     }
   }
 }

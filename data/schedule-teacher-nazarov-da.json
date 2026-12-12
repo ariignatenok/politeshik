@@ -4,7 +4,7 @@
   "teacher": "Назаров Д.А.",
   "full_name": "Назаров Денис Александрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-12",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -777,7 +777,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         },
         {
@@ -789,7 +789,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         },
         {
@@ -801,7 +801,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         },
         {
@@ -813,7 +813,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         }
       ]

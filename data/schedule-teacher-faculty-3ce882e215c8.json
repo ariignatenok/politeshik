@@ -4,7 +4,7 @@
   "teacher": "Андреев В.А.",
   "full_name": "Андреев Владимир Александрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1283,7 +1283,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "315 (Э)",
           "note": ""
         }
       ]
@@ -1299,7 +1299,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "401 (П)",
           "note": ""
         },
         {
@@ -1311,7 +1311,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "401 (П)",
           "note": ""
         }
       ]
@@ -1330,7 +1330,7 @@
           "subject": "ОПД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -1342,7 +1342,7 @@
           "subject": "ОПД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -1354,7 +1354,7 @@
           "subject": "ОПД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         }
       ]
@@ -1401,7 +1401,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "315 (Э)",
           "note": ""
         },
         {
@@ -1413,7 +1413,19 @@
           "subject": "МДК.03.02 Тестирование веб-приложений",
           "status": "ok",
           "teacher": "Андреев В.А.",
-          "classroom": "",
+          "classroom": "315 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ОПБД",
+          "status": "replacement",
+          "teacher": "Андреев В.А.",
+          "classroom": "315 (Э)",
           "note": ""
         }
       ]

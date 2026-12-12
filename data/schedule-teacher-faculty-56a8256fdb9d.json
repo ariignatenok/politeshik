@@ -4,7 +4,7 @@
   "teacher": "Щербак А.В.",
   "full_name": "Щербак Алена Валериевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-12",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1812,10 +1812,25 @@
           "group_list": [
             "24293801/3091"
           ],
-          "subject": "УП.02.01 Учебная практика",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Щербак А.В.",
-          "classroom": "402 (П)",
+          "classroom": "",
+          "note": "",
+          "original_subject": "УП.02.01 Учебная практика",
+          "original_teacher": "Щербак А.В.",
+          "original_classroom": "402 (П)"
+        },
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24294316/3091"
+          ],
+          "subject": "Предприним. деят. в сфере тур. и гостин. бизнеса",
+          "status": "replacement",
+          "teacher": "Щербак А.В.",
+          "classroom": "",
           "note": ""
         },
         {
@@ -1840,6 +1855,18 @@
           "status": "ok",
           "teacher": "Щербак А.В.",
           "classroom": "402 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "24293801/3091"
+          ],
+          "subject": "УП.02.01 Учебная практика",
+          "status": "replacement",
+          "teacher": "Щербак А.В.",
+          "classroom": "",
           "note": ""
         }
       ]
@@ -1907,7 +1934,7 @@
           "subject": "УП.02.01 Учебная практика",
           "status": "ok",
           "teacher": "Щербак А.В.",
-          "classroom": "402 (П)",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         },
         {
@@ -1919,7 +1946,7 @@
           "subject": "УП.02.01 Учебная практика",
           "status": "ok",
           "teacher": "Щербак А.В.",
-          "classroom": "402 (П)",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         },
         {
@@ -1931,7 +1958,7 @@
           "subject": "УП.02.01 Учебная практика",
           "status": "ok",
           "teacher": "Щербак А.В.",
-          "classroom": "402 (П)",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         }
       ]

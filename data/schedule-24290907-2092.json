@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "24290907/2092",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1219,7 +1219,7 @@
           "subject": "Програм. в 1С:Предпр. 8",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         },
         {

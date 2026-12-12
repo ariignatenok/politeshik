@@ -4,7 +4,7 @@
   "teacher": "Яценко А.И.",
   "full_name": "Яценко Анна Ивановна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-12",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2087,7 +2087,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -2099,7 +2099,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -2111,7 +2111,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         }
       ]
@@ -2127,7 +2127,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2139,7 +2139,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2151,7 +2151,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2163,7 +2163,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         }
       ]
@@ -2179,7 +2179,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         },
         {
@@ -2191,7 +2191,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         }
       ]
@@ -2207,7 +2207,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -2219,7 +2219,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -2231,7 +2231,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -2243,7 +2243,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         }
       ]
@@ -2259,7 +2259,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2271,7 +2271,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2283,7 +2283,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         }
       ]
@@ -2294,6 +2294,18 @@
     "2026-12-14": {
       "lessons": [
         {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/1095"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "replacement",
+          "teacher": "Яценко А.И.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": ""
+        },
+        {
           "lesson_number": 2,
           "subgroup": 0,
           "group_list": [
@@ -2302,7 +2314,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         },
         {
@@ -2314,7 +2326,7 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         },
         {
@@ -2326,13 +2338,37 @@
           "subject": "МДК.01.03 Разработка мобильных приложений",
           "status": "ok",
           "teacher": "Яценко А.И.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "replacement",
+          "teacher": "Яценко А.И.",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         }
       ]
     },
     "2026-12-15": {
       "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2091"
+          ],
+          "subject": "МДК.01.03 Разработка мобильных приложений",
+          "status": "replacement",
+          "teacher": "Яценко А.И.",
+          "classroom": "",
+          "note": ""
+        },
         {
           "lesson_number": 2,
           "subgroup": 0,
