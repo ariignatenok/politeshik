@@ -4,7 +4,7 @@
   "teacher": "Ефимова-Сойни Е.А.",
   "full_name": "Ефимова-Сойни Елена Абрамовна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1242,7 +1242,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         },
         {
@@ -1254,7 +1254,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         },
         {
@@ -1266,7 +1266,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "305 (Э)",
           "note": ""
         }
       ]
@@ -1282,7 +1282,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "207 (Э)",
           "note": ""
         },
         {
@@ -1294,7 +1294,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "207 (Э)",
           "note": ""
         }
       ]
@@ -1313,7 +1313,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         },
         {
@@ -1325,7 +1325,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "243 (Э)",
           "note": ""
         },
         {
@@ -1337,7 +1337,7 @@
           "subject": "Инженерная компьютерная графика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "443 (Э)",
           "note": ""
         },
         {
@@ -1349,7 +1349,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Ефимова-Сойни Е.А.",
-          "classroom": "",
+          "classroom": "207 (Э)",
           "note": ""
         }
       ]

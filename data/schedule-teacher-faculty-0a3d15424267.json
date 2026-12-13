@@ -4,7 +4,7 @@
   "teacher": "Данилова О.С.",
   "full_name": "Данилова Ольга Сергеевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1916,7 +1916,7 @@
           "subject": "ОАП",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "ВЦ 349 (Э)",
           "note": ""
         },
         {
@@ -1928,7 +1928,7 @@
           "subject": "ОАП",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         },
         {
@@ -1940,16 +1940,102 @@
           "subject": "ДМ с ЭМЛ",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         }
       ]
     },
     "2026-12-11": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3111"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 347 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3112"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "301 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "26290911/3112"
+          ],
+          "subject": "ИТ в ПД лр",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-12": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3112"
+          ],
+          "subject": "ОАП",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/3112"
+          ],
+          "subject": "ОАП",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "ОАП",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "428 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/3092"
+          ],
+          "subject": "ОАП_лр",
+          "status": "replacement",
+          "teacher": "Данилова О.С.",
+          "classroom": "ВЦ 335 (Э)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-13": {
       "lessons": []
@@ -1965,7 +2051,7 @@
           "subject": "ОАП_лр",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         },
         {
@@ -1977,7 +2063,7 @@
           "subject": "ДМ с ЭМЛ",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         },
         {
@@ -1989,7 +2075,7 @@
           "subject": "ОАП_лр",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2001,7 +2087,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Данилова О.С.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         }
       ]

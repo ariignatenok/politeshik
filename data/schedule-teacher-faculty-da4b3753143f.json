@@ -4,7 +4,7 @@
   "teacher": "Журавлева О.А.",
   "full_name": "Журавлева Ольга Алексеевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1411,7 +1411,7 @@
           "subject": "ОАП",
           "status": "ok",
           "teacher": "Журавлева О.А.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         },
         {
@@ -1423,7 +1423,7 @@
           "subject": "ОАП",
           "status": "ok",
           "teacher": "Журавлева О.А.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         },
         {
@@ -1435,7 +1435,7 @@
           "subject": "ОАП_лр",
           "status": "ok",
           "teacher": "Журавлева О.А.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         }
       ]
@@ -1457,7 +1457,7 @@
           "subject": "ОАП_лр",
           "status": "ok",
           "teacher": "Журавлева О.А.",
-          "classroom": "",
+          "classroom": "443 (Э)",
           "note": ""
         },
         {
@@ -1469,7 +1469,7 @@
           "subject": "ОАП_лр",
           "status": "ok",
           "teacher": "Журавлева О.А.",
-          "classroom": "",
+          "classroom": "443 (Э)",
           "note": ""
         }
       ]

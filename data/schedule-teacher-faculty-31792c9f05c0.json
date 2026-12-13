@@ -4,7 +4,7 @@
   "teacher": "Гусарова М.Н.",
   "full_name": "Гусарова Марина Николаевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1305,7 +1305,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "classroom": "",
+          "classroom": "551 (Э)",
           "note": ""
         },
         {
@@ -1317,7 +1317,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "classroom": "",
+          "classroom": "551 (Э)",
           "note": ""
         },
         {
@@ -1329,7 +1329,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "classroom": "",
+          "classroom": "551 (Э)",
           "note": ""
         },
         {
@@ -1341,7 +1341,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "classroom": "",
+          "classroom": "551 (Э)",
           "note": ""
         }
       ]

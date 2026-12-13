@@ -4,7 +4,7 @@
   "teacher": "Егорова К.А.",
   "full_name": "Егорова Ксения Александровна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1110,7 +1110,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Егорова К.А.",
-          "classroom": "",
+          "classroom": "546 (Э)",
           "note": ""
         },
         {
@@ -1122,7 +1122,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Егорова К.А.",
-          "classroom": "",
+          "classroom": "546 (Э)",
           "note": ""
         },
         {
@@ -1134,7 +1134,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Егорова К.А.",
-          "classroom": "",
+          "classroom": "546 (Э)",
           "note": ""
         },
         {
@@ -1146,7 +1146,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Егорова К.А.",
-          "classroom": "",
+          "classroom": "546 (Э)",
           "note": ""
         }
       ]
@@ -1171,7 +1171,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Егорова К.А.",
-          "classroom": "",
+          "classroom": "546 (Э)",
           "note": ""
         },
         {
@@ -1183,7 +1183,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Егорова К.А.",
-          "classroom": "",
+          "classroom": "546 (Э)",
           "note": ""
         },
         {
@@ -1195,7 +1195,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Егорова К.А.",
-          "classroom": "",
+          "classroom": "546 (Э)",
           "note": ""
         },
         {
@@ -1207,7 +1207,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Егорова К.А.",
-          "classroom": "",
+          "classroom": "546 (Э)",
           "note": ""
         }
       ]

@@ -4,7 +4,7 @@
   "teacher": "Гроза М.М.",
   "full_name": "Гроза Мария Михайловна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1884,7 +1884,20 @@
       ]
     },
     "2026-12-23": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 2,
+          "group_list": [
+            "25294315/1092"
+          ],
+          "subject": "МДК.07.01пр",
+          "status": "ok",
+          "teacher": "Гроза М.М.",
+          "classroom": "201 (П)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-24": {
       "lessons": []

@@ -4,7 +4,7 @@
   "teacher": "Ежов Е.И.",
   "full_name": "Ежов Евгений Игоревич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-13",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1067,7 +1067,7 @@
           "subject": "ТВиМС",
           "status": "ok",
           "teacher": "Ежов Е.И.",
-          "classroom": "",
+          "classroom": "439 (Э)",
           "note": ""
         },
         {
@@ -1079,7 +1079,7 @@
           "subject": "ТВиМС",
           "status": "ok",
           "teacher": "Ежов Е.И.",
-          "classroom": "",
+          "classroom": "439 (Э)",
           "note": ""
         }
       ]
@@ -1101,7 +1101,7 @@
           "subject": "ТВиМС",
           "status": "ok",
           "teacher": "Ежов Е.И.",
-          "classroom": "",
+          "classroom": "439 (Э)",
           "note": ""
         }
       ]

@@ -4,7 +4,7 @@
   "teacher": "Жукова А.М.",
   "full_name": "Жукова Александра Михайловна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -652,7 +652,23 @@
       "lessons": []
     },
     "2026-12-11": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "26290911/1091"
+          ],
+          "subject": "Химия",
+          "status": "replacement",
+          "teacher": "Жукова А.М.",
+          "classroom": "243 (Э)",
+          "note": "",
+          "original_subject": "ОПД",
+          "original_teacher": "Павлова Е.Г.",
+          "original_classroom": "243 (Э)"
+        }
+      ]
     },
     "2026-12-12": {
       "lessons": []

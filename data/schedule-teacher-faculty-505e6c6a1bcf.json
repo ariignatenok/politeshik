@@ -4,7 +4,7 @@
   "teacher": "Жеребчевская Е.Е.",
   "full_name": "Жеребчевская Екатерина Евгеньевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1777,7 +1777,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Жеребчевская Е.Е.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         },
         {
@@ -1789,7 +1789,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Жеребчевская Е.Е.",
-          "classroom": "",
+          "classroom": "215 (Э)",
           "note": ""
         }
       ]
@@ -2002,7 +2002,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Жеребчевская Е.Е.",
-          "classroom": "226 (П)",
+          "classroom": "116 (П)",
           "note": ""
         },
         {
@@ -2014,7 +2014,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Жеребчевская Е.Е.",
-          "classroom": "226 (П)",
+          "classroom": "116 (П)",
           "note": ""
         },
         {
@@ -2026,7 +2026,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Жеребчевская Е.Е.",
-          "classroom": "226 (П)",
+          "classroom": "116 (П)",
           "note": ""
         }
       ]

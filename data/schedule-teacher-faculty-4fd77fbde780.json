@@ -4,7 +4,7 @@
   "teacher": "Грауэр Л.В.",
   "full_name": "Грауэр Лидия Вальтеровна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-13",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1239,7 +1239,32 @@
       ]
     },
     "2026-12-11": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "26291506/1091"
+          ],
+          "subject": "Математика",
+          "status": "ok",
+          "teacher": "Грауэр Л.В.",
+          "classroom": "218 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "26291506/1091"
+          ],
+          "subject": "Математика",
+          "status": "replacement",
+          "teacher": "Грауэр Л.В.",
+          "classroom": "",
+          "note": ""
+        }
+      ]
     },
     "2026-12-12": {
       "lessons": [
@@ -1570,18 +1595,6 @@
         },
         {
           "lesson_number": 3,
-          "subgroup": 0,
-          "group_list": [
-            "26291506/1091"
-          ],
-          "subject": "Математика",
-          "status": "ok",
-          "teacher": "Грауэр Л.В.",
-          "classroom": "235 (П)",
-          "note": ""
-        },
-        {
-          "lesson_number": 4,
           "subgroup": 0,
           "group_list": [
             "26291506/1091"
