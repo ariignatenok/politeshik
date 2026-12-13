@@ -4,7 +4,7 @@
   "teacher": "Зыблев В.А.",
   "full_name": "Зыблев Василий Александрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1351,7 +1351,7 @@
           "subject": "Информатика",
           "status": "ok",
           "teacher": "Зыблев В.А.",
-          "classroom": "",
+          "classroom": "ВЦ 318 (Э)",
           "note": ""
         }
       ]

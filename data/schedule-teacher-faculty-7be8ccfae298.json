@@ -4,7 +4,7 @@
   "teacher": "Кузнецова Л.И.",
   "full_name": "Кузнецова Лиана Ивановна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1444,6 +1444,21 @@
         },
         {
           "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "replacement",
+          "teacher": "Кузнецова Л.И.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Ин. яз. в проф. деят.",
+          "original_teacher": "Талалаева Д.А.",
+          "original_classroom": "!! (П)"
+        },
+        {
+          "lesson_number": 3,
           "subgroup": 2,
           "group_list": [
             "25294316/3091"
@@ -1453,6 +1468,21 @@
           "teacher": "Кузнецова Л.И.",
           "classroom": "212 (П)",
           "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25294316/3091"
+          ],
+          "subject": "Ин. яз. в проф. деят.",
+          "status": "replacement",
+          "teacher": "Кузнецова Л.И.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "Ин. яз. в проф. деят.",
+          "original_teacher": "Талалаева Д.А.",
+          "original_classroom": ""
         },
         {
           "lesson_number": 4,
@@ -1479,7 +1509,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Кузнецова Л.И.",
-          "classroom": "",
+          "classroom": "441 (Э)",
           "note": ""
         },
         {
@@ -1491,7 +1521,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Кузнецова Л.И.",
-          "classroom": "",
+          "classroom": "441 (Э)",
           "note": ""
         }
       ]
@@ -1513,7 +1543,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Кузнецова Л.И.",
-          "classroom": "",
+          "classroom": "441 (Э)",
           "note": ""
         },
         {
@@ -1525,7 +1555,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Кузнецова Л.И.",
-          "classroom": "",
+          "classroom": "441 (Э)",
           "note": ""
         }
       ]

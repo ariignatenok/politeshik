@@ -4,7 +4,7 @@
   "teacher": "Ильин Ю.П.",
   "full_name": "Ильин Юрий Петрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-05",
   "to": "2026-12-25",
   "days": {
@@ -847,7 +847,7 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Ильин Ю.П.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -859,7 +859,7 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Ильин Ю.П.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         }
       ]
@@ -884,7 +884,7 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Ильин Ю.П.",
-          "classroom": "",
+          "classroom": "ВЦ 322 (Э)",
           "note": ""
         },
         {
@@ -896,7 +896,7 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Ильин Ю.П.",
-          "classroom": "",
+          "classroom": "ВЦ 322 (Э)",
           "note": ""
         },
         {
@@ -908,7 +908,7 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Ильин Ю.П.",
-          "classroom": "",
+          "classroom": "ВЦ 322 (Э)",
           "note": ""
         },
         {
@@ -920,13 +920,25 @@
           "subject": "МДК.01.01 Разработка программных модулей",
           "status": "ok",
           "teacher": "Ильин Ю.П.",
-          "classroom": "",
+          "classroom": "ВЦ 322 (Э)",
           "note": ""
         }
       ]
     },
     "2026-12-15": {
       "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24290907/3093"
+          ],
+          "subject": "МДК.01.01 Разработка программных модулей",
+          "status": "replacement",
+          "teacher": "Ильин Ю.П.",
+          "classroom": "",
+          "note": ""
+        },
         {
           "lesson_number": 2,
           "subgroup": 0,

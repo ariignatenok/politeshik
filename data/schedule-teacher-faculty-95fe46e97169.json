@@ -4,7 +4,7 @@
   "teacher": "Ивашкова Н.А.",
   "full_name": "Ивашкова Надежда Александровна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2392,7 +2392,7 @@
           "subject": "Электр. сети электроэнерг. систем",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2404,7 +2404,7 @@
           "subject": "Электр. сети электроэнерг. систем",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2416,7 +2416,7 @@
           "subject": "Техническая механика",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2428,7 +2428,7 @@
           "subject": "Техническая механика",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         }
       ]
@@ -2444,7 +2444,7 @@
           "subject": "Основы электротехники и электронной техники",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2456,7 +2456,7 @@
           "subject": "Электр. сети электроэнерг. систем",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2468,7 +2468,7 @@
           "subject": "МДК.04.01 Техническая диагностика ЭО",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2480,8 +2480,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         },
         {
           "lesson_number": 5,
@@ -2492,8 +2492,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         }
       ]
     },
@@ -2508,8 +2508,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         },
         {
           "lesson_number": 1,
@@ -2520,8 +2520,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         },
         {
           "lesson_number": 2,
@@ -2532,8 +2532,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         },
         {
           "lesson_number": 2,
@@ -2544,8 +2544,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         },
         {
           "lesson_number": 3,
@@ -2556,8 +2556,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         },
         {
           "lesson_number": 3,
@@ -2568,8 +2568,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         },
         {
           "lesson_number": 4,
@@ -2580,7 +2580,7 @@
           "subject": "Техническая механика",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         }
       ]
@@ -2599,7 +2599,7 @@
           "subject": "Электр. сети электроэнерг. систем",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2611,7 +2611,7 @@
           "subject": "Электр. сети электроэнерг. систем",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2623,7 +2623,7 @@
           "subject": "Электр. сети электроэнерг. систем",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
+          "classroom": "545 (Э)",
           "note": ""
         },
         {
@@ -2635,8 +2635,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         },
         {
           "lesson_number": 4,
@@ -2647,8 +2647,8 @@
           "subject": "Электротехника и электроника",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "",
-          "note": ""
+          "classroom": "550 (Э)",
+          "note": "поток"
         }
       ]
     },
@@ -3154,7 +3154,7 @@
           "subject": "Техническая механика",
           "status": "ok",
           "teacher": "Ивашкова Н.А.",
-          "classroom": "Энг (П)",
+          "classroom": "Энг (Э)",
           "note": ""
         }
       ]

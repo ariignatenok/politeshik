@@ -4,7 +4,7 @@
   "teacher": "Зубарев А.А.",
   "full_name": "Зубарев Алексей Алексеевич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1632,7 +1632,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Зубарев А.А.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         },
         {
@@ -1644,7 +1644,7 @@
           "subject": "История ОГСЭ",
           "status": "ok",
           "teacher": "Зубарев А.А.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         },
         {
@@ -1656,7 +1656,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Зубарев А.А.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         }
       ]
@@ -1678,7 +1678,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Зубарев А.А.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         },
         {
@@ -1690,7 +1690,7 @@
           "subject": "История ОГСЭ",
           "status": "ok",
           "teacher": "Зубарев А.А.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         },
         {
@@ -1702,7 +1702,7 @@
           "subject": "История России",
           "status": "ok",
           "teacher": "Зубарев А.А.",
-          "classroom": "",
+          "classroom": "549 (Э)",
           "note": ""
         }
       ]

@@ -4,7 +4,7 @@
   "teacher": "Иванова Д.В.",
   "full_name": "Иванова Дарья Васильевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1756,7 +1756,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         },
         {
@@ -1768,7 +1768,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         },
         {
@@ -1780,7 +1780,19 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "404 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1094"
+          ],
+          "subject": "МДК.04.01 Внедрение и поддержка КС",
+          "status": "replacement",
+          "teacher": "Иванова Д.В.",
+          "classroom": "404 (Э)",
           "note": ""
         }
       ]
@@ -1799,7 +1811,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         },
         {
@@ -1811,7 +1823,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         }
       ]
@@ -1830,7 +1842,7 @@
           "subject": "МДК.02.01 Внедрение и поддержка ИР",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         },
         {
@@ -1842,7 +1854,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         },
         {
@@ -1854,7 +1866,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "401 (Э)",
           "note": ""
         },
         {
@@ -1866,7 +1878,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Иванова Д.В.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         }
       ]

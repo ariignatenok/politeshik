@@ -4,7 +4,7 @@
   "teacher": "Краснопёрова А.Д.",
   "full_name": "Краснопёрова Алина Денисовна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1853,7 +1853,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Краснопёрова А.Д.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         },
         {
@@ -1865,7 +1865,7 @@
           "subject": "ИТ в проф. деят.",
           "status": "ok",
           "teacher": "Краснопёрова А.Д.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         },
         {
@@ -1877,7 +1877,7 @@
           "subject": "ИТ в проф. деят.",
           "status": "ok",
           "teacher": "Краснопёрова А.Д.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         },
         {
@@ -1889,7 +1889,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Краснопёрова А.Д.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         }
       ]
@@ -1906,6 +1906,18 @@
     "2026-12-14": {
       "lessons": [
         {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/2092"
+          ],
+          "subject": "ИТ лр",
+          "status": "replacement",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "325 (Э)",
+          "note": ""
+        },
+        {
           "lesson_number": 3,
           "subgroup": 0,
           "group_list": [
@@ -1914,7 +1926,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Краснопёрова А.Д.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         },
         {
@@ -1926,7 +1938,19 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Краснопёрова А.Д.",
-          "classroom": "",
+          "classroom": "325 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 5,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/2091"
+          ],
+          "subject": "ИТ лр",
+          "status": "replacement",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "325 (Э)",
           "note": ""
         },
         {
@@ -1935,11 +1959,14 @@
           "group_list": [
             "25290907/2092"
           ],
-          "subject": "ИТ лр",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Краснопёрова А.Д.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "ИТ лр",
+          "original_teacher": "Краснопёрова А.Д.",
+          "original_classroom": ""
         }
       ]
     },
@@ -1951,8 +1978,23 @@
           "group_list": [
             "25290907/1091"
           ],
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "ИТ лр",
+          "original_teacher": "Краснопёрова А.Д.",
+          "original_classroom": ""
+        },
+        {
+          "lesson_number": 1,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/2094"
+          ],
           "subject": "ИТ лр",
-          "status": "ok",
+          "status": "replacement",
           "teacher": "Краснопёрова А.Д.",
           "classroom": "",
           "note": ""

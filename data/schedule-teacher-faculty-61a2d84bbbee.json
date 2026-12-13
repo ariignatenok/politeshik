@@ -4,7 +4,7 @@
   "teacher": "Кудрявцева Е.В.",
   "full_name": "Кудрявцева Елена Владимировна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -931,20 +931,7 @@
       ]
     },
     "2026-12-24": {
-      "lessons": [
-        {
-          "lesson_number": 4,
-          "subgroup": 0,
-          "group_list": [
-            "25290907/2093"
-          ],
-          "subject": "ЭВМ",
-          "status": "replacement",
-          "teacher": "Кудрявцева Е.В.",
-          "classroom": "",
-          "note": ""
-        }
-      ]
+      "lessons": []
     },
     "2026-12-25": {
       "lessons": [

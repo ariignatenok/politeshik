@@ -4,7 +4,7 @@
   "teacher": "Коровкина Н.М.",
   "full_name": "Коровкина Наталья Михайловна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1561,7 +1561,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Коровкина Н.М.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         },
         {
@@ -1573,7 +1573,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Коровкина Н.М.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         },
         {
@@ -1585,7 +1585,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Коровкина Н.М.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         },
         {
@@ -1597,7 +1597,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Коровкина Н.М.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         }
       ]

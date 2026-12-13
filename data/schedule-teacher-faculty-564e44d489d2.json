@@ -4,7 +4,7 @@
   "teacher": "Игнатьев Е.А.",
   "full_name": "Игнатьев Евгений Александрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1986,7 +1986,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
           "note": ""
         },
         {
@@ -1998,7 +1998,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
           "note": ""
         },
         {
@@ -2010,7 +2010,19 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290901/1091"
+          ],
+          "subject": "УП.03.01 Учебная практика",
+          "status": "replacement",
+          "teacher": "Игнатьев Е.А.",
+          "classroom": "438 (Э)",
           "note": ""
         }
       ]
@@ -2026,7 +2038,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
           "note": ""
         },
         {
@@ -2038,7 +2050,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
           "note": ""
         },
         {
@@ -2050,7 +2062,19 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290901/1091"
+          ],
+          "subject": "УП.03.01 Учебная практика",
+          "status": "replacement",
+          "teacher": "Игнатьев Е.А.",
+          "classroom": "438 (Э)",
           "note": ""
         }
       ]
@@ -2063,11 +2087,14 @@
           "group_list": [
             "23290901/1091"
           ],
-          "subject": "УП.03.01 Учебная практика",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Игнатьев Е.А.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "УП.03.01 Учебная практика",
+          "original_teacher": "Игнатьев Е.А.",
+          "original_classroom": ""
         },
         {
           "lesson_number": 2,
@@ -2075,11 +2102,14 @@
           "group_list": [
             "23290901/1091"
           ],
-          "subject": "УП.03.01 Учебная практика",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Игнатьев Е.А.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "УП.03.01 Учебная практика",
+          "original_teacher": "Игнатьев Е.А.",
+          "original_classroom": ""
         },
         {
           "lesson_number": 3,
@@ -2087,11 +2117,14 @@
           "group_list": [
             "23290901/1091"
           ],
-          "subject": "УП.03.01 Учебная практика",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Игнатьев Е.А.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "УП.03.01 Учебная практика",
+          "original_teacher": "Игнатьев Е.А.",
+          "original_classroom": ""
         }
       ]
     },
@@ -2109,7 +2142,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
           "note": ""
         },
         {
@@ -2121,7 +2154,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
           "note": ""
         },
         {
@@ -2133,7 +2166,19 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "438 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290901/1091"
+          ],
+          "subject": "УП.03.01 Учебная практика",
+          "status": "replacement",
+          "teacher": "Игнатьев Е.А.",
+          "classroom": "438 (Э)",
           "note": ""
         }
       ]
@@ -2146,8 +2191,23 @@
           "group_list": [
             "23290901/1091"
           ],
-          "subject": "УП.03.01 Учебная практика",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
+          "teacher": "Игнатьев Е.А.",
+          "classroom": "",
+          "note": "",
+          "original_subject": "УП.03.01 Учебная практика",
+          "original_teacher": "Игнатьев Е.А.",
+          "original_classroom": ""
+        },
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "Архитектура аппаратных средств",
+          "status": "replacement",
           "teacher": "Игнатьев Е.А.",
           "classroom": "",
           "note": ""

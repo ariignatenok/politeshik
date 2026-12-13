@@ -4,7 +4,7 @@
   "teacher": "Коверина Н.М.",
   "full_name": "Коверина Нина Михайловна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -849,7 +849,7 @@
           "subject": "Основы экономики",
           "status": "ok",
           "teacher": "Коверина Н.М.",
-          "classroom": "",
+          "classroom": "308 (Э)",
           "note": ""
         },
         {
@@ -861,7 +861,7 @@
           "subject": "Основы экономики",
           "status": "ok",
           "teacher": "Коверина Н.М.",
-          "classroom": "",
+          "classroom": "308 (Э)",
           "note": ""
         },
         {
@@ -873,7 +873,7 @@
           "subject": "Экономика организации",
           "status": "ok",
           "teacher": "Коверина Н.М.",
-          "classroom": "Энг. (П)",
+          "classroom": "308 (Э)",
           "note": ""
         },
         {
@@ -885,7 +885,7 @@
           "subject": "Экономика организации",
           "status": "ok",
           "teacher": "Коверина Н.М.",
-          "classroom": "Энг. (П)",
+          "classroom": "308 (Э)",
           "note": ""
         }
       ]

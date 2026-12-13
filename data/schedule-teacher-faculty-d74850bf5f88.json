@@ -4,7 +4,7 @@
   "teacher": "Кротова Л.А.",
   "full_name": "Кротова Лариса Алексеевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1845,7 +1845,7 @@
           "subject": "Метрология и стандартизация",
           "status": "ok",
           "teacher": "Кротова Л.А.",
-          "classroom": "",
+          "classroom": "505 (Э)",
           "note": ""
         },
         {
@@ -1857,7 +1857,7 @@
           "subject": "Метрология и стандартизация",
           "status": "ok",
           "teacher": "Кротова Л.А.",
-          "classroom": "",
+          "classroom": "505 (Э)",
           "note": ""
         },
         {
@@ -1869,7 +1869,7 @@
           "subject": "Средства и методы измерения",
           "status": "ok",
           "teacher": "Кротова Л.А.",
-          "classroom": "",
+          "classroom": "505 (Э)",
           "note": ""
         },
         {
@@ -1881,7 +1881,7 @@
           "subject": "Средства и методы измерения",
           "status": "ok",
           "teacher": "Кротова Л.А.",
-          "classroom": "",
+          "classroom": "505 (Э)",
           "note": ""
         },
         {
@@ -1893,7 +1893,7 @@
           "subject": "Средства и методы измерения",
           "status": "ok",
           "teacher": "Кротова Л.А.",
-          "classroom": "",
+          "classroom": "505 (Э)",
           "note": ""
         }
       ]
@@ -1915,7 +1915,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Кротова Л.А.",
-          "classroom": "",
+          "classroom": "505 (Э)",
           "note": ""
         },
         {
@@ -1927,7 +1927,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Кротова Л.А.",
-          "classroom": "",
+          "classroom": "505 (Э)",
           "note": ""
         },
         {
@@ -1939,7 +1939,7 @@
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
           "teacher": "Кротова Л.А.",
-          "classroom": "",
+          "classroom": "505 (Э)",
           "note": ""
         }
       ]
@@ -1978,6 +1978,18 @@
           ],
           "subject": "УП.03.01 Учебная практика",
           "status": "ok",
+          "teacher": "Кротова Л.А.",
+          "classroom": "",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "25292706/2091"
+          ],
+          "subject": "Метрология и стандартизация",
+          "status": "replacement",
           "teacher": "Кротова Л.А.",
           "classroom": "",
           "note": ""
