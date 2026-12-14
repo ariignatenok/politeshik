@@ -4,7 +4,7 @@
   "teacher": "Курылева А.А.",
   "full_name": "Курылева Анастасия Александровна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2933,7 +2933,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2945,7 +2945,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2957,7 +2957,19 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/2092"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "replacement",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         }
       ]
@@ -2973,7 +2985,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2985,7 +2997,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2997,7 +3009,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         }
       ]
@@ -3009,6 +3021,18 @@
       "lessons": [
         {
           "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23290907/1095"
+          ],
+          "subject": "МДК.02.01 ТРПО",
+          "status": "replacement",
+          "teacher": "Курылева А.А.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 1,
           "subgroup": 2,
           "group_list": [
             "25290907/2092"
@@ -3016,7 +3040,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -3028,7 +3052,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -3040,7 +3064,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -3052,7 +3076,7 @@
           "subject": "МДК.02.01 ТРПО",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 335 (Э)",
           "note": ""
         },
         {
@@ -3064,7 +3088,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Курылева А.А.",
-          "classroom": "",
+          "classroom": "415 (Э)",
           "note": ""
         }
       ]

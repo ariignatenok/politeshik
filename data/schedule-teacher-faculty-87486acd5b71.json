@@ -4,7 +4,7 @@
   "teacher": "Мадаев Р.А.",
   "full_name": "Мадаев Рашид Арсланбегович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1109,7 +1109,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Мадаев Р.А.",
-          "classroom": "",
+          "classroom": "ск7 (Э)",
           "note": ""
         },
         {
@@ -1121,7 +1121,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Мадаев Р.А.",
-          "classroom": "",
+          "classroom": "ск7 (Э)",
           "note": ""
         }
       ]
@@ -1143,7 +1143,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Мадаев Р.А.",
-          "classroom": "",
+          "classroom": "ск7 (Э)",
           "note": ""
         },
         {
@@ -1155,7 +1155,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Мадаев Р.А.",
-          "classroom": "",
+          "classroom": "ск7 (Э)",
           "note": ""
         },
         {
@@ -1167,7 +1167,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Мадаев Р.А.",
-          "classroom": "",
+          "classroom": "ск7 (Э)",
           "note": ""
         }
       ]

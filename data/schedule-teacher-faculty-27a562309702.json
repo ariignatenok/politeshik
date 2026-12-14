@@ -4,7 +4,7 @@
   "teacher": "Матвеева С.П.",
   "full_name": "Матвеева Светлана Павловна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-14",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -847,7 +847,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Матвеева С.П.",
-          "classroom": "",
+          "classroom": "311 (Э)",
           "note": ""
         }
       ]
@@ -887,6 +887,18 @@
           "subgroup": 0,
           "group_list": [
             "25294315/1092"
+          ],
+          "subject": "Психология общения",
+          "status": "ok",
+          "teacher": "Матвеева С.П.",
+          "classroom": "212 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "25294315/3091"
           ],
           "subject": "Психология общения",
           "status": "ok",

@@ -4,7 +4,7 @@
   "teacher": "Кулакова Д.М.",
   "full_name": "Кулакова Диана Маратовна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1616,7 +1616,7 @@
           "subject": "УП.04.01 Учебная практика",
           "status": "ok",
           "teacher": "Кулакова Д.М.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -1628,7 +1628,7 @@
           "subject": "УП.04.01 Учебная практика",
           "status": "ok",
           "teacher": "Кулакова Д.М.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         },
         {
@@ -1640,7 +1640,7 @@
           "subject": "УП.04.01 Учебная практика",
           "status": "ok",
           "teacher": "Кулакова Д.М.",
-          "classroom": "",
+          "classroom": "ВЦ 320 (Э)",
           "note": ""
         }
       ]

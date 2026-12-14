@@ -4,7 +4,7 @@
   "teacher": "Лявданская Е.В.",
   "full_name": "Лявданская Елена Викторовна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2121,7 +2121,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Лявданская Е.В.",
-          "classroom": "",
+          "classroom": "202 (Э)",
           "note": ""
         },
         {
@@ -2133,7 +2133,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Лявданская Е.В.",
-          "classroom": "",
+          "classroom": "202 (Э)",
           "note": ""
         },
         {
@@ -2145,7 +2145,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Лявданская Е.В.",
-          "classroom": "",
+          "classroom": "202 (Э)",
           "note": ""
         }
       ]
@@ -2167,7 +2167,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Лявданская Е.В.",
-          "classroom": "",
+          "classroom": "202 (Э)",
           "note": ""
         },
         {
@@ -2179,7 +2179,7 @@
           "subject": "Русский язык",
           "status": "ok",
           "teacher": "Лявданская Е.В.",
-          "classroom": "",
+          "classroom": "202 (Э)",
           "note": ""
         },
         {
@@ -2191,7 +2191,7 @@
           "subject": "Литература",
           "status": "ok",
           "teacher": "Лявданская Е.В.",
-          "classroom": "",
+          "classroom": "202 (Э)",
           "note": ""
         },
         {
@@ -2203,7 +2203,7 @@
           "subject": "Литература",
           "status": "ok",
           "teacher": "Лявданская Е.В.",
-          "classroom": "",
+          "classroom": "202 (Э)",
           "note": ""
         }
       ]

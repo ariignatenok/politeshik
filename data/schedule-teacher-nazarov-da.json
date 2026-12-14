@@ -774,11 +774,14 @@
           "group_list": [
             "24290907/1095"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Назаров Д.А.",
-          "classroom": "305 (Э)",
-          "note": ""
+          "classroom": "",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "305 (Э)"
         },
         {
           "lesson_number": 2,
@@ -786,11 +789,14 @@
           "group_list": [
             "24290907/1091"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
+          "subject": "МДК.11.01 ТРиЗБД",
+          "status": "replacement",
+          "teacher": "Краснопёрова А.Д.",
           "classroom": "305 (Э)",
-          "note": ""
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "305 (Э)"
         },
         {
           "lesson_number": 3,
@@ -798,11 +804,14 @@
           "group_list": [
             "24290907/1093"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "305 (Э)",
-          "note": ""
+          "subject": "МДК.01.01 Разработка программных модулей",
+          "status": "replacement",
+          "teacher": "Девятко Н.С.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "ВЦ 318 (Э)"
         },
         {
           "lesson_number": 4,
@@ -810,11 +819,14 @@
           "group_list": [
             "24290907/1094"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "305 (Э)",
-          "note": ""
+          "subject": "МДК.01.01 Разработка программных модулей",
+          "status": "replacement",
+          "teacher": "Ильин Ю.П.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "ВЦ 318 (Э)"
         }
       ]
     },

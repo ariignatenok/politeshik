@@ -4,7 +4,7 @@
   "teacher": "Кучеренко Н.Л.",
   "full_name": "Кучеренко Наталья Леонидовна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1810,7 +1810,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Кучеренко Н.Л.",
-          "classroom": "",
+          "classroom": "208 (Э)",
           "note": ""
         },
         {
@@ -1822,7 +1822,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Кучеренко Н.Л.",
-          "classroom": "",
+          "classroom": "208 (Э)",
           "note": ""
         },
         {
@@ -1834,7 +1834,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Кучеренко Н.Л.",
-          "classroom": "",
+          "classroom": "208 (Э)",
           "note": ""
         },
         {
@@ -1846,7 +1846,7 @@
           "subject": "Мат. методы решения прикладных проф. задач",
           "status": "ok",
           "teacher": "Кучеренко Н.Л.",
-          "classroom": "",
+          "classroom": "208 (Э)",
           "note": ""
         }
       ]
@@ -1868,7 +1868,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Кучеренко Н.Л.",
-          "classroom": "",
+          "classroom": "208 (Э)",
           "note": ""
         },
         {
@@ -1880,7 +1880,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Кучеренко Н.Л.",
-          "classroom": "",
+          "classroom": "208 (Э)",
           "note": ""
         },
         {
@@ -1892,7 +1892,7 @@
           "subject": "Математика",
           "status": "ok",
           "teacher": "Кучеренко Н.Л.",
-          "classroom": "",
+          "classroom": "208 (Э)",
           "note": ""
         },
         {
@@ -1904,7 +1904,7 @@
           "subject": "Мат. методы решения прикладных проф. задач",
           "status": "ok",
           "teacher": "Кучеренко Н.Л.",
-          "classroom": "",
+          "classroom": "208 (Э)",
           "note": ""
         }
       ]

@@ -4,7 +4,7 @@
   "teacher": "Кузьмичев В.В.",
   "full_name": "Кузьмичев Виталий Валерьевич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -618,7 +618,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Кузьмичев В.В.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         }
       ]
@@ -640,7 +640,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Кузьмичев В.В.",
-          "classroom": "",
+          "classroom": "439 (Э)",
           "note": ""
         },
         {
@@ -652,7 +652,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Кузьмичев В.В.",
-          "classroom": "",
+          "classroom": "439 (Э)",
           "note": ""
         },
         {
@@ -664,7 +664,7 @@
           "subject": "Физика",
           "status": "ok",
           "teacher": "Кузьмичев В.В.",
-          "classroom": "",
+          "classroom": "439 (Э)",
           "note": ""
         }
       ]

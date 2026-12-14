@@ -4,7 +4,7 @@
   "teacher": "Лысикова А.В.",
   "full_name": "Лысикова Александра Владимировна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -972,7 +972,7 @@
           "subject": "Обществознание",
           "status": "ok",
           "teacher": "Лысикова А.В.",
-          "classroom": "",
+          "classroom": "201 (Э)",
           "note": ""
         },
         {
@@ -984,7 +984,7 @@
           "subject": "Обществознание",
           "status": "ok",
           "teacher": "Лысикова А.В.",
-          "classroom": "",
+          "classroom": "201 (Э)",
           "note": ""
         },
         {
@@ -996,7 +996,7 @@
           "subject": "Обществознание",
           "status": "ok",
           "teacher": "Лысикова А.В.",
-          "classroom": "",
+          "classroom": "201 (Э)",
           "note": ""
         }
       ]

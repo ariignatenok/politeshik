@@ -4,7 +4,7 @@
   "teacher": "Матвеева О.И.",
   "full_name": "Матвеева Ольга Ивановна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1479,7 +1479,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Матвеева О.И.",
-          "classroom": "",
+          "classroom": "218 (Э)",
           "note": ""
         },
         {
@@ -1491,7 +1491,7 @@
           "subject": "Основы философии",
           "status": "ok",
           "teacher": "Матвеева О.И.",
-          "classroom": "",
+          "classroom": "218 (Э)",
           "note": ""
         },
         {
@@ -1503,7 +1503,7 @@
           "subject": "История России",
           "status": "ok",
           "teacher": "Матвеева О.И.",
-          "classroom": "",
+          "classroom": "218 (Э)",
           "note": ""
         }
       ]
@@ -1525,7 +1525,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Матвеева О.И.",
-          "classroom": "",
+          "classroom": "218 (Э)",
           "note": ""
         },
         {
@@ -1537,7 +1537,7 @@
           "subject": "История",
           "status": "ok",
           "teacher": "Матвеева О.И.",
-          "classroom": "",
+          "classroom": "218 (Э)",
           "note": ""
         }
       ]

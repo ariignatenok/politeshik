@@ -4,7 +4,7 @@
   "teacher": "Любицкая Е.К.",
   "full_name": "Любицкая Екатерина Кирилловна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1489,7 +1489,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         },
         {
@@ -1501,7 +1501,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         },
         {
@@ -1513,7 +1513,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "classroom": "",
+          "classroom": "409 (Э)",
           "note": ""
         }
       ]
@@ -1535,7 +1535,7 @@
           "subject": "Ин. яз. в проф. деят.",
           "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "classroom": "",
+          "classroom": "402 (Э)",
           "note": ""
         },
         {
@@ -1547,8 +1547,23 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "classroom": "",
+          "classroom": "402 (Э)",
           "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 2,
+          "group_list": [
+            "24290907/2091"
+          ],
+          "subject": "Ин. яз. в ПД",
+          "status": "replacement",
+          "teacher": "Любицкая Е.К.",
+          "classroom": "402 (Э)",
+          "note": "",
+          "original_subject": "Ин. яз. в ПД",
+          "original_teacher": "Егорова К.А.",
+          "original_classroom": "402 (Э)"
         },
         {
           "lesson_number": 3,
@@ -1559,7 +1574,7 @@
           "subject": "Ин. яз.",
           "status": "ok",
           "teacher": "Любицкая Е.К.",
-          "classroom": "",
+          "classroom": "402 (Э)",
           "note": ""
         }
       ]

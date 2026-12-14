@@ -2092,18 +2092,6 @@
           "teacher": "Курылева А.А.",
           "classroom": "ВЦ 335 (Э)",
           "note": ""
-        },
-        {
-          "lesson_number": 5,
-          "subgroup": 0,
-          "group_list": [
-            "23290907/2092"
-          ],
-          "subject": "МДК.01.03 Разработка мобильных приложений",
-          "status": "replacement",
-          "teacher": "Яценко А.И.",
-          "classroom": "ВЦ 318 (Э)",
-          "note": ""
         }
       ]
     },

@@ -4,7 +4,7 @@
   "teacher": "Кялина Е.М.",
   "full_name": "Кялина Екатерина Михайловна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-14",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1176,6 +1176,18 @@
     "2026-12-23": {
       "lessons": [
         {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23291506/2091"
+          ],
+          "subject": "ПМ 04 консультация",
+          "status": "ok",
+          "teacher": "Кялина Е.М.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
           "lesson_number": 3,
           "subgroup": 0,
           "group_list": [
@@ -1202,7 +1214,44 @@
       ]
     },
     "2026-12-24": {
-      "lessons": []
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "23291506/2091"
+          ],
+          "subject": "ПМ 04 Экзамен",
+          "status": "ok",
+          "teacher": "Кялина Е.М.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 0,
+          "group_list": [
+            "23291506/2091"
+          ],
+          "subject": "ПМ 04 Экзамен",
+          "status": "ok",
+          "teacher": "Кялина Е.М.",
+          "classroom": "117 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "23291506/2091"
+          ],
+          "subject": "ПМ 04 Экзамен",
+          "status": "ok",
+          "teacher": "Кялина Е.М.",
+          "classroom": "117 (П)",
+          "note": ""
+        }
+      ]
     },
     "2026-12-25": {
       "lessons": []
