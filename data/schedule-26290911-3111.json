@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "26290911/3111",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2303,7 +2303,7 @@
           "subject": "ОСиС",
           "status": "ok",
           "teacher": "Втюрин Р.Л.",
-          "classroom": "",
+          "classroom": "110 (Э)",
           "note": ""
         },
         {
@@ -2315,7 +2315,7 @@
           "subject": "Матем. аппарат в отр. ИТ",
           "status": "ok",
           "teacher": "Субботин А.А.",
-          "classroom": "",
+          "classroom": "249 (Э)",
           "note": ""
         },
         {
@@ -2327,7 +2327,7 @@
           "subject": "Матем. аппарат в отр. ИТ",
           "status": "ok",
           "teacher": "Субботин А.А.",
-          "classroom": "",
+          "classroom": "249 (Э)",
           "note": ""
         },
         {
@@ -2339,7 +2339,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Смирнов А.Н.",
-          "classroom": "",
+          "classroom": "ск5 (Э)",
           "note": ""
         }
       ]

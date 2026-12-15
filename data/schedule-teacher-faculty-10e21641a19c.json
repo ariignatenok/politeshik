@@ -4,7 +4,7 @@
   "teacher": "Никольский В.В.",
   "full_name": "Никольский Валентин Валентинович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -813,7 +813,7 @@
           "subject": "Биология",
           "status": "ok",
           "teacher": "Никольский В.В.",
-          "classroom": "",
+          "classroom": "547 (Э)",
           "note": ""
         },
         {
@@ -825,7 +825,7 @@
           "subject": "Биология",
           "status": "ok",
           "teacher": "Никольский В.В.",
-          "classroom": "",
+          "classroom": "547 (Э)",
           "note": ""
         },
         {
@@ -837,7 +837,7 @@
           "subject": "Биология",
           "status": "ok",
           "teacher": "Никольский В.В.",
-          "classroom": "",
+          "classroom": "547 (Э)",
           "note": ""
         },
         {
@@ -849,7 +849,7 @@
           "subject": "Биология",
           "status": "ok",
           "teacher": "Никольский В.В.",
-          "classroom": "",
+          "classroom": "547 (Э)",
           "note": ""
         }
       ]

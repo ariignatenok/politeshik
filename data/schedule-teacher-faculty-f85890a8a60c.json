@@ -4,7 +4,7 @@
   "teacher": "Медведева Е.Е.",
   "full_name": "Медведева Евгения Евгеньевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -659,7 +659,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Медведева Е.Е.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -671,7 +671,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Медведева Е.Е.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -683,7 +683,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Медведева Е.Е.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         },
         {
@@ -695,7 +695,7 @@
           "subject": "ОПБД",
           "status": "ok",
           "teacher": "Медведева Е.Е.",
-          "classroom": "",
+          "classroom": "445 (Э)",
           "note": ""
         }
       ]

@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290907/1091",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2597,7 +2597,7 @@
           "subject": "Архитектура аппаратных средств",
           "status": "replacement",
           "teacher": "Игнатьев Е.А.",
-          "classroom": "",
+          "classroom": "ВЦ 339 (Э)",
           "note": ""
         },
         {
@@ -2624,7 +2624,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2636,7 +2636,19 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/1091"
+          ],
+          "subject": "ОАП",
+          "status": "replacement",
+          "teacher": "Журавлева О.А.",
+          "classroom": "ВЦ 341 (Э)",
           "note": ""
         }
       ]

@@ -4,7 +4,7 @@
   "teacher": "Петрова С.Н.",
   "full_name": "Петрова Светлана Николаевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-03",
   "to": "2026-12-25",
   "days": {
@@ -1625,7 +1625,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Петрова С.Н.",
-          "classroom": "",
+          "classroom": "ск6 (Э)",
           "note": ""
         },
         {
@@ -1637,7 +1637,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Петрова С.Н.",
-          "classroom": "",
+          "classroom": "ск6 (Э)",
           "note": ""
         },
         {
@@ -1649,7 +1649,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Петрова С.Н.",
-          "classroom": "",
+          "classroom": "ск6 (Э)",
           "note": ""
         },
         {
@@ -1661,7 +1661,7 @@
           "subject": "Физ. культура",
           "status": "ok",
           "teacher": "Петрова С.Н.",
-          "classroom": "",
+          "classroom": "ск6 (Э)",
           "note": ""
         }
       ]

@@ -4,7 +4,7 @@
   "teacher": "Нургалиева Е.А.",
   "full_name": "Нургалиева Елена Александровна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1705,7 +1705,7 @@
           "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
           "status": "ok",
           "teacher": "Нургалиева Е.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -1717,7 +1717,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Нургалиева Е.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -1729,13 +1729,40 @@
           "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
           "status": "ok",
           "teacher": "Нургалиева Е.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         }
       ]
     },
     "2026-12-15": {
       "lessons": [
+        {
+          "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24290901/1091"
+          ],
+          "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
+          "status": "replacement",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": "",
+          "original_subject": "Правовое обеспечение ПД",
+          "original_teacher": "Смекалова Ю.В.",
+          "original_classroom": "ВЦ 345 (Э)"
+        },
+        {
+          "lesson_number": 2,
+          "subgroup": 1,
+          "group_list": [
+            "24290901/3091"
+          ],
+          "subject": "МДК.04.02 Цифровая среда и ИКТ",
+          "status": "replacement",
+          "teacher": "Нургалиева Е.А.",
+          "classroom": "ВЦ 345 (Э)",
+          "note": ""
+        },
         {
           "lesson_number": 2,
           "subgroup": 1,
@@ -1745,7 +1772,7 @@
           "subject": "ИТ лр",
           "status": "ok",
           "teacher": "Нургалиева Е.А.",
-          "classroom": "",
+          "classroom": "ВЦ 345 (Э)",
           "note": ""
         },
         {
@@ -1757,7 +1784,7 @@
           "subject": "МДК.04.02 Цифровая среда и ИКТ лр",
           "status": "ok",
           "teacher": "Нургалиева Е.А.",
-          "classroom": "",
+          "classroom": "325 (Э)",
           "note": ""
         },
         {
@@ -1769,7 +1796,7 @@
           "subject": "МДК.01.03 Инструм. сред. разраб. цифр. систем",
           "status": "ok",
           "teacher": "Нургалиева Е.А.",
-          "classroom": "",
+          "classroom": "436 (Э)",
           "note": ""
         }
       ]

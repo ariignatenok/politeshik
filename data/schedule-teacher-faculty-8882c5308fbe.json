@@ -4,7 +4,7 @@
   "teacher": "Меньшиков И.Г.",
   "full_name": "Меньшиков Игорь Георгиевич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1722,7 +1722,7 @@
           "subject": "Химия",
           "status": "ok",
           "teacher": "Меньшиков И.Г.",
-          "classroom": "Энг (П)",
+          "classroom": "544 (Э)",
           "note": ""
         },
         {
@@ -1734,7 +1734,7 @@
           "subject": "Химия",
           "status": "ok",
           "teacher": "Меньшиков И.Г.",
-          "classroom": "Энг (П)",
+          "classroom": "544 (Э)",
           "note": ""
         },
         {
@@ -1746,7 +1746,7 @@
           "subject": "Химия",
           "status": "ok",
           "teacher": "Меньшиков И.Г.",
-          "classroom": "Энг (П)",
+          "classroom": "544 (Э)",
           "note": ""
         },
         {
@@ -1758,7 +1758,7 @@
           "subject": "Химия",
           "status": "ok",
           "teacher": "Меньшиков И.Г.",
-          "classroom": "Энг (П)",
+          "classroom": "544 (Э)",
           "note": ""
         }
       ]
@@ -1951,7 +1951,7 @@
           "subject": "Химия",
           "status": "ok",
           "teacher": "Меньшиков И.Г.",
-          "classroom": "Энг (П)",
+          "classroom": "Энг (Э)",
           "note": ""
         },
         {
@@ -1963,7 +1963,7 @@
           "subject": "Химия",
           "status": "ok",
           "teacher": "Меньшиков И.Г.",
-          "classroom": "Энг (П)",
+          "classroom": "Энг (Э)",
           "note": ""
         },
         {
@@ -1975,7 +1975,7 @@
           "subject": "Химия",
           "status": "ok",
           "teacher": "Меньшиков И.Г.",
-          "classroom": "Энг (П)",
+          "classroom": "Энг (Э)",
           "note": ""
         },
         {
@@ -1987,7 +1987,7 @@
           "subject": "Химия",
           "status": "ok",
           "teacher": "Меньшиков И.Г.",
-          "classroom": "Энг (П)",
+          "classroom": "Энг (Э)",
           "note": ""
         }
       ]

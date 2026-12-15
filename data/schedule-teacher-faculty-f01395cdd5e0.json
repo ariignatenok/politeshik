@@ -4,7 +4,7 @@
   "teacher": "Назаров С.Ю.",
   "full_name": "Назаров Сергей Юрьевич",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -331,7 +331,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Назаров С.Ю.",
-          "classroom": "",
+          "classroom": "113 (Э)",
           "note": ""
         }
       ]
@@ -353,7 +353,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Назаров С.Ю.",
-          "classroom": "",
+          "classroom": "257 (Э)",
           "note": ""
         }
       ]

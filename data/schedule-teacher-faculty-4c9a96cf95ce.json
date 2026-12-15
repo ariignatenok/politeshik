@@ -4,7 +4,7 @@
   "teacher": "Нестеренок В.В.",
   "full_name": "Нестеренок Вадим Владимирович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-06",
   "to": "2026-12-25",
   "days": {
@@ -341,7 +341,7 @@
           "subject": "ЭВМ",
           "status": "ok",
           "teacher": "Нестеренок В.В.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         },
         {
@@ -353,7 +353,7 @@
           "subject": "ЭВМ",
           "status": "ok",
           "teacher": "Нестеренок В.В.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         },
         {
@@ -365,7 +365,7 @@
           "subject": "ЭВМ",
           "status": "ok",
           "teacher": "Нестеренок В.В.",
-          "classroom": "",
+          "classroom": "428 (Э)",
           "note": ""
         }
       ]

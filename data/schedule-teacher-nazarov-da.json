@@ -4,7 +4,7 @@
   "teacher": "Назаров Д.А.",
   "full_name": "Назаров Денис Александрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-15",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -838,11 +838,14 @@
           "group_list": [
             "25290907/3111"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "",
-          "note": ""
+          "subject": "МДК.11.01 ТРиЗБД",
+          "status": "replacement",
+          "teacher": "Андреев В.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "ВЦ 339 (Э)"
         },
         {
           "lesson_number": 3,
@@ -850,11 +853,14 @@
           "group_list": [
             "24290907/1092"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "",
-          "note": ""
+          "subject": "Компьютерные сети",
+          "status": "replacement",
+          "teacher": "Казаков Д.Н.",
+          "classroom": "445 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "445 (Э)"
         },
         {
           "lesson_number": 4,
@@ -862,11 +868,14 @@
           "group_list": [
             "24290907/2092"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Назаров Д.А.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": ""
         }
       ]
     },

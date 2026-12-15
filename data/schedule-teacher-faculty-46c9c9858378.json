@@ -4,7 +4,7 @@
   "teacher": "Печковский А.В.",
   "full_name": "Печковский Александр Владимирович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1387,7 +1387,7 @@
           "subject": "Энергообор. электр. станций, сетей и систем_лр",
           "status": "ok",
           "teacher": "Печковский А.В.",
-          "classroom": "",
+          "classroom": "509 (Э)",
           "note": ""
         },
         {
@@ -1399,7 +1399,7 @@
           "subject": "Охрана труда",
           "status": "ok",
           "teacher": "Печковский А.В.",
-          "classroom": "",
+          "classroom": "509 (Э)",
           "note": ""
         },
         {
@@ -1411,7 +1411,7 @@
           "subject": "МДК.02.02 Релейная защита ЭО ЭССиС лр",
           "status": "ok",
           "teacher": "Печковский А.В.",
-          "classroom": "",
+          "classroom": "105 (Э)",
           "note": ""
         }
       ]

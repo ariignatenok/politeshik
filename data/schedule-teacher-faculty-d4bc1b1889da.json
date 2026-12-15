@@ -4,7 +4,7 @@
   "teacher": "Ольнев А.А.",
   "full_name": "Ольнев Александр Александрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2596,7 +2596,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 349 (Э)",
           "note": ""
         },
         {
@@ -2608,7 +2608,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 349 (Э)",
           "note": ""
         }
       ]
@@ -2624,7 +2624,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -2636,7 +2636,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -2648,7 +2648,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         },
         {
@@ -2660,7 +2660,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         }
       ]
@@ -2679,7 +2679,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 349 (Э)",
           "note": ""
         },
         {
@@ -2691,7 +2691,19 @@
           "subject": "Компьютерные сети",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 349 (Э)",
+          "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "24290907/3093"
+          ],
+          "subject": "Компьютерные сети",
+          "status": "replacement",
+          "teacher": "Ольнев А.А.",
+          "classroom": "ВЦ 349 (Э)",
           "note": ""
         }
       ]
@@ -2707,7 +2719,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2719,7 +2731,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2731,7 +2743,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2743,7 +2755,7 @@
           "subject": "МДК.04.01 Внедрение и поддержка КС",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "ВЦ 326 (Э)",
           "note": ""
         },
         {
@@ -2755,7 +2767,7 @@
           "subject": "Курсы.Код_будущего",
           "status": "ok",
           "teacher": "Ольнев А.А.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         }
       ]

@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "25290907/3111",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-15",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -1018,7 +1018,7 @@
           "subject": "ТВиМС",
           "status": "ok",
           "teacher": "Ежов Е.И.",
-          "classroom": "",
+          "classroom": "439 (Э)",
           "note": ""
         },
         {
@@ -1027,11 +1027,14 @@
           "group_list": [
             "25290907/3111"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "",
-          "note": ""
+          "subject": "МДК.11.01 ТРиЗБД",
+          "status": "replacement",
+          "teacher": "Андреев В.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "ВЦ 339 (Э)"
         }
       ]
     },

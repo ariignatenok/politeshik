@@ -2,7 +2,7 @@
   "schema": 1,
   "group": "24290907/2092",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1259,7 +1259,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         },
         {
@@ -1271,7 +1271,7 @@
           "subject": "МДК.11.01 ТРиЗБД",
           "status": "ok",
           "teacher": "Челищева Л.Н.",
-          "classroom": "",
+          "classroom": "ВЦ 347 (Э)",
           "note": ""
         },
         {
@@ -1283,7 +1283,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Талалаева Д.А.",
-          "classroom": "",
+          "classroom": "302 (Э)",
           "note": ""
         },
         {
@@ -1295,7 +1295,7 @@
           "subject": "Ин. яз. в ПД",
           "status": "ok",
           "teacher": "Гусарова М.Н.",
-          "classroom": "",
+          "classroom": "551 (Э)",
           "note": ""
         },
         {
@@ -1304,11 +1304,14 @@
           "group_list": [
             "24290907/2092"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Назаров Д.А.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": ""
         }
       ]
     },

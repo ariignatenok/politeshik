@@ -4,7 +4,7 @@
   "teacher": "Панченко М.С.",
   "full_name": "Панченко Михаил Станиславович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -1595,7 +1595,7 @@
           "subject": "Програм. в 1С:Предпр. 8",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         },
         {
@@ -1607,7 +1607,7 @@
           "subject": "Програм. в 1С:Предпр. 8",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         }
       ]
@@ -1623,7 +1623,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         },
         {
@@ -1635,7 +1635,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         },
         {
@@ -1647,7 +1647,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         },
         {
@@ -1659,7 +1659,7 @@
           "subject": "МДК.01.02 Проектир. и разраб. интерф. пользов.",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         }
       ]
@@ -1678,7 +1678,7 @@
           "subject": "Програм. в 1С:Предпр. 8",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         },
         {
@@ -1690,7 +1690,7 @@
           "subject": "Програм. в 1С:Предпр. 8",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         },
         {
@@ -1702,7 +1702,7 @@
           "subject": "Програм. в 1С:Предпр. 8",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         }
       ]
@@ -1718,7 +1718,7 @@
           "subject": "Програм. в 1С:Предпр. 8",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
           "note": ""
         },
         {
@@ -1730,7 +1730,19 @@
           "subject": "Програм. в 1С:Предпр. 8",
           "status": "ok",
           "teacher": "Панченко М.С.",
-          "classroom": "",
+          "classroom": "404_П (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 0,
+          "group_list": [
+            "24290907/2091"
+          ],
+          "subject": "Програм. в 1С:Предпр. 8",
+          "status": "replacement",
+          "teacher": "Панченко М.С.",
+          "classroom": "404_П (П)",
           "note": ""
         }
       ]

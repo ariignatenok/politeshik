@@ -4,7 +4,7 @@
   "teacher": "Пиштокова Т.Р.",
   "full_name": "Пиштокова Татьяна Романовна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -790,6 +790,21 @@
           "teacher": "Пиштокова Т.Р.",
           "classroom": "100 (П)",
           "note": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/3091"
+          ],
+          "subject": "МДК.03.01 Организ. и техн. пригот. холод. блюд, кулин. изд…",
+          "status": "replacement",
+          "teacher": "Пиштокова Т.Р.",
+          "classroom": "211_П (П)",
+          "note": "",
+          "original_subject": "МДК.03.01 Организ. и техн. пригот. холод. блюд, кулин. изд…",
+          "original_teacher": "Пиштокова Т.Р.",
+          "original_classroom": "211_П (П)"
         }
       ]
     },
@@ -829,6 +844,18 @@
       "lessons": [
         {
           "lesson_number": 1,
+          "subgroup": 0,
+          "group_list": [
+            "24294315/1091"
+          ],
+          "subject": "МДК.03.01 Организ. и техн. пригот. холод. блюд, кулин. изд…",
+          "status": "ok",
+          "teacher": "Пиштокова Т.Р.",
+          "classroom": "100 (П)",
+          "note": ""
+        },
+        {
+          "lesson_number": 3,
           "subgroup": 0,
           "group_list": [
             "24294315/1091"

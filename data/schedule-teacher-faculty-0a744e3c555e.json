@@ -4,7 +4,7 @@
   "teacher": "Павлова Е.Г.",
   "full_name": "Павлова Елена Геннадьевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-07",
   "to": "2026-12-25",
   "days": {
@@ -329,11 +329,14 @@
           "group_list": [
             "26290911/1091"
           ],
-          "subject": "ОПД",
-          "status": "ok",
-          "teacher": "Павлова Е.Г.",
-          "classroom": "",
-          "note": ""
+          "subject": "Химия",
+          "status": "replacement",
+          "teacher": "Жукова А.М.",
+          "classroom": "243 (Э)",
+          "note": "",
+          "original_subject": "ОПД",
+          "original_teacher": "Павлова Е.Г.",
+          "original_classroom": "243 (Э)"
         },
         {
           "lesson_number": 4,
@@ -344,7 +347,7 @@
           "subject": "ОПД",
           "status": "ok",
           "teacher": "Павлова Е.Г.",
-          "classroom": "",
+          "classroom": "203 (Э)",
           "note": ""
         }
       ]

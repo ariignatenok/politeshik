@@ -4,7 +4,7 @@
   "teacher": "Никитина Е.С.",
   "full_name": "Никитина Екатерина Сергеевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2233,7 +2233,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         },
         {
@@ -2245,7 +2245,7 @@
           "subject": "Охрана труда",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         },
         {
@@ -2257,7 +2257,7 @@
           "subject": "ОБиЗР",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         }
       ]
@@ -2279,7 +2279,7 @@
           "subject": "ОБиЗР",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         },
         {
@@ -2291,7 +2291,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         },
         {
@@ -2303,7 +2303,7 @@
           "subject": "Охрана труда",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         },
         {
@@ -2315,7 +2315,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         }
       ]
@@ -2331,7 +2331,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         },
         {
@@ -2343,7 +2343,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         },
         {
@@ -2355,7 +2355,7 @@
           "subject": "БЖД",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         },
         {
@@ -2367,7 +2367,7 @@
           "subject": "ОБиЗР",
           "status": "ok",
           "teacher": "Никитина Е.С.",
-          "classroom": "",
+          "classroom": "255 (Э)",
           "note": ""
         }
       ]

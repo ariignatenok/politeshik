@@ -4,7 +4,7 @@
   "teacher": "Окунева Ж.А.",
   "full_name": "Окунева Жанна Анатольевна",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-02",
   "to": "2026-12-25",
   "days": {
@@ -2941,7 +2941,7 @@
           "subject": "Информационные технологии",
           "status": "ok",
           "teacher": "Окунева Ж.А.",
-          "classroom": "",
+          "classroom": "ВЦ 341 (Э)",
           "note": ""
         },
         {
@@ -2953,7 +2953,7 @@
           "subject": "Информатика",
           "status": "ok",
           "teacher": "Окунева Ж.А.",
-          "classroom": "",
+          "classroom": "ВЦ 341 (Э)",
           "note": ""
         },
         {
@@ -2962,10 +2962,25 @@
           "group_list": [
             "25290907/3093"
           ],
-          "subject": "Информационные технологии",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Окунева Ж.А.",
           "classroom": "",
+          "note": "",
+          "original_subject": "Информационные технологии",
+          "original_teacher": "Окунева Ж.А.",
+          "original_classroom": ""
+        },
+        {
+          "lesson_number": 3,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/3093"
+          ],
+          "subject": "ИТ лр",
+          "status": "replacement",
+          "teacher": "Окунева Ж.А.",
+          "classroom": "ВЦ 341 (Э)",
           "note": ""
         },
         {
@@ -2974,10 +2989,25 @@
           "group_list": [
             "25290907/3093"
           ],
-          "subject": "Информационные технологии",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Окунева Ж.А.",
           "classroom": "",
+          "note": "",
+          "original_subject": "Информационные технологии",
+          "original_teacher": "Окунева Ж.А.",
+          "original_classroom": ""
+        },
+        {
+          "lesson_number": 4,
+          "subgroup": 1,
+          "group_list": [
+            "25290907/3093"
+          ],
+          "subject": "ИТ лр",
+          "status": "replacement",
+          "teacher": "Окунева Ж.А.",
+          "classroom": "ВЦ 341 (Э)",
           "note": ""
         },
         {
@@ -2989,7 +3019,7 @@
           "subject": "Информационные технологии",
           "status": "ok",
           "teacher": "Окунева Ж.А.",
-          "classroom": "",
+          "classroom": "417 (Э)",
           "note": ""
         }
       ]

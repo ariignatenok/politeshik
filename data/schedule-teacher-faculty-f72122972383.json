@@ -4,7 +4,7 @@
   "teacher": "Назаров Д.А.",
   "full_name": "Назаров Денис Александрович",
   "source": "https://polytech-shedule.ru",
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-15",
   "from": "2026-11-09",
   "to": "2026-12-25",
   "days": {
@@ -743,7 +743,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "310 (Э)",
           "note": ""
         },
         {
@@ -755,7 +755,7 @@
           "subject": "Психология общения",
           "status": "ok",
           "teacher": "Назаров Д.А.",
-          "classroom": "",
+          "classroom": "310 (Э)",
           "note": ""
         }
       ]
@@ -774,11 +774,14 @@
           "group_list": [
             "24290907/1095"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Назаров Д.А.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "305 (Э)"
         },
         {
           "lesson_number": 2,
@@ -786,11 +789,14 @@
           "group_list": [
             "24290907/1091"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "",
-          "note": ""
+          "subject": "МДК.11.01 ТРиЗБД",
+          "status": "replacement",
+          "teacher": "Краснопёрова А.Д.",
+          "classroom": "305 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "305 (Э)"
         },
         {
           "lesson_number": 3,
@@ -798,11 +804,14 @@
           "group_list": [
             "24290907/1093"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "",
-          "note": ""
+          "subject": "МДК.01.01 Разработка программных модулей",
+          "status": "replacement",
+          "teacher": "Девятко Н.С.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "ВЦ 318 (Э)"
         },
         {
           "lesson_number": 4,
@@ -810,11 +819,14 @@
           "group_list": [
             "24290907/1094"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "",
-          "note": ""
+          "subject": "МДК.01.01 Разработка программных модулей",
+          "status": "replacement",
+          "teacher": "Ильин Ю.П.",
+          "classroom": "ВЦ 318 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "ВЦ 318 (Э)"
         }
       ]
     },
@@ -826,11 +838,14 @@
           "group_list": [
             "25290907/3111"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "",
-          "note": ""
+          "subject": "МДК.11.01 ТРиЗБД",
+          "status": "replacement",
+          "teacher": "Андреев В.А.",
+          "classroom": "ВЦ 339 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "ВЦ 339 (Э)"
         },
         {
           "lesson_number": 3,
@@ -838,11 +853,14 @@
           "group_list": [
             "24290907/1092"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
-          "teacher": "Назаров Д.А.",
-          "classroom": "",
-          "note": ""
+          "subject": "Компьютерные сети",
+          "status": "replacement",
+          "teacher": "Казаков Д.Н.",
+          "classroom": "445 (Э)",
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": "445 (Э)"
         },
         {
           "lesson_number": 4,
@@ -850,11 +868,14 @@
           "group_list": [
             "24290907/2092"
           ],
-          "subject": "Психология общения",
-          "status": "ok",
+          "subject": "ОТМЕНА",
+          "status": "cancellation",
           "teacher": "Назаров Д.А.",
           "classroom": "",
-          "note": ""
+          "note": "",
+          "original_subject": "Психология общения",
+          "original_teacher": "Назаров Д.А.",
+          "original_classroom": ""
         }
       ]
     },
