@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16",
+  "checked_at": "2026-12-17",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1614,34 +1614,34 @@
       "id": "faculty-b0ae9510ad70",
       "name": "Рыжков Евгений Александрович",
       "teacher": "Рыжков Е.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-b0ae9510ad70.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.267788+00:00",
+      "attempted_at": "2026-12-16T22:41:01.887163+00:00",
       "fetched_at": "2026-12-10T20:21:05.292368+00:00"
     },
     {
       "id": "faculty-c79e3765fe15",
       "name": "Рындина Карина Олеговна",
       "teacher": "Рындина К.О.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c79e3765fe15.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.292426+00:00",
+      "attempted_at": "2026-12-16T22:41:06.312210+00:00",
       "fetched_at": "2026-12-10T20:21:05.316367+00:00"
     },
     {
       "id": "faculty-c439f84349b4",
       "name": "Рябова Валерия Викторовна",
       "teacher": "Рябова В.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c439f84349b4.json",
       "groups": {
         "25290909/3091": [
           "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов"
         ]
       },
-      "attempted_at": "2026-12-10T20:21:05.316404+00:00",
+      "attempted_at": "2026-12-16T22:41:08.539424+00:00",
       "fetched_at": "2026-12-10T20:21:05.344607+00:00"
     },
     {
