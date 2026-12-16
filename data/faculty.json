@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15",
+  "checked_at": "2026-12-16",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1546,38 +1546,38 @@
       "id": "faculty-8f64619aab36",
       "name": "Прокофьев Антон Андреевич",
       "teacher": "Прокофьев А.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-8f64619aab36.json",
       "groups": {
         "24290907/2092": [
           "МДК.01.01 Разработка программных модулей"
         ]
       },
-      "attempted_at": "2026-12-10T20:21:05.105585+00:00",
+      "attempted_at": "2026-12-16T03:54:42.164584+00:00",
       "fetched_at": "2026-12-10T20:21:05.132944+00:00"
     },
     {
       "id": "faculty-206a646b3548",
       "name": "Пшеницына Мария Александровна",
       "teacher": "Пшеницына М.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-206a646b3548.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.132992+00:00",
+      "attempted_at": "2026-12-16T03:54:46.673798+00:00",
       "fetched_at": "2026-12-10T20:21:05.160506+00:00"
     },
     {
       "id": "faculty-c58749eac54b",
       "name": "Рамазанов Магомед Фазилович",
       "teacher": "Рамазанов М.Ф.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c58749eac54b.json",
       "groups": {
         "26290911/3111": [
           "МДК.07.01 Оператор беспилотных авиационных систем"
         ]
       },
-      "attempted_at": "2026-12-10T20:21:05.160569+00:00",
+      "attempted_at": "2026-12-16T03:54:48.837782+00:00",
       "fetched_at": "2026-12-10T20:21:05.186228+00:00"
     },
     {
