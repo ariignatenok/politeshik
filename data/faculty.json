@@ -1584,30 +1584,30 @@
       "id": "faculty-1a390c43b0a7",
       "name": "Ревина Оксана Сергеевна",
       "teacher": "Ревина О.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-1a390c43b0a7.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.186281+00:00",
+      "attempted_at": "2026-12-16T15:17:34.704760+00:00",
       "fetched_at": "2026-12-10T20:21:05.217059+00:00"
     },
     {
       "id": "faculty-f9a5db0ce0b5",
       "name": "Родинов Иван Иванович",
       "teacher": "Родинов И.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f9a5db0ce0b5.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.217146+00:00",
+      "attempted_at": "2026-12-16T15:17:38.448562+00:00",
       "fetched_at": "2026-12-10T20:21:05.242397+00:00"
     },
     {
       "id": "faculty-8d7ca2243af7",
       "name": "Родионова Ирина Вячеславовна",
       "teacher": "Родионова И.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-8d7ca2243af7.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.242453+00:00",
+      "attempted_at": "2026-12-16T15:17:40.068090+00:00",
       "fetched_at": "2026-12-10T20:21:05.267742+00:00"
     },
     {
