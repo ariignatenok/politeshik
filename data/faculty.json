@@ -1685,34 +1685,34 @@
       "id": "faculty-a9beb40dc7fd",
       "name": "Сараева Светлана Вячеславовна",
       "teacher": "Сараева С.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-a9beb40dc7fd.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.431523+00:00",
+      "attempted_at": "2026-12-17T09:38:05.153943+00:00",
       "fetched_at": "2026-12-10T20:21:05.457319+00:00"
     },
     {
       "id": "faculty-353f5e54045e",
       "name": "Селифонтова Анна Сергеевна",
       "teacher": "Селифонтова А.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-353f5e54045e.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.457375+00:00",
+      "attempted_at": "2026-12-17T09:38:08.818597+00:00",
       "fetched_at": "2026-12-10T20:21:05.492360+00:00"
     },
     {
       "id": "faculty-5378de79d42c",
       "name": "Симоненко Святослав Иванович",
       "teacher": "Симоненко С.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-5378de79d42c.json",
       "groups": {
         "25290909/3091": [
           "БЖД"
         ]
       },
-      "attempted_at": "2026-12-10T20:21:05.492446+00:00",
+      "attempted_at": "2026-12-17T09:38:10.221110+00:00",
       "fetched_at": "2026-12-10T20:21:05.520580+00:00"
     },
     {
