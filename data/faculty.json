@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17",
+  "checked_at": "2026-12-18",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1790,34 +1790,34 @@
       "id": "faculty-2e145418011e",
       "name": "Смирнова Наталья Ивановна",
       "teacher": "Смирнова Н.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-2e145418011e.json",
       "groups": {},
-      "attempted_at": "2026-12-11T10:27:10.243247+00:00",
+      "attempted_at": "2026-12-17T23:50:33.958432+00:00",
       "fetched_at": "2026-12-11T10:27:10.286367+00:00"
     },
     {
       "id": "faculty-10469696c214",
       "name": "Смолина Ирина Михайловна",
       "teacher": "Смолина И.М.",
-      "status": "awaiting_source",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-10469696c214.json",
       "groups": {},
-      "attempted_at": "2026-12-11T10:27:10.286405+00:00",
+      "attempted_at": "2026-12-17T23:50:36.908331+00:00",
       "fetched_at": "2026-12-11T10:27:10.322647+00:00"
     },
     {
       "id": "faculty-3e3e72a1b0a2",
       "name": "Субботин Андрей Александрович",
       "teacher": "Субботин А.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3e3e72a1b0a2.json",
       "groups": {
         "26290911/3111": [
           "Матем. аппарат в отр. ИТ"
         ]
       },
-      "attempted_at": "2026-12-11T10:27:10.322710+00:00",
+      "attempted_at": "2026-12-17T23:50:38.443600+00:00",
       "fetched_at": "2026-12-11T10:27:10.361870+00:00"
     },
     {
