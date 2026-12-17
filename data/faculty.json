@@ -1719,17 +1719,17 @@
       "id": "faculty-2b3058ed4821",
       "name": "Слепов Владимир Михайлович",
       "teacher": "Слепов В.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-2b3058ed4821.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.520648+00:00",
+      "attempted_at": "2026-12-17T16:07:30.075765+00:00",
       "fetched_at": "2026-12-10T20:21:05.546101+00:00"
     },
     {
       "id": "faculty-a495f649adf4",
       "name": "Смекалова Юлия Викторовна",
       "teacher": "Смекалова Ю.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-a495f649adf4.json",
       "groups": {
         "24290907/2092": [
@@ -1739,17 +1739,17 @@
           "Правовое обеспечение ПД"
         ]
       },
-      "attempted_at": "2026-12-10T20:21:05.546151+00:00",
+      "attempted_at": "2026-12-17T16:07:34.274062+00:00",
       "fetched_at": "2026-12-10T20:21:05.573390+00:00"
     },
     {
       "id": "faculty-f6ea627f1c4a",
       "name": "Смирнов Александр Валентинович",
       "teacher": "Смирнов А.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f6ea627f1c4a.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.573446+00:00",
+      "attempted_at": "2026-12-17T16:07:36.706192+00:00",
       "fetched_at": "2026-12-10T20:21:05.602164+00:00"
     },
     {
