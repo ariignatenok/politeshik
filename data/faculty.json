@@ -1648,27 +1648,27 @@
       "id": "faculty-c900e3daf4ad",
       "name": "Рябова Марина Николаевна",
       "teacher": "Рябова М.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c900e3daf4ad.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.344676+00:00",
+      "attempted_at": "2026-12-17T02:53:40.746973+00:00",
       "fetched_at": "2026-12-10T20:21:05.372299+00:00"
     },
     {
       "id": "faculty-662da4921f07",
       "name": "Савостина Татьяна Викторовна",
       "teacher": "Савостина Т.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-662da4921f07.json",
       "groups": {},
-      "attempted_at": "2026-12-10T20:21:05.372378+00:00",
+      "attempted_at": "2026-12-17T02:53:45.087695+00:00",
       "fetched_at": "2026-12-10T20:21:05.404525+00:00"
     },
     {
       "id": "faculty-68f0ca0ffbfd",
       "name": "Саитова Виктория Сергеевна",
       "teacher": "Саитова В.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-68f0ca0ffbfd.json",
       "groups": {
         "23290907/2092": [
@@ -1678,7 +1678,7 @@
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-12-10T20:21:05.404627+00:00",
+      "attempted_at": "2026-12-17T02:53:47.402991+00:00",
       "fetched_at": "2026-12-10T20:21:05.431463+00:00"
     },
     {
