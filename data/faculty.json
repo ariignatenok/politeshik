@@ -1898,34 +1898,34 @@
       "id": "faculty-fa360b11545a",
       "name": "Трегубова Людмила Анатольевна",
       "teacher": "Трегубова Л.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-fa360b11545a.json",
       "groups": {},
-      "attempted_at": "2026-12-11T10:27:10.599155+00:00",
+      "attempted_at": "2026-12-18T15:42:40.095298+00:00",
       "fetched_at": "2026-12-11T10:27:10.644230+00:00"
     },
     {
       "id": "faculty-189b53945859",
       "name": "Троцюк Светлана Николаевна",
       "teacher": "Троцюк С.Н.",
-      "status": "awaiting_source",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-189b53945859.json",
       "groups": {},
-      "attempted_at": "2026-12-11T10:27:10.644289+00:00",
+      "attempted_at": "2026-12-18T15:42:44.386484+00:00",
       "fetched_at": "2026-12-11T10:27:10.680263+00:00"
     },
     {
       "id": "faculty-433728c880fc",
       "name": "Тузова Диана Анатольевна",
       "teacher": "Тузова Д.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-433728c880fc.json",
       "groups": {
         "23290907/2092": [
           "МДК.02.02 ИСРПО"
         ]
       },
-      "attempted_at": "2026-12-11T10:27:10.680291+00:00",
+      "attempted_at": "2026-12-18T15:42:46.351822+00:00",
       "fetched_at": "2026-12-11T10:27:10.726228+00:00"
     },
     {
