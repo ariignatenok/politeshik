@@ -2034,27 +2034,27 @@
       "id": "faculty-f2d756ef6280",
       "name": "Шаблаев Михаил Викторович",
       "teacher": "Шаблаев М.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f2d756ef6280.json",
       "groups": {},
-      "attempted_at": "2026-12-11T10:27:11.129592+00:00",
+      "attempted_at": "2026-12-19T14:44:49.588533+00:00",
       "fetched_at": "2026-12-11T10:27:11.173051+00:00"
     },
     {
       "id": "faculty-0c1388d2ff9a",
       "name": "Шавров Александр Сергеевич",
       "teacher": "Шавров А.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-0c1388d2ff9a.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:40:58.234673+00:00",
+      "attempted_at": "2026-12-19T14:44:53.755442+00:00",
       "fetched_at": "2026-12-12T03:41:04.997108+00:00"
     },
     {
       "id": "faculty-ee0b3ca367e5",
       "name": "Шаврова Любовь Сергеевна",
       "teacher": "Шаврова Л.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-ee0b3ca367e5.json",
       "groups": {
         "25290907/1091": [
@@ -2064,7 +2064,7 @@
           "Основы работы с информацией"
         ]
       },
-      "attempted_at": "2026-12-12T03:41:04.997155+00:00",
+      "attempted_at": "2026-12-19T14:44:55.663363+00:00",
       "fetched_at": "2026-12-12T03:41:05.042965+00:00"
     },
     {
