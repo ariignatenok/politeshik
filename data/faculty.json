@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-20",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -2101,30 +2101,30 @@
       "id": "faculty-80dd129dc6bc",
       "name": "Шиляев Иван Константинович",
       "teacher": "Шиляев И.К.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-80dd129dc6bc.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.165018+00:00",
+      "attempted_at": "2026-12-19T22:01:01.978458+00:00",
       "fetched_at": "2026-12-12T03:41:05.212372+00:00"
     },
     {
       "id": "faculty-33b6d5431b91",
       "name": "Шиманская Каролина Владимировна",
       "teacher": "Шиманская К.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-33b6d5431b91.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.212462+00:00",
+      "attempted_at": "2026-12-19T22:01:06.353583+00:00",
       "fetched_at": "2026-12-12T03:41:05.260367+00:00"
     },
     {
       "id": "faculty-56a8256fdb9d",
       "name": "Щербак Алена Валериевна",
       "teacher": "Щербак А.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-56a8256fdb9d.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.260458+00:00",
+      "attempted_at": "2026-12-19T22:01:08.902140+00:00",
       "fetched_at": "2026-12-12T03:41:05.308003+00:00"
     },
     {
