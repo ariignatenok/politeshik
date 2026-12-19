@@ -2071,30 +2071,30 @@
       "id": "faculty-ccbf05d535b4",
       "name": "Шацкая Татьяна Евгеньевна",
       "teacher": "Шацкая Т.Е.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-ccbf05d535b4.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.043009+00:00",
+      "attempted_at": "2026-12-19T18:55:49.117889+00:00",
       "fetched_at": "2026-12-12T03:41:05.086988+00:00"
     },
     {
       "id": "faculty-f62b38246923",
       "name": "Шетлер Игорь Юрьевич",
       "teacher": "Шетлер И.Ю.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f62b38246923.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.087042+00:00",
+      "attempted_at": "2026-12-19T18:55:53.617470+00:00",
       "fetched_at": "2026-12-12T03:41:05.127577+00:00"
     },
     {
       "id": "faculty-7f6cd957201e",
       "name": "Шилова Алла Андреевна",
       "teacher": "Шилова А.А.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.127615+00:00",
+      "attempted_at": "2026-12-19T18:55:56.515077+00:00",
       "fetched_at": "2026-12-12T03:41:05.164993+00:00"
     },
     {
