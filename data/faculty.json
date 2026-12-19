@@ -2004,30 +2004,30 @@
       "id": "faculty-9e033e676817",
       "name": "Черемонцева Ирина Васильевна",
       "teacher": "Черемонцева И.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-9e033e676817.json",
       "groups": {},
-      "attempted_at": "2026-12-11T10:27:11.005063+00:00",
+      "attempted_at": "2026-12-19T08:42:09.300191+00:00",
       "fetched_at": "2026-12-11T10:27:11.047675+00:00"
     },
     {
       "id": "faculty-56f8c3a61d19",
       "name": "Чигирь Полина Павловна",
       "teacher": "Чигирь П.П.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-56f8c3a61d19.json",
       "groups": {},
-      "attempted_at": "2026-12-11T10:27:11.047708+00:00",
+      "attempted_at": "2026-12-19T08:42:13.710330+00:00",
       "fetched_at": "2026-12-11T10:27:11.086494+00:00"
     },
     {
       "id": "faculty-ac23e036bc3e",
       "name": "Чужакова Полина Олеговна",
       "teacher": "Чужакова П.О.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-ac23e036bc3e.json",
       "groups": {},
-      "attempted_at": "2026-12-11T10:27:11.086524+00:00",
+      "attempted_at": "2026-12-19T08:42:16.428910+00:00",
       "fetched_at": "2026-12-11T10:27:11.129554+00:00"
     },
     {
