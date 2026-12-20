@@ -102,30 +102,30 @@
       "id": "faculty-00393e9e4364",
       "name": "Берковиц Александр Владимирович",
       "teacher": "Берковиц А.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-00393e9e4364.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.824684+00:00",
+      "attempted_at": "2026-12-20T20:10:57.152911+00:00",
       "fetched_at": "2026-12-12T03:41:05.867657+00:00"
     },
     {
       "id": "faculty-29f8b3697f67",
       "name": "Бирюкова Татьяна Николаевна",
       "teacher": "Бирюкова Т.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-29f8b3697f67.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.867691+00:00",
+      "attempted_at": "2026-12-20T20:11:01.221430+00:00",
       "fetched_at": "2026-12-12T03:41:05.909561+00:00"
     },
     {
       "id": "faculty-e3efadbcac1c",
       "name": "Большакова Анна Владимировна",
       "teacher": "Большакова А.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-e3efadbcac1c.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.909592+00:00",
+      "attempted_at": "2026-12-20T20:11:03.569678+00:00",
       "fetched_at": "2026-12-12T03:41:05.950547+00:00"
     },
     {
