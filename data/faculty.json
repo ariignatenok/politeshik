@@ -8,17 +8,17 @@
       "id": "faculty-fef89b8bfbf9",
       "name": "Аболецкая Лидия Владимировна",
       "teacher": "Аболецкая Л.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-fef89b8bfbf9.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.488231+00:00",
+      "attempted_at": "2026-12-20T05:44:31.736351+00:00",
       "fetched_at": "2026-12-12T03:41:05.529228+00:00"
     },
     {
       "id": "faculty-3ce882e215c8",
       "name": "Андреев Владимир Александрович",
       "teacher": "Андреев В.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3ce882e215c8.json",
       "groups": {
         "25290907/3111": [
@@ -31,7 +31,7 @@
           "ОПБД"
         ]
       },
-      "attempted_at": "2026-12-12T03:41:05.529271+00:00",
+      "attempted_at": "2026-12-20T05:44:33.852562+00:00",
       "fetched_at": "2026-12-12T03:41:05.572818+00:00"
     },
     {
@@ -2165,10 +2165,10 @@
       "id": "faculty-047d043706bd",
       "name": "Яшкова Надежда Владимировна",
       "teacher": "Яшкова Н.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-047d043706bd.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.446047+00:00",
+      "attempted_at": "2026-12-20T05:44:27.210442+00:00",
       "fetched_at": "2026-12-12T03:41:05.488203+00:00"
     }
   ],
