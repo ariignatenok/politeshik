@@ -2131,34 +2131,34 @@
       "id": "faculty-14764eb0d37b",
       "name": "Юзова Юлия Александровна",
       "teacher": "Юзова Ю.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-14764eb0d37b.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.308045+00:00",
+      "attempted_at": "2026-12-20T00:48:38.673469+00:00",
       "fetched_at": "2026-12-12T03:41:05.352725+00:00"
     },
     {
       "id": "faculty-0db1cfc2eb2a",
       "name": "Юркевич Наталья Викторовна",
       "teacher": "Юркевич Н.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-0db1cfc2eb2a.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.352762+00:00",
+      "attempted_at": "2026-12-20T00:48:42.075482+00:00",
       "fetched_at": "2026-12-12T03:41:05.396397+00:00"
     },
     {
       "id": "faculty-65a1d3c4ffc7",
       "name": "Яценко Анна Ивановна",
       "teacher": "Яценко А.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-65a1d3c4ffc7.json",
       "groups": {
         "23290907/2092": [
           "МДК.01.03 Разработка мобильных приложений"
         ]
       },
-      "attempted_at": "2026-12-12T03:41:05.396456+00:00",
+      "attempted_at": "2026-12-20T00:48:43.881528+00:00",
       "fetched_at": "2026-12-12T03:41:05.446005+00:00"
     },
     {
