@@ -38,34 +38,34 @@
       "id": "faculty-ae1169086001",
       "name": "Андреев Дмитрий Викторович",
       "teacher": "Андреев Д.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-ae1169086001.json",
       "groups": {
         "25290907/1091": [
           "ОСиС"
         ]
       },
-      "attempted_at": "2026-12-12T03:41:05.572863+00:00",
+      "attempted_at": "2026-12-20T11:14:41.301967+00:00",
       "fetched_at": "2026-12-12T03:41:05.614982+00:00"
     },
     {
       "id": "faculty-68d9711e8c64",
       "name": "Антонов Андрей Александрович",
       "teacher": "Антонов А.А.",
-      "status": "awaiting_source",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-68d9711e8c64.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.615014+00:00",
+      "attempted_at": "2026-12-20T11:14:45.671564+00:00",
       "fetched_at": "2026-12-12T03:41:05.652142+00:00"
     },
     {
       "id": "faculty-7cbb895cc502",
       "name": "Ахмадиева Светлана Ахатовна",
       "teacher": "Ахмадиева С.А.",
-      "status": "awaiting_source",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-7cbb895cc502.json",
       "groups": {},
-      "attempted_at": "2026-12-12T03:41:05.652160+00:00",
+      "attempted_at": "2026-12-20T11:14:47.916777+00:00",
       "fetched_at": "2026-12-12T03:41:05.690096+00:00"
     },
     {
