@@ -203,30 +203,30 @@
       "id": "faculty-8d391595fd15",
       "name": "Вакулин Андрей Игоревич",
       "teacher": "Вакулин А.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-8d391595fd15.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:40.881530+00:00",
+      "attempted_at": "2026-12-21T09:47:40.798381+00:00",
       "fetched_at": "2026-12-12T18:59:40.908001+00:00"
     },
     {
       "id": "faculty-97261ab09c98",
       "name": "Варфоломеева Наталья Михайловна",
       "teacher": "Варфоломеева Н.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-97261ab09c98.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:40.908066+00:00",
+      "attempted_at": "2026-12-21T09:47:42.857435+00:00",
       "fetched_at": "2026-12-12T18:59:40.937081+00:00"
     },
     {
       "id": "faculty-d1d8538f5b95",
       "name": "Васильев Андрей Васильевич",
       "teacher": "Васильев А.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-d1d8538f5b95.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:40.937138+00:00",
+      "attempted_at": "2026-12-21T09:47:44.916806+00:00",
       "fetched_at": "2026-12-12T18:59:40.963162+00:00"
     },
     {
