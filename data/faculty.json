@@ -166,7 +166,7 @@
       "id": "faculty-487dfcd45374",
       "name": "Бурмистрова Руслана Дмитриевна",
       "teacher": "Бурмистрова Р.Д.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-487dfcd45374.json",
       "groups": {
         "23290907/2092": [
@@ -176,27 +176,27 @@
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-12-12T18:59:40.802345+00:00",
+      "attempted_at": "2026-12-21T02:44:05.749679+00:00",
       "fetched_at": "2026-12-12T18:59:40.830193+00:00"
     },
     {
       "id": "faculty-30fa65e9fcbe",
       "name": "Буров Владимир Александрович",
       "teacher": "Буров В.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-30fa65e9fcbe.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:40.830280+00:00",
+      "attempted_at": "2026-12-21T02:44:07.680909+00:00",
       "fetched_at": "2026-12-12T18:59:40.857127+00:00"
     },
     {
       "id": "faculty-c6d5f036828d",
       "name": "Бурова Татьяна Евгеньевна",
       "teacher": "Бурова Т.Е.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c6d5f036828d.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:40.857195+00:00",
+      "attempted_at": "2026-12-21T02:44:09.708927+00:00",
       "fetched_at": "2026-12-12T18:59:40.881489+00:00"
     },
     {
