@@ -339,30 +339,30 @@
       "id": "faculty-9fb71d94aee3",
       "name": "Гарифуллина Ирина Алексеевна",
       "teacher": "Гарифуллина И.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-9fb71d94aee3.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.189943+00:00",
+      "attempted_at": "2026-12-22T15:47:50.187130+00:00",
       "fetched_at": "2026-12-12T18:59:41.215381+00:00"
     },
     {
       "id": "faculty-bcae0f6f4765",
       "name": "Герасимова Мария Павловна",
       "teacher": "Герасимова М.П.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-bcae0f6f4765.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.215419+00:00",
+      "attempted_at": "2026-12-22T15:47:53.059800+00:00",
       "fetched_at": "2026-12-12T18:59:41.244093+00:00"
     },
     {
       "id": "faculty-7d49b1437da0",
       "name": "Герчикова Ирина Григорьевна",
       "teacher": "Герчикова И.Г.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-7d49b1437da0.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.244153+00:00",
+      "attempted_at": "2026-12-22T15:47:56.132182+00:00",
       "fetched_at": "2026-12-12T18:59:41.270065+00:00"
     },
     {
