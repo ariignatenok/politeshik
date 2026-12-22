@@ -305,34 +305,34 @@
       "id": "faculty-c26d9b9d2683",
       "name": "Воробьев Константин Владимирович",
       "teacher": "Воробьев К.В.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.121192+00:00",
+      "attempted_at": "2026-12-22T08:03:11.066118+00:00",
       "fetched_at": "2026-12-12T18:59:41.142784+00:00"
     },
     {
       "id": "faculty-44686e30cbe5",
       "name": "Втюрин Роман Леонидович",
       "teacher": "Втюрин Р.Л.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-44686e30cbe5.json",
       "groups": {
         "26290911/3111": [
           "ОСиС"
         ]
       },
-      "attempted_at": "2026-12-12T18:59:41.142796+00:00",
+      "attempted_at": "2026-12-22T08:03:12.850753+00:00",
       "fetched_at": "2026-12-12T18:59:41.166529+00:00"
     },
     {
       "id": "faculty-e29744376a40",
       "name": "Галушкина Ирина Васильевна",
       "teacher": "Галушкина И.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-e29744376a40.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.166559+00:00",
+      "attempted_at": "2026-12-22T08:03:14.638209+00:00",
       "fetched_at": "2026-12-12T18:59:41.189889+00:00"
     },
     {
