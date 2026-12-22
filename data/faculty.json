@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -369,30 +369,30 @@
       "id": "faculty-f3cb5a3f2e21",
       "name": "Глушко Елена Ивановна",
       "teacher": "Глушко Е.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f3cb5a3f2e21.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.270101+00:00",
+      "attempted_at": "2026-12-22T21:05:50.988750+00:00",
       "fetched_at": "2026-12-12T18:59:41.292168+00:00"
     },
     {
       "id": "faculty-837978ce530d",
       "name": "Голованков Денис Владимирович",
       "teacher": "Голованков Д.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-837978ce530d.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.292197+00:00",
+      "attempted_at": "2026-12-22T21:05:53.305987+00:00",
       "fetched_at": "2026-12-12T18:59:41.318994+00:00"
     },
     {
       "id": "faculty-9e3e94fdb0bb",
       "name": "Голощапова Ольга Викторовна",
       "teacher": "Голощапова О.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-9e3e94fdb0bb.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.319047+00:00",
+      "attempted_at": "2026-12-22T21:05:55.468450+00:00",
       "fetched_at": "2026-12-12T18:59:41.346140+00:00"
     },
     {
