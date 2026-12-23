@@ -429,30 +429,30 @@
       "id": "faculty-6e270f05fe31",
       "name": "Горбанёва Юлия Сергеевна",
       "teacher": "Горбанёва Ю.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-6e270f05fe31.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.584811+00:00",
+      "attempted_at": "2026-12-23T07:23:04.988969+00:00",
       "fetched_at": "2026-12-13T07:57:04.613135+00:00"
     },
     {
       "id": "faculty-4fd77fbde780",
       "name": "Грауэр Лидия Вальтеровна",
       "teacher": "Грауэр Л.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-4fd77fbde780.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.613159+00:00",
+      "attempted_at": "2026-12-23T07:23:06.621917+00:00",
       "fetched_at": "2026-12-13T07:57:04.643509+00:00"
     },
     {
       "id": "faculty-5fe93d0edf6b",
       "name": "Григорьева Надежда Геннадьевна",
       "teacher": "Григорьева Н.Г.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-5fe93d0edf6b.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.643541+00:00",
+      "attempted_at": "2026-12-23T07:23:08.576979+00:00",
       "fetched_at": "2026-12-13T07:57:04.675401+00:00"
     },
     {
