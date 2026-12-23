@@ -459,27 +459,27 @@
       "id": "faculty-5b67a14e45c6",
       "name": "Гроза Мария Михайловна",
       "teacher": "Гроза М.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-5b67a14e45c6.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.675430+00:00",
+      "attempted_at": "2026-12-23T15:08:53.440056+00:00",
       "fetched_at": "2026-12-13T07:57:04.706457+00:00"
     },
     {
       "id": "faculty-1ff9e36f4d31",
       "name": "Груничев Вячеслав Владимирович",
       "teacher": "Груничев В.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-1ff9e36f4d31.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.706493+00:00",
+      "attempted_at": "2026-12-23T15:08:55.495803+00:00",
       "fetched_at": "2026-12-13T07:57:04.741513+00:00"
     },
     {
       "id": "faculty-31792c9f05c0",
       "name": "Гусарова Марина Николаевна",
       "teacher": "Гусарова М.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-31792c9f05c0.json",
       "groups": {
         "24290907/2092": [
@@ -492,7 +492,7 @@
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-12-13T07:57:04.741555+00:00",
+      "attempted_at": "2026-12-23T15:08:58.612379+00:00",
       "fetched_at": "2026-12-13T07:57:04.771621+00:00"
     },
     {
