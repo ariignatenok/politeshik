@@ -499,17 +499,17 @@
       "id": "faculty-dd8abb4184e4",
       "name": "Давыдов Сергей Николаевич",
       "teacher": "Давыдов С.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-dd8abb4184e4.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.771651+00:00",
+      "attempted_at": "2026-12-23T20:46:49.002739+00:00",
       "fetched_at": "2026-12-13T07:57:04.798476+00:00"
     },
     {
       "id": "faculty-0a3d15424267",
       "name": "Данилова Ольга Сергеевна",
       "teacher": "Данилова О.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-0a3d15424267.json",
       "groups": {
         "25290909/3091": [
@@ -521,17 +521,17 @@
           "ИТ в ПД лр"
         ]
       },
-      "attempted_at": "2026-12-13T07:57:04.798500+00:00",
+      "attempted_at": "2026-12-23T20:46:51.189267+00:00",
       "fetched_at": "2026-12-13T07:57:04.829322+00:00"
     },
     {
       "id": "faculty-cc1d7a6b9738",
       "name": "Дебич Максим Владимирович",
       "teacher": "Дебич М.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-cc1d7a6b9738.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.829363+00:00",
+      "attempted_at": "2026-12-23T20:46:53.541362+00:00",
       "fetched_at": "2026-12-13T07:57:04.857911+00:00"
     },
     {
