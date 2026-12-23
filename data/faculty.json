@@ -399,30 +399,30 @@
       "id": "faculty-7c6b89253572",
       "name": "Голубев Дэнис Михайлович",
       "teacher": "Голубев Д.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-7c6b89253572.json",
       "groups": {},
-      "attempted_at": "2026-12-12T18:59:41.346183+00:00",
+      "attempted_at": "2026-12-23T01:17:34.032571+00:00",
       "fetched_at": "2026-12-12T18:59:41.374635+00:00"
     },
     {
       "id": "faculty-f71f18623a9a",
       "name": "Голубенко Елена Борисовна",
       "teacher": "Голубенко Е.Б.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-13T07:56:57.947387+00:00",
+      "attempted_at": "2026-12-23T01:17:37.212095+00:00",
       "fetched_at": "2026-12-13T07:57:04.554903+00:00"
     },
     {
       "id": "faculty-976c389d62b3",
       "name": "Голубенко Наталья Олеговна",
       "teacher": "Голубенко Н.О.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-976c389d62b3.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.554936+00:00",
+      "attempted_at": "2026-12-23T01:17:39.471967+00:00",
       "fetched_at": "2026-12-13T07:57:04.584785+00:00"
     },
     {
