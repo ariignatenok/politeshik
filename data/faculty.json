@@ -605,17 +605,17 @@
       "id": "faculty-0059b4806d40",
       "name": "Егорова Ксения Александровна",
       "teacher": "Егорова К.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-0059b4806d40.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:05.037019+00:00",
+      "attempted_at": "2026-12-24T14:57:15.756364+00:00",
       "fetched_at": "2026-12-13T07:57:05.067772+00:00"
     },
     {
       "id": "faculty-9d82521c1ce8",
       "name": "Ежов Евгений Игоревич",
       "teacher": "Ежов Е.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-9d82521c1ce8.json",
       "groups": {
         "24290907/2092": [
@@ -625,17 +625,17 @@
           "ТВиМС"
         ]
       },
-      "attempted_at": "2026-12-13T07:57:05.067840+00:00",
+      "attempted_at": "2026-12-24T14:57:17.380165+00:00",
       "fetched_at": "2026-12-13T07:57:05.096827+00:00"
     },
     {
       "id": "faculty-3694ec38c045",
       "name": "Ефимова-Сойни Елена Абрамовна",
       "teacher": "Ефимова-Сойни Е.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3694ec38c045.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:05.096891+00:00",
+      "attempted_at": "2026-12-24T14:57:19.482296+00:00",
       "fetched_at": "2026-12-13T07:57:05.128614+00:00"
     },
     {
