@@ -575,30 +575,30 @@
       "id": "faculty-697d78220946",
       "name": "Денисов Георгий Евгеньевич",
       "teacher": "Денисов Г.Е.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.948911+00:00",
+      "attempted_at": "2026-12-24T07:19:50.200413+00:00",
       "fetched_at": "2026-12-13T07:57:04.974992+00:00"
     },
     {
       "id": "faculty-04a1aadf5375",
       "name": "Дубейко Полина Сергеевна",
       "teacher": "Дубейко П.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-04a1aadf5375.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:04.975013+00:00",
+      "attempted_at": "2026-12-24T07:19:52.480159+00:00",
       "fetched_at": "2026-12-13T07:57:05.006488+00:00"
     },
     {
       "id": "faculty-892409579740",
       "name": "Евстигнеев Андрей Борисович",
       "teacher": "Евстигнеев А.Б.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-892409579740.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:05.006567+00:00",
+      "attempted_at": "2026-12-24T07:19:55.167194+00:00",
       "fetched_at": "2026-12-13T07:57:05.036947+00:00"
     },
     {
