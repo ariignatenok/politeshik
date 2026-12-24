@@ -642,27 +642,27 @@
       "id": "faculty-505e6c6a1bcf",
       "name": "Жеребчевская Екатерина Евгеньевна",
       "teacher": "Жеребчевская Е.Е.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-505e6c6a1bcf.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:05.128696+00:00",
+      "attempted_at": "2026-12-24T20:34:30.821587+00:00",
       "fetched_at": "2026-12-13T07:57:05.160851+00:00"
     },
     {
       "id": "faculty-5c51f385d1e0",
       "name": "Жукова Александра Михайловна",
       "teacher": "Жукова А.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-5c51f385d1e0.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:05.160949+00:00",
+      "attempted_at": "2026-12-24T20:34:33.394048+00:00",
       "fetched_at": "2026-12-13T07:57:05.189085+00:00"
     },
     {
       "id": "faculty-da4b3753143f",
       "name": "Журавлева Ольга Алексеевна",
       "teacher": "Журавлева О.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-da4b3753143f.json",
       "groups": {
         "23290907/2092": [
@@ -672,7 +672,7 @@
           "ОАП"
         ]
       },
-      "attempted_at": "2026-12-13T07:57:05.189134+00:00",
+      "attempted_at": "2026-12-24T20:34:35.597337+00:00",
       "fetched_at": "2026-12-13T07:57:05.221653+00:00"
     },
     {
