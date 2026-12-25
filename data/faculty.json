@@ -788,34 +788,34 @@
       "id": "faculty-d50e575fd99c",
       "name": "Киреенко Ксения Николаевна",
       "teacher": "Киреенко К.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-d50e575fd99c.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:39.997619+00:00",
+      "attempted_at": "2026-12-25T20:15:58.810910+00:00",
       "fetched_at": "2026-12-13T23:43:40.032622+00:00"
     },
     {
       "id": "faculty-0e14e15cf3d5",
       "name": "Киселева Дарья Александровна",
       "teacher": "Киселева Д.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-0e14e15cf3d5.json",
       "groups": {
         "26290911/3111": [
           "История России"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:40.032657+00:00",
+      "attempted_at": "2026-12-25T20:16:00.989569+00:00",
       "fetched_at": "2026-12-13T23:43:40.063162+00:00"
     },
     {
       "id": "faculty-376b688a1992",
       "name": "Кобахидзе Натела Паатаевна",
       "teacher": "Кобахидзе Н.П.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.063190+00:00",
+      "attempted_at": "2026-12-25T20:16:03.179550+00:00",
       "fetched_at": "2026-12-13T23:43:40.089478+00:00"
     },
     {
