@@ -747,7 +747,7 @@
       "id": "faculty-564e44d489d2",
       "name": "Игнатьев Евгений Александрович",
       "teacher": "Игнатьев Е.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-564e44d489d2.json",
       "groups": {
         "25290907/1091": [
@@ -757,31 +757,31 @@
           "Архитектура аппаратных средств"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:39.897235+00:00",
+      "attempted_at": "2026-12-25T14:42:55.768169+00:00",
       "fetched_at": "2026-12-13T23:43:39.933818+00:00"
     },
     {
       "id": "faculty-d5393280cf21",
       "name": "Ильин Юрий Петрович",
       "teacher": "Ильин Ю.П.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-d5393280cf21.json",
       "groups": {
         "24290907/2092": [
           "МДК.01.01 Разработка программных модулей"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:39.933856+00:00",
+      "attempted_at": "2026-12-25T14:42:57.887381+00:00",
       "fetched_at": "2026-12-13T23:43:39.963594+00:00"
     },
     {
       "id": "faculty-1d2021b0b92c",
       "name": "Казаков Дмитрий Николаевич",
       "teacher": "Казаков Д.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-1d2021b0b92c.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:39.963619+00:00",
+      "attempted_at": "2026-12-25T14:42:59.741173+00:00",
       "fetched_at": "2026-12-13T23:43:39.997585+00:00"
     },
     {
