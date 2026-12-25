@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24",
+  "checked_at": "2026-12-25",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -679,38 +679,38 @@
       "id": "faculty-8a73e464686d",
       "name": "Зацепина Наталья Денисовна",
       "teacher": "Зацепина Н.Д.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-8a73e464686d.json",
       "groups": {},
-      "attempted_at": "2026-12-13T07:57:05.221743+00:00",
+      "attempted_at": "2026-12-25T00:40:36.855965+00:00",
       "fetched_at": "2026-12-13T07:57:05.250690+00:00"
     },
     {
       "id": "faculty-db07bc37eb0d",
       "name": "Зернова Елена Николаевна",
       "teacher": "Зернова Е.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-db07bc37eb0d.json",
       "groups": {
         "23290907/2092": [
           "МДК.02.03 Мат. моделирование"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:32.625117+00:00",
+      "attempted_at": "2026-12-25T00:40:39.429756+00:00",
       "fetched_at": "2026-12-13T23:43:39.757304+00:00"
     },
     {
       "id": "faculty-8bff3af2c46c",
       "name": "Зубарев Алексей Алексеевич",
       "teacher": "Зубарев А.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-8bff3af2c46c.json",
       "groups": {
         "25290909/3091": [
           "История России"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:39.757371+00:00",
+      "attempted_at": "2026-12-25T00:40:41.139537+00:00",
       "fetched_at": "2026-12-13T23:43:39.790521+00:00"
     },
     {
