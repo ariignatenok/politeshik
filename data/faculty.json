@@ -717,30 +717,30 @@
       "id": "faculty-c0415f4c6d7f",
       "name": "Зыблев Василий Александрович",
       "teacher": "Зыблев В.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c0415f4c6d7f.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:39.790563+00:00",
+      "attempted_at": "2026-12-25T07:05:44.922153+00:00",
       "fetched_at": "2026-12-13T23:43:39.822466+00:00"
     },
     {
       "id": "faculty-cc24a3d5ec0e",
       "name": "Иванова Дарья Васильевна",
       "teacher": "Иванова Д.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-cc24a3d5ec0e.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:39.822498+00:00",
+      "attempted_at": "2026-12-25T07:05:46.301917+00:00",
       "fetched_at": "2026-12-13T23:43:39.857128+00:00"
     },
     {
       "id": "faculty-95fe46e97169",
       "name": "Ивашкова Надежда Александровна",
       "teacher": "Ивашкова Н.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-95fe46e97169.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:39.857168+00:00",
+      "attempted_at": "2026-12-25T07:05:48.120091+00:00",
       "fetched_at": "2026-12-13T23:43:39.897189+00:00"
     },
     {
