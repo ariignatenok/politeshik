@@ -889,17 +889,17 @@
       "id": "faculty-cb2277eba71a",
       "name": "Краснобрыжева Юлия Сергеевна",
       "teacher": "Краснобрыжева Ю.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-cb2277eba71a.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.277299+00:00",
+      "attempted_at": "2026-12-26T13:27:13.968457+00:00",
       "fetched_at": "2026-12-13T23:43:40.311297+00:00"
     },
     {
       "id": "faculty-90d926210371",
       "name": "Краснопёрова Алина Денисовна",
       "teacher": "Краснопёрова А.Д.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-90d926210371.json",
       "groups": {
         "25290907/1091": [
@@ -912,17 +912,17 @@
           "Управление ИТ-проектами"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:40.311330+00:00",
+      "attempted_at": "2026-12-26T13:27:16.212391+00:00",
       "fetched_at": "2026-12-13T23:43:40.345214+00:00"
     },
     {
       "id": "faculty-d74850bf5f88",
       "name": "Кротова Лариса Алексеевна",
       "teacher": "Кротова Л.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-d74850bf5f88.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.345248+00:00",
+      "attempted_at": "2026-12-26T13:27:18.327419+00:00",
       "fetched_at": "2026-12-13T23:43:40.379465+00:00"
     },
     {
