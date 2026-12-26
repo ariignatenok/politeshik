@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25",
+  "checked_at": "2026-12-26",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -822,30 +822,30 @@
       "id": "faculty-9ca49d11c704",
       "name": "Коверина Нина Михайловна",
       "teacher": "Коверина Н.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-9ca49d11c704.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.089489+00:00",
+      "attempted_at": "2026-12-26T00:14:47.472989+00:00",
       "fetched_at": "2026-12-13T23:43:40.119339+00:00"
     },
     {
       "id": "faculty-3157d1358a43",
       "name": "Коннова Арина Евгеньевна",
       "teacher": "Коннова А.Е.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3157d1358a43.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.119365+00:00",
+      "attempted_at": "2026-12-26T00:14:49.342481+00:00",
       "fetched_at": "2026-12-13T23:43:40.150489+00:00"
     },
     {
       "id": "faculty-3380bd4d5460",
       "name": "Корнеева Татьяна Алексеевна",
       "teacher": "Корнеева Т.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3380bd4d5460.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.150518+00:00",
+      "attempted_at": "2026-12-26T00:14:51.641591+00:00",
       "fetched_at": "2026-12-13T23:43:40.180062+00:00"
     },
     {
