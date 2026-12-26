@@ -929,34 +929,34 @@
       "id": "faculty-9902ce72edbd",
       "name": "Круглов Алексей Александрович",
       "teacher": "Круглов А.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-9902ce72edbd.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.379500+00:00",
+      "attempted_at": "2026-12-26T18:19:05.965939+00:00",
       "fetched_at": "2026-12-13T23:43:40.412541+00:00"
     },
     {
       "id": "faculty-5da8672d9e47",
       "name": "Кудайбергенова Марина Ивановна",
       "teacher": "Кудайбергенова М.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-5da8672d9e47.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.412572+00:00",
+      "attempted_at": "2026-12-26T18:19:07.759667+00:00",
       "fetched_at": "2026-12-13T23:43:40.443666+00:00"
     },
     {
       "id": "faculty-61a2d84bbbee",
       "name": "Кудрявцева Елена Владимировна",
       "teacher": "Кудрявцева Е.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-61a2d84bbbee.json",
       "groups": {
         "25290909/3091": [
           "ЭВМ"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:40.443725+00:00",
+      "attempted_at": "2026-12-26T18:19:09.862584+00:00",
       "fetched_at": "2026-12-13T23:43:40.473113+00:00"
     },
     {
