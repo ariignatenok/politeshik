@@ -852,27 +852,27 @@
       "id": "faculty-70eb4398be9b",
       "name": "Коровкина Наталья Михайловна",
       "teacher": "Коровкина Н.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-70eb4398be9b.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.180086+00:00",
+      "attempted_at": "2026-12-26T06:14:26.350666+00:00",
       "fetched_at": "2026-12-13T23:43:40.212591+00:00"
     },
     {
       "id": "faculty-18154fecd383",
       "name": "Коротышева Людмила Брониславовна",
       "teacher": "Коротышева Л.Б.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-18154fecd383.json",
       "groups": {},
-      "attempted_at": "2026-12-13T23:43:40.212626+00:00",
+      "attempted_at": "2026-12-26T06:14:28.508476+00:00",
       "fetched_at": "2026-12-13T23:43:40.245597+00:00"
     },
     {
       "id": "faculty-a3a54eb58c98",
       "name": "Костин Юрий Николаевич",
       "teacher": "Костин Ю.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-a3a54eb58c98.json",
       "groups": {
         "23290907/2092": [
@@ -882,7 +882,7 @@
           "Компьютерные сети"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:40.245631+00:00",
+      "attempted_at": "2026-12-26T06:14:30.945938+00:00",
       "fetched_at": "2026-12-13T23:43:40.277263+00:00"
     },
     {
