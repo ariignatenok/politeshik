@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26",
+  "checked_at": "2026-12-27",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -963,38 +963,38 @@
       "id": "faculty-7be8ccfae298",
       "name": "Кузнецова Лиана Ивановна",
       "teacher": "Кузнецова Л.И.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-7be8ccfae298.json",
       "groups": {
         "25290909/3091": [
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-12-13T23:43:40.473138+00:00",
+      "attempted_at": "2026-12-26T22:06:10.366971+00:00",
       "fetched_at": "2026-12-13T23:43:40.506049+00:00"
     },
     {
       "id": "faculty-b213b638dba2",
       "name": "Кузьмичев Виталий Валерьевич",
       "teacher": "Кузьмичев В.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-b213b638dba2.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:02.608313+00:00",
+      "attempted_at": "2026-12-26T22:06:12.470419+00:00",
       "fetched_at": "2026-12-14T11:03:09.813262+00:00"
     },
     {
       "id": "faculty-378d62525c55",
       "name": "Кулакова Диана Маратовна",
       "teacher": "Кулакова Д.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-378d62525c55.json",
       "groups": {
         "25290907/1091": [
           "УП.04.01 Учебная практика"
         ]
       },
-      "attempted_at": "2026-12-14T11:03:09.813311+00:00",
+      "attempted_at": "2026-12-26T22:06:14.284951+00:00",
       "fetched_at": "2026-12-14T11:03:09.838231+00:00"
     },
     {
