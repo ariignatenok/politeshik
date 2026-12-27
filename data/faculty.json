@@ -1102,34 +1102,34 @@
       "id": "faculty-f6378254c6d1",
       "name": "Лужковский Андрей Викторович",
       "teacher": "Лужковский А.В.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.046143+00:00",
+      "attempted_at": "2026-12-27T19:16:23.890004+00:00",
       "fetched_at": "2026-12-14T11:03:10.064597+00:00"
     },
     {
       "id": "faculty-e9b8a69943a2",
       "name": "Лысикова Александра Владимировна",
       "teacher": "Лысикова А.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-e9b8a69943a2.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.064608+00:00",
+      "attempted_at": "2026-12-27T19:16:25.946508+00:00",
       "fetched_at": "2026-12-14T11:03:10.085711+00:00"
     },
     {
       "id": "faculty-a74a84123f7c",
       "name": "Любицкая Екатерина Кирилловна",
       "teacher": "Любицкая Е.К.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-a74a84123f7c.json",
       "groups": {
         "26290911/3111": [
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-12-14T11:03:10.085736+00:00",
+      "attempted_at": "2026-12-27T19:16:27.739156+00:00",
       "fetched_at": "2026-12-14T11:03:10.108865+00:00"
     },
     {
