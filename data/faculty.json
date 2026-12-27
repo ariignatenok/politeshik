@@ -1001,17 +1001,17 @@
       "id": "faculty-9da93e44ddb6",
       "name": "Куликов Иван Андреевич",
       "teacher": "Куликов И.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-9da93e44ddb6.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:09.838274+00:00",
+      "attempted_at": "2026-12-27T01:27:18.873649+00:00",
       "fetched_at": "2026-12-14T11:03:09.861753+00:00"
     },
     {
       "id": "faculty-5193b5223adc",
       "name": "Курылева Анастасия Александровна",
       "teacher": "Курылева А.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-5193b5223adc.json",
       "groups": {
         "23290907/2092": [
@@ -1021,17 +1021,17 @@
           "ИТ лр"
         ]
       },
-      "attempted_at": "2026-12-14T11:03:09.861784+00:00",
+      "attempted_at": "2026-12-27T01:27:20.467700+00:00",
       "fetched_at": "2026-12-14T11:03:09.890364+00:00"
     },
     {
       "id": "faculty-bf310b6cf943",
       "name": "Кухаренкова Надежда Алексеевна",
       "teacher": "Кухаренкова Н.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-bf310b6cf943.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:09.890416+00:00",
+      "attempted_at": "2026-12-27T01:27:21.922373+00:00",
       "fetched_at": "2026-12-14T11:03:09.911846+00:00"
     },
     {
