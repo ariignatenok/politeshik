@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27",
+  "checked_at": "2026-12-28",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1136,34 +1136,34 @@
       "id": "faculty-1bf3af964d65",
       "name": "Лявданская Елена Викторовна",
       "teacher": "Лявданская Е.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-1bf3af964d65.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.108896+00:00",
+      "attempted_at": "2026-12-27T22:58:14.098134+00:00",
       "fetched_at": "2026-12-14T11:03:10.134290+00:00"
     },
     {
       "id": "faculty-87486acd5b71",
       "name": "Мадаев Рашид Арсланбегович",
       "teacher": "Мадаев Р.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-87486acd5b71.json",
       "groups": {
         "25290909/3091": [
           "Физ. культура"
         ]
       },
-      "attempted_at": "2026-12-14T11:03:10.134328+00:00",
+      "attempted_at": "2026-12-27T22:58:15.976896+00:00",
       "fetched_at": "2026-12-14T11:03:10.155660+00:00"
     },
     {
       "id": "faculty-f650b2f43d0c",
       "name": "Малькова Елена Тимофеевна",
       "teacher": "Малькова Е.Т.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f650b2f43d0c.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.155686+00:00",
+      "attempted_at": "2026-12-27T22:58:18.033630+00:00",
       "fetched_at": "2026-12-14T11:03:10.176952+00:00"
     },
     {
