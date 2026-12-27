@@ -1038,30 +1038,30 @@
       "id": "faculty-3be55939e31f",
       "name": "Кучеренко Наталья Леонидовна",
       "teacher": "Кучеренко Н.Л.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3be55939e31f.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:09.911869+00:00",
+      "attempted_at": "2026-12-27T07:44:07.951012+00:00",
       "fetched_at": "2026-12-14T11:03:09.936281+00:00"
     },
     {
       "id": "faculty-233395355ab5",
       "name": "Кялина Екатерина Михайловна",
       "teacher": "Кялина Е.М.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-233395355ab5.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:09.936317+00:00",
+      "attempted_at": "2026-12-27T07:44:09.884612+00:00",
       "fetched_at": "2026-12-14T11:03:09.957945+00:00"
     },
     {
       "id": "faculty-349017df5203",
       "name": "Лаврентьева Ольга Геворговна",
       "teacher": "Лаврентьева О.Г.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-349017df5203.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:09.957970+00:00",
+      "attempted_at": "2026-12-27T07:44:11.988275+00:00",
       "fetched_at": "2026-12-14T11:03:09.978557+00:00"
     },
     {
