@@ -1068,34 +1068,34 @@
       "id": "faculty-bc821b0a3ad8",
       "name": "Латровкин Алексей Александрович",
       "teacher": "Латровкин А.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-bc821b0a3ad8.json",
       "groups": {
         "25290907/1091": [
           "МДК.07.01 Оператор беспилотных авиационных систем"
         ]
       },
-      "attempted_at": "2026-12-14T11:03:09.978579+00:00",
+      "attempted_at": "2026-12-27T14:51:53.283804+00:00",
       "fetched_at": "2026-12-14T11:03:09.999075+00:00"
     },
     {
       "id": "faculty-d925af77e6b5",
       "name": "Леленкова Елена Николаевна",
       "teacher": "Леленкова Е.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-d925af77e6b5.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:09.999094+00:00",
+      "attempted_at": "2026-12-27T14:51:55.784555+00:00",
       "fetched_at": "2026-12-14T11:03:10.028383+00:00"
     },
     {
       "id": "faculty-6e109835c5b3",
       "name": "Линева Евгения Викторовна",
       "teacher": "Линева Е.В.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.028445+00:00",
+      "attempted_at": "2026-12-27T14:51:59.851633+00:00",
       "fetched_at": "2026-12-14T11:03:10.046130+00:00"
     },
     {
