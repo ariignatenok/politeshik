@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28",
+  "checked_at": "2026-12-29",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1235,34 +1235,34 @@
       "id": "faculty-29469a3b9ba9",
       "name": "Матвеева Юлия Аникториевна",
       "teacher": "Матвеева Ю.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-29469a3b9ba9.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.296448+00:00",
+      "attempted_at": "2026-12-28T21:05:14.825101+00:00",
       "fetched_at": "2026-12-14T11:03:10.319103+00:00"
     },
     {
       "id": "faculty-f85890a8a60c",
       "name": "Медведева Евгения Евгеньевна",
       "teacher": "Медведева Е.Е.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f85890a8a60c.json",
       "groups": {
         "25290907/1091": [
           "ОПБД"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:31.173527+00:00",
+      "attempted_at": "2026-12-28T21:05:16.597794+00:00",
       "fetched_at": "2026-12-15T08:32:37.984214+00:00"
     },
     {
       "id": "faculty-77a21bd98518",
       "name": "Медведева Ольга Владимировна",
       "teacher": "Медведева О.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-77a21bd98518.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:37.984254+00:00",
+      "attempted_at": "2026-12-28T21:05:18.572417+00:00",
       "fetched_at": "2026-12-15T08:32:38.004761+00:00"
     },
     {
