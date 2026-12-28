@@ -1170,30 +1170,30 @@
       "id": "faculty-2a15890c06c3",
       "name": "Маньшина Александра Вадимовна",
       "teacher": "Маньшина А.В.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.176977+00:00",
+      "attempted_at": "2026-12-28T02:46:39.875452+00:00",
       "fetched_at": "2026-12-14T11:03:10.194983+00:00"
     },
     {
       "id": "faculty-f27546a1721b",
       "name": "Маркова Ольга Николаевна",
       "teacher": "Маркова О.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f27546a1721b.json",
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.194994+00:00",
+      "attempted_at": "2026-12-28T02:46:42.097594+00:00",
       "fetched_at": "2026-12-14T11:03:10.213548+00:00"
     },
     {
       "id": "faculty-d913a63af0ce",
       "name": "Масимова Евгения Гаврииловна",
       "teacher": "Масимова Е.Г.",
-      "status": "awaiting_source",
+      "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-14T11:03:10.213565+00:00",
+      "attempted_at": "2026-12-28T02:46:44.159234+00:00",
       "fetched_at": "2026-12-14T11:03:10.231605+00:00"
     },
     {
