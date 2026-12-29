@@ -1269,34 +1269,34 @@
       "id": "faculty-8882c5308fbe",
       "name": "Меньшиков Игорь Георгиевич",
       "teacher": "Меньшиков И.Г.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-8882c5308fbe.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.004838+00:00",
+      "attempted_at": "2026-12-29T03:38:31.437156+00:00",
       "fetched_at": "2026-12-15T08:32:38.026843+00:00"
     },
     {
       "id": "faculty-2b0f4c4004a8",
       "name": "Михайловская Виктория Валерьевна",
       "teacher": "Михайловская В.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-2b0f4c4004a8.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.026919+00:00",
+      "attempted_at": "2026-12-29T03:38:33.882037+00:00",
       "fetched_at": "2026-12-15T08:32:38.048252+00:00"
     },
     {
       "id": "faculty-3ba58257825a",
       "name": "Молькова Лолита Юрьевна",
       "teacher": "Молькова Л.Ю.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3ba58257825a.json",
       "groups": {
         "25290907/1091": [
           "ОАП"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.048312+00:00",
+      "attempted_at": "2026-12-29T03:38:36.016669+00:00",
       "fetched_at": "2026-12-15T08:32:38.069569+00:00"
     },
     {
