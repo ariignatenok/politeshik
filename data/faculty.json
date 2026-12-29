@@ -1350,7 +1350,7 @@
       "id": "faculty-f72122972383",
       "name": "Назаров Денис Александрович",
       "teacher": "Назаров Д.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f72122972383.json",
       "groups": {
         "24290907/2092": [
@@ -1360,31 +1360,31 @@
           "Психология общения"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.135095+00:00",
+      "attempted_at": "2026-12-29T19:15:13.785392+00:00",
       "fetched_at": "2026-12-15T08:32:38.154558+00:00"
     },
     {
       "id": "faculty-f01395cdd5e0",
       "name": "Назаров Сергей Юрьевич",
       "teacher": "Назаров С.Ю.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f01395cdd5e0.json",
       "groups": {
         "25290907/1091": [
           "БЖД"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.154604+00:00",
+      "attempted_at": "2026-12-29T19:15:16.799701+00:00",
       "fetched_at": "2026-12-15T08:32:38.171744+00:00"
     },
     {
       "id": "faculty-4c9a96cf95ce",
       "name": "Нестеренок Вадим Владимирович",
       "teacher": "Нестеренок В.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-4c9a96cf95ce.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.171770+00:00",
+      "attempted_at": "2026-12-29T19:15:19.350835+00:00",
       "fetched_at": "2026-12-15T08:32:38.189609+00:00"
     },
     {
