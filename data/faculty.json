@@ -1303,7 +1303,7 @@
       "id": "faculty-e873dedba45e",
       "name": "Моторина Елена Львовна",
       "teacher": "Моторина Е.Л.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-e873dedba45e.json",
       "groups": {
         "23290907/2092": [
@@ -1313,24 +1313,24 @@
           "Физ. культура"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.069614+00:00",
+      "attempted_at": "2026-12-29T11:45:23.990819+00:00",
       "fetched_at": "2026-12-15T08:32:38.091019+00:00"
     },
     {
       "id": "faculty-049acfaa4f21",
       "name": "Мукбиль Мансур Хассан Мухаммад",
       "teacher": "Мукбиль Мансур Хассан Мухаммад",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-049acfaa4f21.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.091081+00:00",
+      "attempted_at": "2026-12-29T11:45:25.962872+00:00",
       "fetched_at": "2026-12-15T08:32:38.111856+00:00"
     },
     {
       "id": "faculty-3c7319fda0f2",
       "name": "Муравьева Юлия Александровна",
       "teacher": "Муравьева Ю.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3c7319fda0f2.json",
       "groups": {
         "25290907/1091": [
@@ -1343,7 +1343,7 @@
           "ДМ с ЭМЛ"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.111884+00:00",
+      "attempted_at": "2026-12-29T11:45:27.789166+00:00",
       "fetched_at": "2026-12-15T08:32:38.135003+00:00"
     },
     {
