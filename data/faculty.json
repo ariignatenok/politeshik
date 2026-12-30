@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30",
+  "checked_at": "2026-12-31",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1499,7 +1499,7 @@
       "id": "faculty-7aa81fc8312f",
       "name": "Петрова Светлана Николаевна",
       "teacher": "Петрова С.Н.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-7aa81fc8312f.json",
       "groups": {
         "24290907/2092": [
@@ -1509,27 +1509,27 @@
           "Физ. культура"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.385037+00:00",
+      "attempted_at": "2026-12-30T21:38:25.046599+00:00",
       "fetched_at": "2026-12-15T08:32:38.405956+00:00"
     },
     {
       "id": "faculty-46c9c9858378",
       "name": "Печковский Александр Владимирович",
       "teacher": "Печковский А.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-46c9c9858378.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.406007+00:00",
+      "attempted_at": "2026-12-30T21:38:27.371064+00:00",
       "fetched_at": "2026-12-15T08:32:38.426941+00:00"
     },
     {
       "id": "faculty-3889dbe5a6dd",
       "name": "Пиштокова Татьяна Романовна",
       "teacher": "Пиштокова Т.Р.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-3889dbe5a6dd.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.426981+00:00",
+      "attempted_at": "2026-12-30T21:38:30.726756+00:00",
       "fetched_at": "2026-12-15T08:32:38.446048+00:00"
     },
     {
