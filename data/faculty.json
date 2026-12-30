@@ -1458,17 +1458,17 @@
       "id": "faculty-0a744e3c555e",
       "name": "Павлова Елена Геннадьевна",
       "teacher": "Павлова Е.Г.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-0a744e3c555e.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.323047+00:00",
+      "attempted_at": "2026-12-30T15:31:25.752264+00:00",
       "fetched_at": "2026-12-15T08:32:38.340243+00:00"
     },
     {
       "id": "faculty-ae2fa48b91f9",
       "name": "Панченко Михаил Станиславович",
       "teacher": "Панченко М.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-ae2fa48b91f9.json",
       "groups": {
         "24290907/2092": [
@@ -1478,21 +1478,21 @@
           "Програм. в 1С:Предпр. 8"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.340268+00:00",
+      "attempted_at": "2026-12-30T15:31:28.343039+00:00",
       "fetched_at": "2026-12-15T08:32:38.362282+00:00"
     },
     {
       "id": "faculty-7fcb23eb3eee",
       "name": "Панченко Яна Александровна",
       "teacher": "Панченко Я.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-7fcb23eb3eee.json",
       "groups": {
         "25290907/1091": [
           "УП.04.01 Учебная практика"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.362332+00:00",
+      "attempted_at": "2026-12-30T15:31:30.870259+00:00",
       "fetched_at": "2026-12-15T08:32:38.384963+00:00"
     },
     {
