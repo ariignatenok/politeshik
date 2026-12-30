@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29",
+  "checked_at": "2026-12-30",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1391,30 +1391,30 @@
       "id": "faculty-93810ba1770f",
       "name": "Никитина Екатерина Сергеевна",
       "teacher": "Никитина Е.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-93810ba1770f.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.189635+00:00",
+      "attempted_at": "2026-12-30T00:49:22.158963+00:00",
       "fetched_at": "2026-12-15T08:32:38.211859+00:00"
     },
     {
       "id": "faculty-10e21641a19c",
       "name": "Никольский Валентин Валентинович",
       "teacher": "Никольский В.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-10e21641a19c.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.211938+00:00",
+      "attempted_at": "2026-12-30T00:49:23.759381+00:00",
       "fetched_at": "2026-12-15T08:32:38.231054+00:00"
     },
     {
       "id": "faculty-bde84e497bec",
       "name": "Нургалиева Елена Александровна",
       "teacher": "Нургалиева Е.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-bde84e497bec.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.231098+00:00",
+      "attempted_at": "2026-12-30T00:49:25.249003+00:00",
       "fetched_at": "2026-12-15T08:32:38.253143+00:00"
     },
     {
