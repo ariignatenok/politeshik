@@ -1421,17 +1421,17 @@
       "id": "faculty-c4090c1b5041",
       "name": "Окунева Жанна Анатольевна",
       "teacher": "Окунева Ж.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c4090c1b5041.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.253238+00:00",
+      "attempted_at": "2026-12-30T07:24:39.702030+00:00",
       "fetched_at": "2026-12-15T08:32:38.278424+00:00"
     },
     {
       "id": "faculty-d4bc1b1889da",
       "name": "Ольнев Александр Александрович",
       "teacher": "Ольнев А.А.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-d4bc1b1889da.json",
       "groups": {
         "25290907/1091": [
@@ -1441,17 +1441,17 @@
           "Компьютерные сети"
         ]
       },
-      "attempted_at": "2026-12-15T08:32:38.278539+00:00",
+      "attempted_at": "2026-12-30T07:24:41.576600+00:00",
       "fetched_at": "2026-12-15T08:32:38.303552+00:00"
     },
     {
       "id": "faculty-5fcdf5c0dc2e",
       "name": "Осипова Алена Сергеевна",
       "teacher": "Осипова А.С.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-5fcdf5c0dc2e.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.303657+00:00",
+      "attempted_at": "2026-12-30T07:24:43.538523+00:00",
       "fetched_at": "2026-12-15T08:32:38.323012+00:00"
     },
     {
