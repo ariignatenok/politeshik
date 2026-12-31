@@ -1577,7 +1577,7 @@
           "МДК.07.01 Оператор беспилотных авиационных систем"
         ]
       },
-      "attempted_at": "2026-12-16T03:54:48.837782+00:00",
+      "attempted_at": "2026-12-31T09:16:42.469169+00:00",
       "fetched_at": "2026-12-10T20:21:05.186228+00:00"
     },
     {
@@ -1587,7 +1587,7 @@
       "status": "stale",
       "schedule_file": "schedule-teacher-faculty-1a390c43b0a7.json",
       "groups": {},
-      "attempted_at": "2026-12-16T15:17:34.704760+00:00",
+      "attempted_at": "2026-12-31T09:16:44.618271+00:00",
       "fetched_at": "2026-12-10T20:21:05.217059+00:00"
     },
     {
@@ -1597,7 +1597,7 @@
       "status": "stale",
       "schedule_file": "schedule-teacher-faculty-f9a5db0ce0b5.json",
       "groups": {},
-      "attempted_at": "2026-12-16T15:17:38.448562+00:00",
+      "attempted_at": "2026-12-31T09:16:46.816445+00:00",
       "fetched_at": "2026-12-10T20:21:05.242397+00:00"
     },
     {
