@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31",
+  "checked_at": "2027-01-01",
   "source": "https://polytech-shedule.ru",
   "refresh_batch_size": 24,
   "teachers": [
@@ -1641,7 +1641,7 @@
           "МДК.04.01 Техн. созд., администр. и анал. информ. ресурсов"
         ]
       },
-      "attempted_at": "2026-12-16T22:41:08.539424+00:00",
+      "attempted_at": "2026-12-31T22:44:27.956778+00:00",
       "fetched_at": "2026-12-10T20:21:05.344607+00:00"
     },
     {
@@ -1651,7 +1651,7 @@
       "status": "stale",
       "schedule_file": "schedule-teacher-faculty-c900e3daf4ad.json",
       "groups": {},
-      "attempted_at": "2026-12-17T02:53:40.746973+00:00",
+      "attempted_at": "2026-12-31T22:44:30.141149+00:00",
       "fetched_at": "2026-12-10T20:21:05.372299+00:00"
     },
     {
@@ -1661,7 +1661,7 @@
       "status": "stale",
       "schedule_file": "schedule-teacher-faculty-662da4921f07.json",
       "groups": {},
-      "attempted_at": "2026-12-17T02:53:45.087695+00:00",
+      "attempted_at": "2026-12-31T22:44:32.183614+00:00",
       "fetched_at": "2026-12-10T20:21:05.404525+00:00"
     },
     {
