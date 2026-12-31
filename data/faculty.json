@@ -1536,10 +1536,10 @@
       "id": "faculty-1be7d40e580c",
       "name": "Поединок Олеся Викторовна",
       "teacher": "Поединок О.В.",
-      "status": "ready",
+      "status": "stale",
       "schedule_file": "schedule-teacher-faculty-1be7d40e580c.json",
       "groups": {},
-      "attempted_at": "2026-12-15T08:32:38.446120+00:00",
+      "attempted_at": "2026-12-31T01:59:41.370103+00:00",
       "fetched_at": "2026-12-15T08:32:38.468414+00:00"
     },
     {
@@ -1553,7 +1553,7 @@
           "МДК.01.01 Разработка программных модулей"
         ]
       },
-      "attempted_at": "2026-12-16T03:54:42.164584+00:00",
+      "attempted_at": "2026-12-31T01:59:44.415832+00:00",
       "fetched_at": "2026-12-10T20:21:05.132944+00:00"
     },
     {
@@ -1563,7 +1563,7 @@
       "status": "stale",
       "schedule_file": "schedule-teacher-faculty-206a646b3548.json",
       "groups": {},
-      "attempted_at": "2026-12-16T03:54:46.673798+00:00",
+      "attempted_at": "2026-12-31T01:59:46.607151+00:00",
       "fetched_at": "2026-12-10T20:21:05.160506+00:00"
     },
     {
