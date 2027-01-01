@@ -1678,7 +1678,7 @@
           "Ин. яз. в ПД"
         ]
       },
-      "attempted_at": "2026-12-17T02:53:47.402991+00:00",
+      "attempted_at": "2027-01-01T03:19:47.491035+00:00",
       "fetched_at": "2026-12-10T20:21:05.431463+00:00"
     },
     {
@@ -1688,7 +1688,7 @@
       "status": "stale",
       "schedule_file": "schedule-teacher-faculty-a9beb40dc7fd.json",
       "groups": {},
-      "attempted_at": "2026-12-17T09:38:05.153943+00:00",
+      "attempted_at": "2027-01-01T03:19:49.672222+00:00",
       "fetched_at": "2026-12-10T20:21:05.457319+00:00"
     },
     {
@@ -1698,7 +1698,7 @@
       "status": "stale",
       "schedule_file": "schedule-teacher-faculty-353f5e54045e.json",
       "groups": {},
-      "attempted_at": "2026-12-17T09:38:08.818597+00:00",
+      "attempted_at": "2027-01-01T03:19:51.985835+00:00",
       "fetched_at": "2026-12-10T20:21:05.492360+00:00"
     },
     {
