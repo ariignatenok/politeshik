@@ -1854,7 +1854,7 @@
       "status": "stale",
       "schedule_file": "schedule-teacher-faculty-b64fa733add1.json",
       "groups": {},
-      "attempted_at": "2026-12-18T02:49:11.583856+00:00",
+      "attempted_at": "2027-01-02T14:24:31.759005+00:00",
       "fetched_at": "2026-12-11T10:27:10.480568+00:00"
     },
     {
@@ -1864,7 +1864,7 @@
       "status": "source_error",
       "schedule_file": null,
       "groups": {},
-      "attempted_at": "2026-12-18T08:54:10.689968+00:00",
+      "attempted_at": "2027-01-02T14:24:34.187168+00:00",
       "fetched_at": "2026-12-11T10:27:10.517402+00:00"
     },
     {
@@ -1881,7 +1881,7 @@
           "ИТ в ПД лр"
         ]
       },
-      "attempted_at": "2026-12-18T08:54:14.501643+00:00",
+      "attempted_at": "2027-01-02T14:24:36.484919+00:00",
       "fetched_at": "2026-12-11T10:27:10.561633+00:00"
     },
     {
